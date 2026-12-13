@@ -1,0 +1,1026 @@
+
+
+{
+  "publication": {
+    "title": "Does Virtual Reality Help Property Sales? Empirical Evidence from a Real Estate Platform",
+    "year": 2024,
+    "doi": "10.1287/isre.2021.9138"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from China's leading real estate platform (similar to Zillow/Realtor). The data includes platform-provided fields such as VR Tour availability, web visits, attention list saves, property attributes, agent scores, and transaction records (listing dates, selling prices). These system-provided data labels are used to operationalize practice concepts (transaction efficiency, market value, consumer decision-making stages, product involvement, product quality, agent service quality) and analyze their relationships. The study uses a large-scale dataset of 42,903 property records from three Chinese cities.",
+    "evidence": [
+      {
+        "quote": "We collect property transaction records from Shanghai, Guangzhou, and Nanjing, three cities in China with active real estate markets.",
+        "page": 1017,
+        "section": "3.3. Data"
+      },
+      {
+        "quote": "Our data set contains 42,903 property records. 18% of them support VR, and 31% of them have been sold upon data collection.",
+        "page": 1017,
+        "section": "3.3. Data"
+      },
+      {
+        "quote": "The platform lists more than one hundred million properties in 300 cities.",
+        "page": 1016,
+        "section": "3.1. Real Estate Platform"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "VR Tour",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "VR_Tour",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "VR badge",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The VR Tour is a function launched by the real estate platform in late April 2018. It generates a 3D presentation of a property. The VR badge is a symbol on the search result page indicating VR availability. The platform provides the VR Tour feature and the VR badge as system elements. The researchers create a binary variable (1 if VR-enabled throughout, 0 if never used) from the platform's VR Tour availability.",
+        "evidence": [
+          {
+            "quote": "The platform launched the VR Tour in late April 2018.",
+            "page": 1016,
+            "section": "3.2. VR Tour"
+          },
+          {
+            "quote": "VR_Tour: A binary variable of whether the property supports the VR Tour function.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "For a VR-enabled property, consumers can find a VR badge on the search result web page.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          },
+          {
+            "quote": "we only consider properties that either offer the VR Tour throughout their entire duration on the market (hereafter VR-enabled properties) or never use the VR Tour (hereafter VR-disabled properties).",
+            "page": 1017,
+            "section": "3.3. Data"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "VR Tour",
+            "used_by": "researchers and platform",
+            "meaning": "An online house tour function that generates a 3D presentation of a property, allowing consumers to interact and explore each room based on their preferences."
+          },
+          {
+            "term": "online house tour",
+            "used_by": "researchers",
+            "meaning": "The VR function described as analogous to consumers' offline house visits."
+          },
+          {
+            "term": "nonimmersive VR",
+            "used_by": "researchers",
+            "meaning": "VR that presents the simulated environment using a computer screen rather than a head-mounted set."
+          },
+          {
+            "term": "3D Home Tour",
+            "used_by": "Zillow (platform)",
+            "meaning": "Zillow's name for the identical VR Tour function."
+          },
+          {
+            "term": "3D Virtual Tours",
+            "used_by": "Matterport (platform)",
+            "meaning": "Matterport's name for the identical VR Tour function."
+          },
+          {
+            "term": "information richness",
+            "used_by": "researchers",
+            "meaning": "VR's ability to offer consumers richer visual features of a property compared with pictures and virtual tours."
+          },
+          {
+            "term": "information credibility",
+            "used_by": "researchers",
+            "meaning": "The product information conveyed through VR being a more truthful reflection of a property's product quality."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "This VR function generates a 3D presentation of a property and allows consumers to interact and explore each room based on their preferences. The online house tour experience provided by VR is analogous to consumers' offline house visits. Hence, we refer to this function as 'VR Tour,' which is similar to Matterport's 3D Tour and Zillow's 3D Home Tours despite the different names given.",
+            "page": 1012,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "we argue that VR has a strong potential to offer consumers richer visual features of a property compared with pictures and virtual tours, defining it as VR's information richness.",
+            "page": 1012,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "we argue that the product information conveyed through VR is a more truthful reflection of a property's product quality, defining this as VR's information credibility.",
+            "page": 1012,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "same_terminology"
+        ],
+        "relationships": [
+          {
+            "practice_term": "VR Tour / online house tour",
+            "system_label": "VR_Tour (binary variable indicating VR Tour function availability)",
+            "relationship": "The platform provides the VR Tour function and the researchers use the same term 'VR Tour' as their analytical variable. The binary coding (VR-enabled vs VR-disabled) is a researcher decision about data handling, but the underlying label and concept are identical.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Hence, we refer to this function as 'VR Tour,' which is similar to Matterport's 3D Tour and Zillow's 3D Home Tours despite the different names given.",
+            "page": 1012,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "VR_Tour: A binary variable of whether the property supports the VR Tour function.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the VR Tour operationalization is reported. The PSM, IV, and sensitivity analyses address endogeneity and selection bias in the causal estimation, not the accuracy or appropriateness of the VR Tour label-to-concept mapping. The VR Tour binary is a straightforward indicator of platform feature presence.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers directly adopt the platform's VR Tour function as their analytical treatment variable. The platform provides the VR Tour feature, and the researchers use its presence/absence as their analytical category without creating a new classification system.",
+        "evidence": [
+          {
+            "quote": "we only consider properties that either offer the VR Tour throughout their entire duration on the market (hereafter VR-enabled properties) or never use the VR Tour (hereafter VR-disabled properties).",
+            "page": 1017,
+            "section": "3.3. Data"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The relationship between the platform's VR Tour feature and the analytical variable is clearly documented. The methodological justification for VR Tour as a distinct presentation technology is explicit, grounded in information richness and information credibility arguments. The authors acknowledge the limitation of using a binary indicator and suggest future work using computer vision to quantify novel aspects of VR.",
+        "evidence": [
+          {
+            "quote": "we use a binary indicator, VR_Tour, to indicate whether a property is VR-enabled. Future studies may use computer vision techniques to quantify novel aspects of VR and analyze their effects, potentially offering useful insights to enhance VR design.",
+            "page": 1028,
+            "section": "7. Conclusion"
+          },
+          {
+            "quote": "VR Tour presents the property's 3D visual details on a screen. Consumers can use their mouse to interact with the 3D model to access property information.",
+            "page": 1016,
+            "section": "3.2. VR Tour"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Time-on-Market",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "ToM",
+            "source": "researcher_created"
+          },
+          {
+            "label": "initial listing date",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "final sale date",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides the initial listing date and the final sale date (or data collection date for unsold properties). The researchers calculate ToM as the number of days between these dates. ToM is a researcher-created derived measure from platform-provided dates.",
+        "evidence": [
+          {
+            "quote": "We use ToM to denote the number of days that a property stays on the market. If a property has been sold upon data collection, time-on-market is the number of days from its initial listing to the final sale. If a property has not been sold upon data collection, time-on-market is the number of days from its initial listing to the date of data collection.",
+            "page": 1017,
+            "section": "3.3.1. Dependent Variables"
+          },
+          {
+            "quote": "ToM: The number of days that the property stays on the market.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "time-on-market",
+            "used_by": "researchers and real estate literature",
+            "meaning": "The number of days a property remains listed before being sold, reflecting the efficiency of the selling process."
+          },
+          {
+            "term": "transaction efficiency",
+            "used_by": "researchers",
+            "meaning": "The speed at which a property transaction is completed, as reflected by time-on-market."
+          },
+          {
+            "term": "selling time",
+            "used_by": "researchers",
+            "meaning": "The duration from listing to sale of a property."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Properties' time-on-market is a pivotal outcome variable in real estate transactions, reflecting the efficiency of the selling process.",
+            "page": 1021,
+            "section": "5.1. Impact of VR on Properties' Time-on-Market"
+          },
+          {
+            "quote": "which separately reflect the transaction efficiency and product market value (Miller 1978).",
+            "page": 1012,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "transaction efficiency / selling time",
+            "system_label": "ToM (calculated from platform-provided listing date and sale date)",
+            "relationship": "The ToM is a researcher-calculated duration (difference between two platform-provided dates) that directly represents the practice concept of how long a property takes to sell. It is not a proxy or indicator but a direct measurement of the selling duration, calculated by the researchers from platform transaction records.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "If a property has been sold upon data collection, time-on-market is the number of days from its initial listing to the final sale.",
+            "page": 1017,
+            "section": "3.3.1. Dependent Variables"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the ToM operationalization is reported. The alternative survival models (Weibull, Gompertz, exponential, gamma, Loglogistic, discrete-time logit) test model specification robustness, not the validity of the ToM measure itself.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "not_reported",
+        "strategies": [],
+        "explanation": "No specific bridging strategy is described for the ToM operationalization. The calculation from listing and sale dates is a straightforward derivation that does not require a special strategy to connect system labels to practice terminology.",
+        "evidence": []
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The ToM operationalization is clearly defined with explicit handling of censored observations. The justification for using ToM as a measure of transaction efficiency is explicitly stated with reference to Miller (1978). No specific limitations regarding the ToM operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "Properties' time-on-market is a pivotal outcome variable in real estate transactions, reflecting the efficiency of the selling process.",
+            "page": 1021,
+            "section": "5.1. Impact of VR on Properties' Time-on-Market"
+          },
+          {
+            "quote": "which separately reflect the transaction efficiency and product market value (Miller 1978).",
+            "page": 1012,
+            "section": "1. Introduction"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Selling Price",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Selling_Price",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Listing_Price",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform records the total selling price (in million CNY) for completed transactions and the listing price set by the property owner. These are transaction records provided by the platform.",
+        "evidence": [
+          {
+            "quote": "we use the total selling price (in million CNY) as another dependent variable, Selling_Price, which indicates product market value.",
+            "page": 1017,
+            "section": "3.3.1. Dependent Variables"
+          },
+          {
+            "quote": "Selling_Price: The property's total selling price (in million CNY).",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "Listing_Price: The total listing price of the property (in million CNY).",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "selling price",
+            "used_by": "researchers and real estate practice",
+            "meaning": "The total price at which a property is sold in a transaction."
+          },
+          {
+            "term": "market value",
+            "used_by": "researchers",
+            "meaning": "The equilibrium price reflecting consumers' perceived value of the property upon purchase."
+          },
+          {
+            "term": "equilibrium price",
+            "used_by": "researchers",
+            "meaning": "The price at which the property transacts, representing the market's assessment of the property's value."
+          },
+          {
+            "term": "product market value",
+            "used_by": "researchers",
+            "meaning": "The intrinsic value of the property as assessed by the market through the transaction price."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Properties' selling price is another important market outcome, which represents the equilibrium price, reflecting consumers' perceived market value upon purchase (Peterson 1970, Wolinsky 1983, Jones and Hudson 1996).",
+            "page": 1021,
+            "section": "5.2. Impact of VR on Properties' Selling Price"
+          },
+          {
+            "quote": "Selling_Price: The property's total selling price (in million CNY).",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "same_terminology"
+        ],
+        "relationships": [
+          {
+            "practice_term": "market value / equilibrium price",
+            "system_label": "Selling_Price (total selling price in million CNY)",
+            "relationship": "The platform records the selling price of completed transactions. In real estate, the selling price is the direct observation of market value - the price at which the property transacts. The authors explicitly equate the selling price with the equilibrium price and market value.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Properties' selling price is another important market outcome, which represents the equilibrium price, reflecting consumers' perceived market value upon purchase.",
+            "page": 1021,
+            "section": "5.2. Impact of VR on Properties' Selling Price"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the selling price operationalization is reported. The hedonic pricing model is the standard estimation approach, and alternative model specifications are not tested for the selling price equation.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "not_reported",
+        "strategies": [],
+        "explanation": "No specific bridging strategy is described. The selling price is directly obtained from platform transaction records and used as the dependent variable in the hedonic pricing model.",
+        "evidence": []
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The selling price is clearly documented as a platform-provided transaction record. The justification for interpreting it as market value is explicit with theoretical references. No specific limitations regarding the selling price operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "Properties' selling price is another important market outcome, which represents the equilibrium price, reflecting consumers' perceived market value upon purchase (Peterson 1970, Wolinsky 1983, Jones and Hudson 1996).",
+            "page": 1021,
+            "section": "5.2. Impact of VR on Properties' Selling Price"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Web Visits",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Web_Visits",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform tracks the number of visits to each property's detail web page. This is a platform-provided behavioral analytics metric.",
+        "evidence": [
+          {
+            "quote": "Web_Visits is the number of visits to the property's detail web page",
+            "page": 1017,
+            "section": "3.3.1. Dependent Variables"
+          },
+          {
+            "quote": "Web_Visits: The number of consumers visiting the property's detail web page.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "information search stage",
+            "used_by": "researchers",
+            "meaning": "The stage in consumer decision-making where consumers search for properties and visit detail pages for further consideration."
+          },
+          {
+            "term": "consumers' information search",
+            "used_by": "researchers",
+            "meaning": "The process by which consumers browse property listings and open detail pages to evaluate properties."
+          },
+          {
+            "term": "indirect (nominal) effect",
+            "used_by": "researchers",
+            "meaning": "The effect of the VR badge (symbol indicating VR availability) on consumers' search behavior, as opposed to the direct effect of using the VR Tour function."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "In the information search stage, consumers search for properties in accordance with their needs. They will select a small number of promising properties from the entire listing and visit each property's detail web page for next-step consideration.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          },
+          {
+            "quote": "Web_Visits is the outcome of consumers' information search stage, measuring how many consumers open the detail page for further evaluation.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          },
+          {
+            "quote": "the influence of VR Tour on web visits reflects VR's indirect effect.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "information search stage / consumers' information search",
+            "system_label": "Web_Visits (number of visits to the property's detail web page)",
+            "relationship": "The platform-provided web visit count is a behavioral metric used as an indicator of the practice concept of information search. The visit count approximates the extent of consumer search behavior but does not directly capture the cognitive process of information search. It is a platform-provided behavioral proxy for the decision-making stage.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Web_Visits is the outcome of consumers' information search stage, measuring how many consumers open the detail page for further evaluation.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the Web_Visits operationalization as a measure of information search is reported.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers directly adopt the platform's Web_Visits count as their measure of the information search stage without creating a new classification or transformation.",
+        "evidence": [
+          {
+            "quote": "Web_Visits is the number of visits to the property's detail web page",
+            "page": 1017,
+            "section": "3.3.1. Dependent Variables"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The Web_Visits operationalization is clearly documented. The justification for using web visits as the outcome of the information search stage is explicit, grounded in consumer decision-making literature (Häubl and Trifts 2000, Choudhury and Karahanna 2008). No specific limitations regarding this operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "Web_Visits is the outcome of consumers' information search stage, measuring how many consumers open the detail page for further evaluation. Notably, consumers cannot employ the VR badge to obtain detailed property information. That is, the VR badge simply indicates the availability of VR. Thus, the influence of VR Tour on web visits reflects VR's indirect effect.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Attentions",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Attentions",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform tracks the number of consumers who save a property in their attention lists. This is a platform-provided behavioral metric.",
+        "evidence": [
+          {
+            "quote": "Attentions is the number of consumers saving the property in their attention lists.",
+            "page": 1017,
+            "section": "3.3.1. Dependent Variables"
+          },
+          {
+            "quote": "Attentions: The number of consumers adding the property to their attention lists.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "alternative evaluation stage",
+            "used_by": "researchers",
+            "meaning": "The stage in consumer decision-making where consumers make comprehensive evaluations using product information on the property's detail web page."
+          },
+          {
+            "term": "consumers' alternative evaluation",
+            "used_by": "researchers",
+            "meaning": "The process by which consumers evaluate and compare properties, potentially saving favored ones to attention lists."
+          },
+          {
+            "term": "attention lists",
+            "used_by": "platform",
+            "meaning": "A platform feature where consumers can save properties they are interested in for further consideration."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "In the alternative evaluation stage, consumers make comprehensive evaluations using product information on the property's detail web page. At this stage, for a VR-enabled property, consumers can use the VR Tour function to evaluate a property's attributes visually. After evaluation, consumers may save favored properties on their attention lists.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          },
+          {
+            "quote": "We employ Attentions as a proxy of the outcome of consumers' alternative evaluation.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "alternative evaluation stage / consumers' alternative evaluation",
+            "system_label": "Attentions (number of consumers saving the property in their attention lists)",
+            "relationship": "The platform-provided attention list save count is explicitly used as a proxy for the practice concept of alternative evaluation. The authors state 'We employ Attentions as a proxy of the outcome of consumers' alternative evaluation.' The save action is a behavioral indicator that approximates the cognitive evaluation process.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We employ Attentions as a proxy of the outcome of consumers' alternative evaluation.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the Attentions operationalization as a proxy for alternative evaluation is reported.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers directly adopt the platform's Attentions count as their proxy measure for the alternative evaluation stage without creating a new classification.",
+        "evidence": [
+          {
+            "quote": "Attentions is the number of consumers saving the property in their attention lists.",
+            "page": 1017,
+            "section": "3.3.1. Dependent Variables"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The Attentions operationalization is clearly documented. The authors explicitly state it is a 'proxy' for alternative evaluation, providing transparent documentation of the label-to-concept relationship. The justification is grounded in consumer decision-making literature. No specific limitations regarding this proxy are acknowledged.",
+        "evidence": [
+          {
+            "quote": "We employ Attentions as a proxy of the outcome of consumers' alternative evaluation.",
+            "page": 1025,
+            "section": "5.4. VR's Effects on Consumers' Decision-Making"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Product Involvement",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Bedrooms",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Livingrooms",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Bathrooms",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "NumRooms",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The platform provides the number of bedrooms, living rooms, and bathrooms for each property. The researchers sum these three fields to create NumRooms (number of rooms) as a proxy for product involvement.",
+        "evidence": [
+          {
+            "quote": "Bedrooms: The number of bedrooms of the property.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "Livingrooms: The number of living rooms of the property.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "Bathrooms: The number of bathrooms of the property.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "we examine the heterogeneous impact of VR Tour across properties with different numbers of rooms (i.e., the sum of bedrooms, living rooms, and bathrooms).",
+            "page": 1024,
+            "section": "5.3.1. VR's Information Richness"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "product involvement",
+            "used_by": "researchers (consumer behavior literature)",
+            "meaning": "The extent to which consumers engage in processing and evaluating product information, related to the value of the product, its importance, and the associated purchase risk."
+          },
+          {
+            "term": "high-involvement products",
+            "used_by": "researchers",
+            "meaning": "Products with significant economic value that are crucial to consumers' well-being, requiring comprehensive information for evaluation."
+          },
+          {
+            "term": "consumers' demand for property information",
+            "used_by": "researchers",
+            "meaning": "The extent to which consumers need to collect and process information about a property before making a purchase decision."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Product involvement refers to the extent to which consumers engage in processing and evaluating product information (Traylor and Joseph 1984, Laurent and Kapferer 1985, Zaichkowsky 1985).",
+            "page": 1012,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "more rooms indicate higher levels of product involvement as well as a greater demand for property information.",
+            "page": 1024,
+            "section": "5.3.1. VR's Information Richness"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "product involvement",
+            "system_label": "NumRooms (sum of Bedrooms, Livingrooms, Bathrooms from platform)",
+            "relationship": "The number of rooms (a platform-provided property attribute, summed by researchers) is used as a proxy for the theoretical concept of product involvement. The authors explicitly state that more rooms indicate higher product involvement because consumers need to explore more rooms and thus demand more information. This is an indicator-to-concept relationship, not a direct measurement of involvement.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "For example, if a property has more rooms, consumers will spend additional effort exploring each room to figure out its details. Therefore, more rooms indicate higher levels of product involvement as well as a greater demand for property information.",
+            "page": 1024,
+            "section": "5.3.1. VR's Information Richness"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the rooms-as-involvement proxy is reported. The relationship is justified theoretically but not empirically validated.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "not_reported",
+        "strategies": [],
+        "explanation": "No specific bridging strategy beyond the explicit proxy definition is described. The authors state the proxy relationship (more rooms = higher involvement) but do not describe a methodological strategy for connecting the system label to the practice concept beyond this definition.",
+        "evidence": []
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The proxy relationship between number of rooms and product involvement is explicitly documented with a clear theoretical rationale (more rooms require more exploration effort, indicating higher involvement). The justification draws on the involvement literature. No specific limitations regarding this proxy are acknowledged.",
+        "evidence": [
+          {
+            "quote": "For example, if a property has more rooms, consumers will spend additional effort exploring each room to figure out its details. Therefore, more rooms indicate higher levels of product involvement as well as a greater demand for property information. Thus, if VR provides rich product information, VR-enabled properties with more rooms will demonstrate a greater acceleration effect.",
+            "page": 1024,
+            "section": "5.3.1. VR's Information Richness"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Product Quality",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Age",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides the age of the property (number of years since it was built). This is used as a proxy for product quality.",
+        "evidence": [
+          {
+            "quote": "Age: The number of years since the property was built.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "Since a property's quality is generally assumed to decline over time, we can employ a property's age as a proxy to differentiate product quality.",
+            "page": 1024,
+            "section": "5.3.2. VR's Information Credibility"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "product quality",
+            "used_by": "researchers",
+            "meaning": "The authentic condition and attributes of a property that consumers need to evaluate before purchase. Quality is assumed to decline over time."
+          },
+          {
+            "term": "higher product quality",
+            "used_by": "researchers",
+            "meaning": "Properties with lower age, assumed to be in better condition."
+          },
+          {
+            "term": "lower product quality",
+            "used_by": "researchers",
+            "meaning": "Properties with higher age, assumed to be in worse condition."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Since a property's quality is generally assumed to decline over time, we can employ a property's age as a proxy to differentiate product quality. That is, a lower property age generally implies higher product quality, while a higher property age suggests lower product quality.",
+            "page": 1024,
+            "section": "5.3.2. VR's Information Credibility"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "product quality",
+            "system_label": "Age (number of years since the property was built)",
+            "relationship": "The platform-provided property age is explicitly used as a proxy for the practice concept of product quality. The authors state that quality is 'generally assumed to decline over time,' making age an inverse indicator of quality. This is a proxy/indicator relationship, not a direct measurement of quality.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Since a property's quality is generally assumed to decline over time, we can employ a property's age as a proxy to differentiate product quality. That is, a lower property age generally implies higher product quality, while a higher property age suggests lower product quality.",
+            "page": 1024,
+            "section": "5.3.2. VR's Information Credibility"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the age-as-quality proxy is reported. The relationship is justified by the general assumption that property quality declines over time.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "not_reported",
+        "strategies": [],
+        "explanation": "No specific bridging strategy beyond the explicit proxy definition is described. The authors state the proxy relationship (lower age = higher quality) based on a general assumption.",
+        "evidence": []
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The proxy relationship between property age and product quality is explicitly documented. The justification is the general assumption that property quality declines over time. The authors acknowledge this is a proxy ('we can employ a property's age as a proxy'). No specific limitations regarding the adequacy of age as a quality measure are discussed.",
+        "evidence": [
+          {
+            "quote": "Since a property's quality is generally assumed to decline over time, we can employ a property's age as a proxy to differentiate product quality.",
+            "page": 1024,
+            "section": "5.3.2. VR's Information Credibility"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Agent Service Quality",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "AG_SerQual",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The real estate platform evaluates and provides a score for each agent's service quality for consumers. This is a platform-generated evaluative score.",
+        "evidence": [
+          {
+            "quote": "AG_SerQual: the agent's service quality for consumers evaluated by the platform.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "AG_SerQual is an exogenous variable evaluated by the real estate platform, reflecting an agent's service quality.",
+            "page": 1025,
+            "section": "5.3.3. VR's Relationship with Agent Services"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "agent service quality",
+            "used_by": "researchers and platform",
+            "meaning": "The quality of services provided by real estate agents to consumers, including acquiring property information, scheduling offline visits, and negotiating transaction prices."
+          },
+          {
+            "term": "brokerage services",
+            "used_by": "researchers",
+            "meaning": "The range of services provided by real estate agents to facilitate property transactions."
+          },
+          {
+            "term": "service quality for consumers",
+            "used_by": "platform",
+            "meaning": "The platform's evaluation of how well an agent serves consumers."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Agents provide services for potential buyers, including acquiring property information, scheduling offline visits, and negotiating the transaction price, mainly through the offline channel.",
+            "page": 1024,
+            "section": "5.3.3. VR's Relationship with Agent Services"
+          },
+          {
+            "quote": "AG_SerQual is an exogenous variable evaluated by the real estate platform, reflecting an agent's service quality.",
+            "page": 1025,
+            "section": "5.3.3. VR's Relationship with Agent Services"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "same_terminology"
+        ],
+        "relationships": [
+          {
+            "practice_term": "agent service quality",
+            "system_label": "AG_SerQual (the agent's service quality for consumers evaluated by the platform)",
+            "relationship": "The platform's label 'service quality for consumers' and the practice concept 'agent service quality' refer to essentially the same construct. The platform directly evaluates and scores this concept, and the researchers use the platform's score to represent the practice concept. The terminology is essentially identical.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "AG_SerQual: the agent's service quality for consumers evaluated by the platform.",
+            "page": 1018,
+            "section": "Table 1. Variable Descriptions"
+          },
+          {
+            "quote": "AG_SerQual is an exogenous variable evaluated by the real estate platform, reflecting an agent's service quality.",
+            "page": 1025,
+            "section": "5.3.3. VR's Relationship with Agent Services"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the AG_SerQual score as a measure of agent service quality is reported. The platform's evaluation is accepted as authoritative.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "relying_on_provider_labels"
+        ],
+        "explanation": "The researchers accept the platform's evaluation of agent service quality as their measure without independently redefining or validating it. The platform makes the evaluative judgment (scoring agents on service quality), and the researchers rely on this provider-generated assessment as authoritative for their analysis.",
+        "evidence": [
+          {
+            "quote": "AG_SerQual is an exogenous variable evaluated by the real estate platform, reflecting an agent's service quality.",
+            "page": 1025,
+            "section": "5.3.3. VR's Relationship with Agent Services"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The source of AG_SerQual is clearly documented as a platform evaluation. The variable is described as 'exogenous' and 'evaluated by the real estate platform.' The justification for using it is that it directly reflects agent service quality. No specific limitations regarding the platform's evaluation methodology or the adequacy of the score are discussed.",
+        "evidence": [
+          {
+            "quote": "AG_SerQual is an exogenous variable evaluated by the real estate platform, reflecting an agent's service quality.",
+            "page": 1025,
+            "section": "5.3.3. VR's Relationship with Agent Services"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper does not specify the exact algorithm or criteria the platform uses to calculate AG_SerQual, making it unclear what specific behaviors or metrics constitute the platform's service quality evaluation.",
+      "The VR Tour binary coding (VR-enabled throughout vs. never used) excludes properties that adopted VR mid-listing. The paper states this is to 'prevent the strategic adoption of VR Tour based on sales performance,' but the exact number of excluded properties is not reported in the main text."
+    ],
+    "references_to_supplementary_materials": [
+      "Online Appendix A: Summary statistics of categorical variables.",
+      "Online Appendix B: Balance checks and overlap assumption tests for PSM.",
+      "Online Appendix C: Mahalanobis-distance kernel matching results.",
+      "Online Appendix H: Alternative IV (Other_VR_Ratio_Lag6) rationale and results.",
+      "Online Appendix I: Robust standard errors clustered at neighborhood level."
+    ]
+  },
+  "cross_category_dependencies": [
+    {
+      "categories_involved": ["Web Visits", "Attentions"],
+      "shared_variable_or_measure": "Conversion_Rate and Conversion_Odds",
+      "dependency_explanation": "The Conversion_Rate is explicitly calculated as Attentions divided by Web_Visits (Conversion_Rate_i = Attention_i / Web_Visit_i), and Conversion_Odds is a nonlinear transformation of Conversion_Rate. The operationalization of these derived measures explicitly uses data from both the Web Visits category and the Attentions category to disentangle VR's direct effect from its indirect effect on consumer decision-making.",
+      "evidence": [
+        {
+          "quote": "the conversion rate refers to the percentage of consumers who save the property in their attention lists after visiting the property's detail web page, Conversion_Rate_i = Attention_i / Web_Visit_i. Conversion odds is a monotonic, nonlinear transformation of the conversion rate, Conversion_Odds_i = Conversion_Rate_i / (1 - Conversion_Rate_i).",
+          "page": 1025,
+          "section": "5.4. VR's Effects on Consumers' Decision-Making"
+        }
+      ]
+    }
+  ]
+}

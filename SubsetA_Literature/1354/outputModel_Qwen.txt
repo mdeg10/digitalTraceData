@@ -1,0 +1,837 @@
+
+
+{
+  "publication": {
+    "title": "Impact of Managerial Responses on Product Sales: Examining the Moderating Role of Competitive Intensity and Market Position",
+    "year": 2021,
+    "doi": "10.17705/1jais.00671"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The study analyzes digital trace data from an online restaurant review platform (ABC.com), including reviews, ratings, managerial responses, and sales data. The researchers connect system-provided data labels (ratings, responses, sales figures) with practice terminology (managerial responses to positive/negative WOM, competitive intensity, market position, product sales) through explicit operationalization rules and computational methods.",
+    "evidence": [
+      {
+        "quote": "Using a panel dataset from one of the largest restaurant review platforms in China, this research found that the influence of the volume of managerial responses to positive word-of-mouth (WOM) on sales declined with increasing competitive intensity and decreasing market position.",
+        "page": 544,
+        "section": "Abstract"
+      },
+      {
+        "quote": "On ABC.com, consumers rate the restaurant on a 1-5 rating scale of poor, ordinary, good, excellent, and outstanding. Thus, reviews with a rating of less than three stars were identified as negative WOM and reviews with a rating of three or more stars were considered positive WOM.",
+        "page": 554,
+        "section": "4.2 Empirical Model Specification"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Managerial Responses to Positive WOM (MR-P)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "rating (1-5 scale: poor, ordinary, good, excellent, outstanding)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "review (text content)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "managerial response (text)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "topic probabilities (LDA output)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "cosine similarity score",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The platform (ABC.com) provides reviews with 1-5 star ratings and managerial responses as text. The researchers apply LDA to generate topic probabilities for each review and response, then calculate a cosine similarity score between the topic probability vectors of each review-response pair. The volume is a count of responses to reviews rated ≥3 stars.",
+        "evidence": [
+          {
+            "quote": "On ABC.com, consumers rate the restaurant on a 1-5 rating scale of poor, ordinary, good, excellent, and outstanding. Thus, reviews with a rating of less than three stars were identified as negative WOM and reviews with a rating of three or more stars were considered positive WOM.",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "RepPVol and RepNVol denote the volumes of MR-P and MR-N, respectively.",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "We employed the textual analysis methods introduced by Wang and Chaudhry (2018) and Deng and Ravichandran (2016) to calculate the degree of personalization for every managerial response.",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "First, we applied latent Dirichlet allocation to obtain a mixture of topic distributions and assigned topic probabilities to each review and response. Then, we used these probabilities to calculate a cosine similarity score between each pair of review and response",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "managerial responses to positive WOM (MR-P)",
+            "used_by": "researchers",
+            "meaning": "Firm-generated public responses to consumer reviews rated three stars or higher on the platform"
+          },
+          {
+            "term": "positive word-of-mouth (positive WOM)",
+            "used_by": "researchers",
+            "meaning": "Consumer reviews with a rating of three or more stars on the 1-5 scale"
+          },
+          {
+            "term": "volume of managerial responses",
+            "used_by": "researchers",
+            "meaning": "The number of managerial responses to positive reviews, reflecting firms' effort to respond to more customers"
+          },
+          {
+            "term": "degree of personalization",
+            "used_by": "researchers",
+            "meaning": "The practice of customizing managerial responses to the contents of the corresponding review and targeting each detail regarding praise, criticism, requests, and suggestions from each customer"
+          },
+          {
+            "term": "managerial response",
+            "used_by": "researchers and platform",
+            "meaning": "A firm's public reply to a consumer review posted on the online platform"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We consider four aspects of managerial response: volume of managerial responses to positive WOM (MR-P), degree of personalization of MR-P, volume of managerial responses to negative WOM (MR-N), and degree of personalization of MR-N.",
+            "page": 545,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "personalization involves the practice of customizing MR to the contents of the corresponding review and targeting each detail regarding praise, criticism, requests, and suggestions from each customer (Deng & Ravichandran, 2016; Wang & Chaudhry, 2018). The volume and degree of personalization reflect the level of effort devoted by a firm to composing responses.",
+            "page": 548,
+            "section": "3.1 Focus Aspects of Managerial Responses"
+          },
+          {
+            "quote": "Volume reveals the firms' effort to respond to more customers, whereas degree of personalization demonstrates the firms' effort to make these responses better by personalizing them.",
+            "page": 548,
+            "section": "3.1 Focus Aspects of Managerial Responses"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "multiple_records_one_concept",
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "volume of managerial responses to positive WOM (MR-P volume)",
+            "system_label": "individual managerial response records to reviews rated ≥3 stars",
+            "relationship": "Multiple individual response records are counted to produce a single volume measure per restaurant per day. The platform provides individual response records; the researchers aggregate them into a count.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "positive WOM",
+            "system_label": "rating (1-5 scale)",
+            "relationship": "The platform provides a 1-5 star rating for each review. The researchers apply an explicit threshold (≥3 stars) to classify reviews as 'positive WOM.' The category 'positive WOM' does not exist as a platform label; it is a researcher-defined classification derived from the provider's rating field.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "degree of personalization of MR-P",
+            "system_label": "review text + response text → LDA topic probabilities → cosine similarity score",
+            "relationship": "The practice concept of 'degree of personalization' (customizing responses to review content) is operationalized computationally: LDA generates topic probability vectors for each review and response, and the cosine similarity between these vectors serves as the personalization measure. This is a derived computational measure, not a direct platform label.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "reviews with a rating of less than three stars were identified as negative WOM and reviews with a rating of three or more stars were considered positive WOM",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "RepPVol 0.055*** 0.100*** (0.012) (0.019)",
+            "page": 555,
+            "section": "Table 3"
+          },
+          {
+            "quote": "We used topic probabilities to calculate a cosine similarity score between each pair of positive review and corresponding response. Then, we took the average.",
+            "page": 554,
+            "section": "Table 1"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No explicit validation of the MR-P operationalization (e.g., manual coding of a subset to verify the LDA-based personalization scores, or comparison of the volume count against ground truth) is described in the main text. The robustness checks (removing observations without responses, IV approach, Chamberlain device) validate the statistical model and address endogeneity, not the label-to-concept mapping itself.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "explicit_classification_rules",
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers establish an explicit rule (rating ≥3 = positive, <3 = negative) to map the platform's rating field to the practice concepts of 'positive WOM' and 'negative WOM.' They also create the analytical categories MR-P and MR-N, which do not exist as platform labels, by combining the review classification with the corresponding response records.",
+        "evidence": [
+          {
+            "quote": "reviews with a rating of less than three stars were identified as negative WOM and reviews with a rating of three or more stars were considered positive WOM",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "We consider four aspects of managerial response: volume of managerial responses to positive WOM (MR-P), degree of personalization of MR-P, volume of managerial responses to negative WOM (MR-N), and degree of personalization of MR-N.",
+            "page": 545,
+            "section": "1 Introduction"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "Table 1 explicitly documents the operationalization of each MR-P variable (volume as count of responses to ≥3-star reviews; personalization as average cosine similarity of LDA topic probabilities). The methodological justification draws on prior literature (Wang & Chaudhry, 2018; Deng & Ravichandran, 2016) for the personalization measure and explains the theoretical rationale for why volume and personalization represent firm effort. The limitation that only public managerial responses are considered (not private messages) is acknowledged in Section 7.4.",
+        "evidence": [
+          {
+            "quote": "RepPVol Volume of MR-P Number of managerial responses to reviews with a rating not less than three stars",
+            "page": 554,
+            "section": "Table 1"
+          },
+          {
+            "quote": "RepPPer Average degree of personalization of MR-P of each firm We used topic probabilities to calculate a cosine similarity score between each pair of positive review and corresponding response. Then, we took the average.",
+            "page": 554,
+            "section": "Table 1"
+          },
+          {
+            "quote": "we considered public managerial responses but enterprises may privately send messages to consumers to solve problems. Private communications between enterprises and consumers are similar to traditional service recovery, which is also one-to-one and nonpublic.",
+            "page": 561,
+            "section": "7.4 Limitations and Research Directions"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Managerial Responses to Negative WOM (MR-N)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "rating (1-5 scale: poor, ordinary, good, excellent, outstanding)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "review (text content)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "managerial response (text)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "topic probabilities (LDA output)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "cosine similarity score",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The platform provides reviews with 1-5 star ratings and managerial responses. Reviews rated below 3 stars are classified as negative WOM. The volume is a count of responses to these negative reviews. Personalization is calculated via LDA topic probabilities and cosine similarity between each negative review and its corresponding response.",
+        "evidence": [
+          {
+            "quote": "reviews with a rating of less than three stars were identified as negative WOM and reviews with a rating of three or more stars were considered positive WOM.",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "RepNPer Average degree of personalization of MR-N of each firm We used topic probabilities to calculate a cosine similarity score between each pair of negative review and corresponding response. Then, we took the average.",
+            "page": 554,
+            "section": "Table 1"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "managerial responses to negative WOM (MR-N)",
+            "used_by": "researchers",
+            "meaning": "Firm-generated public responses to consumer reviews rated below three stars on the platform"
+          },
+          {
+            "term": "negative word-of-mouth (negative WOM)",
+            "used_by": "researchers",
+            "meaning": "Consumer reviews with a rating of less than three stars on the 1-5 scale"
+          },
+          {
+            "term": "volume of managerial responses",
+            "used_by": "researchers",
+            "meaning": "The number of managerial responses to negative reviews, reflecting firms' effort to respond to consumer complaints"
+          },
+          {
+            "term": "degree of personalization",
+            "used_by": "researchers",
+            "meaning": "The practice of customizing managerial responses to the specific problems, criticisms, and requests expressed in negative reviews"
+          },
+          {
+            "term": "service recovery",
+            "used_by": "researchers (theoretical literature)",
+            "meaning": "Organizational responses to negative situations with an action plan that can soothe dissatisfied customers and prevent further negative consequences"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "volume of managerial responses to negative WOM (MR-N), and degree of personalization of MR-N",
+            "page": 545,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "MR-N signal that firms are paying attention to consumer complaints. According to the service recovery literature, MR-N can improve consumers' satisfaction and trust through articulating service recovery actions or plans",
+            "page": 549,
+            "section": "3.2 Managerial Responses and Competitive Intensity"
+          },
+          {
+            "quote": "an MR-N response with a high degree of personalization involves restating the problems, providing relevant explanations, or addressing specific issues.",
+            "page": 549,
+            "section": "3.2 Managerial Responses and Competitive Intensity"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "multiple_records_one_concept",
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "volume of managerial responses to negative WOM (MR-N volume)",
+            "system_label": "individual managerial response records to reviews rated <3 stars",
+            "relationship": "Multiple individual response records to negative reviews are counted to produce a single volume measure per restaurant per day. The platform provides individual response records; the researchers aggregate them into a count.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "negative WOM",
+            "system_label": "rating (1-5 scale)",
+            "relationship": "The platform provides a 1-5 star rating for each review. The researchers apply an explicit threshold (<3 stars) to classify reviews as 'negative WOM.' The category 'negative WOM' does not exist as a platform label; it is a researcher-defined classification derived from the provider's rating field.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "degree of personalization of MR-N",
+            "system_label": "review text + response text → LDA topic probabilities → cosine similarity score",
+            "relationship": "The practice concept of 'degree of personalization' (addressing specific problems in negative reviews) is operationalized computationally via LDA topic probabilities and cosine similarity. This is a derived computational measure, not a direct platform label.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "reviews with a rating of less than three stars were identified as negative WOM",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "RepNVol Volume of MR-N Number of managerial responses to reviews with a rating less than three stars",
+            "page": 554,
+            "section": "Table 1"
+          },
+          {
+            "quote": "We used topic probabilities to calculate a cosine similarity score between each pair of negative review and corresponding response. Then, we took the average.",
+            "page": 554,
+            "section": "Table 1"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No explicit validation of the MR-N operationalization is described. The robustness checks address statistical model validity (endogeneity, sample restrictions) rather than the accuracy or reliability of the label-to-concept mapping for MR-N volume or personalization.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "explicit_classification_rules",
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers establish an explicit rule (rating <3 = negative) to map the platform's rating field to the practice concept of 'negative WOM.' They create the analytical category MR-N by combining the negative review classification with the corresponding response records, a category that does not exist in the platform's data structure.",
+        "evidence": [
+          {
+            "quote": "reviews with a rating of less than three stars were identified as negative WOM and reviews with a rating of three or more stars were considered positive WOM",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "volume of managerial responses to negative WOM (MR-N), and degree of personalization of MR-N",
+            "page": 545,
+            "section": "1 Introduction"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "Table 1 explicitly documents the operationalization of MR-N variables. The methodological justification draws on the service recovery literature and prior IS research (Wang & Chaudhry, 2018; Deng & Ravichandran, 2016) to explain why volume and personalization of MR-N represent meaningful firm effort and consumer-relevant information. The limitation that only public responses are considered is acknowledged.",
+        "evidence": [
+          {
+            "quote": "RepNVol Volume of MR-N Number of managerial responses to reviews with a rating less than three stars",
+            "page": 554,
+            "section": "Table 1"
+          },
+          {
+            "quote": "According to the service recovery literature, MR-N can improve consumers' satisfaction and trust through articulating service recovery actions or plans (Dens et al., 2015; DeWitt et al., 2008; McColl-Kennedy & Sparks, 2003).",
+            "page": 549,
+            "section": "3.2 Managerial Responses and Competitive Intensity"
+          },
+          {
+            "quote": "we considered public managerial responses but enterprises may privately send messages to consumers to solve problems.",
+            "page": 561,
+            "section": "7.4 Limitations and Research Directions"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Competitive Intensity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "sales (daily online sales of restaurants)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "business district (geographic location of restaurant)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides daily online sales data for each restaurant and identifies the business district where each restaurant is located. The researchers calculate the four-firm concentration ratio (Cr4) from these sales data within each business district. The business district serves as the market definition for competitive intensity.",
+        "evidence": [
+          {
+            "quote": "Cr4 denotes a four-firm concentration ratio indicating the degree to which the four largest firms dominate the market. The four-firm concentration ratio is commonly used as a measurement for industry concentration, which is an inverse proxy for the competitive intensity of an industry (Kim & Joo, 2013; Melville et al., 2007).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "we operationalized industry as the business district where the restaurant was located.",
+            "page": 553,
+            "section": "4.1 Research Context"
+          },
+          {
+            "quote": "Cr4 Four-firm concentration ratio Total sales of the four largest firms/total sales in served business districts",
+            "page": 554,
+            "section": "Table 1"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "competitive intensity",
+            "used_by": "researchers",
+            "meaning": "The degree to which a firm faces competition in a market (Grewal & Tansuhaj, 2001)"
+          },
+          {
+            "term": "four-firm concentration ratio (Cr4)",
+            "used_by": "researchers (standard economic term)",
+            "meaning": "The ratio of total sales of the four largest firms to total sales in the served business district, used as an inverse proxy for competitive intensity"
+          },
+          {
+            "term": "industry concentration",
+            "used_by": "researchers",
+            "meaning": "The degree to which a small number of firms dominate a market; used interchangeably with the inverse of competitive intensity"
+          },
+          {
+            "term": "business district",
+            "used_by": "researchers and platform",
+            "meaning": "The geographic market unit within which restaurants compete; restaurants in the same business district are listed together on the platform"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "competitive intensity is defined as the degree to which a firm faces competition in a market (Grewal & Tansuhaj, 2001)",
+            "page": 545,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "The four-firm concentration ratio is commonly used as a measurement for industry concentration, which is an inverse proxy for the competitive intensity of an industry (Kim & Joo, 2013; Melville et al., 2007).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "in practice, restaurants in the same business district are listed together on ABC.com.",
+            "page": 553,
+            "section": "4.1 Research Context"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "competitive intensity",
+            "system_label": "sales data of restaurants in business districts (used to calculate Cr4)",
+            "relationship": "Competitive intensity is a theoretical construct (degree of competition a firm faces) that is operationalized as the inverse of the four-firm concentration ratio (Cr4). Cr4 is calculated by researchers from platform-provided sales data. The relationship is an inverse proxy: higher Cr4 means lower competitive intensity. This is a standard economic indicator used as a proxy, not a direct platform label for 'competitive intensity.'",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The four-firm concentration ratio is commonly used as a measurement for industry concentration, which is an inverse proxy for the competitive intensity of an industry (Kim & Joo, 2013; Melville et al., 2007).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "Cr4 Four-firm concentration ratio Total sales of the four largest firms/total sales in served business districts",
+            "page": 554,
+            "section": "Table 1"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The robustness check in Model 5 (restricting to restaurants of the same cuisine type within a business district) tests whether results are robust to a narrower competitive set, but the paper frames this as a robustness check of substantive findings rather than an explicit validation of the Cr4 operationalization as a measure of competitive intensity.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "other"
+        ],
+        "explanation": "The researchers use the standard economic indicator (four-firm concentration ratio) as an inverse proxy for competitive intensity, following prior IS and marketing literature (Kim & Joo, 2013; Melville et al., 2007). They also define the market unit as the business district based on the substitutability of restaurant services (Bain, 1951; Means, 1939). This is a proxy-based operationalization strategy rather than a direct label adoption.",
+        "evidence": [
+          {
+            "quote": "The four-firm concentration ratio is commonly used as a measurement for industry concentration, which is an inverse proxy for the competitive intensity of an industry (Kim & Joo, 2013; Melville et al., 2007).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "Bain (1951) defined industry as a group of outputs which to all (or most) buyers of each are generally close substitutes for each other and distant substitutes for all other outputs. He also argues that geographical segmentation should be considered when measuring substitutability.",
+            "page": 553,
+            "section": "4.1 Research Context"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The operationalization is explicitly documented in Table 1 (Cr4 = total sales of 4 largest firms / total sales in business district). The methodological justification cites prior literature (Kim & Joo, 2013; Melville et al., 2007) for using industry concentration as an inverse proxy and provides theoretical rationale for the business district as the market unit. The limitation that restaurants in the same business district but serving different cuisine types may not be close competitors is acknowledged and addressed in the robustness check (Model 5).",
+        "evidence": [
+          {
+            "quote": "Cr4 Four-firm concentration ratio Total sales of the four largest firms/total sales in served business districts",
+            "page": 554,
+            "section": "Table 1"
+          },
+          {
+            "quote": "restaurants in the same business district but serving different cuisine types may not be close competitors. Thus, restaurants were identified as direct competitors when they were located in the same business district and served the same cuisine type.",
+            "page": 557,
+            "section": "5.3 Robustness Checks"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Market Position",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "sales (daily online sales of the restaurant)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "total sales in served business districts",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "sales rank (SalesRank)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides daily online sales for each restaurant and total sales in each business district. The researchers calculate market share (Mr) as the ratio of a restaurant's sales to total sales in its business district. In the robustness check, the platform's sales rank (SalesRank) is used as an alternative measure of market position.",
+        "evidence": [
+          {
+            "quote": "Mr denotes market share, reflecting the market position of firms (Liu & Yang, 2009). As we only considered the restaurant industry, we adopted the absolute market share (the ratio of a firm's sales to total sales in the served market) (Szymanski et al., 1993).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "Mr Market share Sales of restaurants/total sales in served business districts",
+            "page": 554,
+            "section": "Table 1"
+          },
+          {
+            "quote": "we further measured market position using sales rank (SalesRank in Table 4).",
+            "page": 558,
+            "section": "5.3 Robustness Checks"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "market position",
+            "used_by": "researchers",
+            "meaning": "A firm's position within its market, as characterized by market share (Hopkins, 1987)"
+          },
+          {
+            "term": "market share",
+            "used_by": "researchers",
+            "meaning": "The ratio of a firm's sales to total sales in the served market; used as the operational measure of market position"
+          },
+          {
+            "term": "high market position / low market position",
+            "used_by": "researchers",
+            "meaning": "Enterprises with above/below average market share in their business district; high position is more diagnostic of product quality and consumer preference fit"
+          },
+          {
+            "term": "sales rank",
+            "used_by": "platform and researchers",
+            "meaning": "A ranking of restaurants based on sales, used as an alternative measure of market position in robustness checks"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "market position refers to a firm's position within its market, as characterized by market share (Hopkins, 1987)",
+            "page": 545,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "Mr denotes market share, reflecting the market position of firms (Liu & Yang, 2009).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "a high market position is more diagnostic than a low market position. To illustrate, a low market position can be caused by either low product quality or narrow product positioning; by contrast, a high market position can be achieved only if the product is of high quality and matches most of consumers' preferences (Chen et al., 2011).",
+            "page": 550,
+            "section": "3.3 Managerial Responses and Market Position"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "different_names_same_phenomenon"
+        ],
+        "relationships": [
+          {
+            "practice_term": "market position",
+            "system_label": "market share (Mr = restaurant sales / total sales in business district)",
+            "relationship": "The paper explicitly defines market position as being 'characterized by market share' (citing Hopkins, 1987) and states that Mr 'reflects the market position of firms.' In this operationalization, market position and market share refer to the same underlying construct: the firm's relative standing in its local market as measured by its share of total sales.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "market position refers to a firm's position within its market, as characterized by market share (Hopkins, 1987)",
+            "page": 545,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "Mr denotes market share, reflecting the market position of firms (Liu & Yang, 2009).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The use of SalesRank as an alternative measure in Model 6 is framed as a robustness check ('To check the robustness of our results') rather than an explicit validation of the market share operationalization. The paper notes that consumers may not be aware of exact market share, but this is addressed as a robustness concern, not a validation procedure.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "other"
+        ],
+        "explanation": "The researchers use absolute market share (restaurant sales / total sales in business district) as the operational measure of market position, following prior literature (Liu & Yang, 2009; Szymanski et al., 1993). They adopt the platform's sales data to calculate this ratio. The choice of absolute market share (rather than relative or rank-based measures) is justified by the single-industry context.",
+        "evidence": [
+          {
+            "quote": "As we only considered the restaurant industry, we adopted the absolute market share (the ratio of a firm's sales to total sales in the served market) (Szymanski et al., 1993).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "To check the robustness of our results, we further measured market position using sales rank (SalesRank in Table 4).",
+            "page": 558,
+            "section": "5.3 Robustness Checks"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The operationalization is explicitly documented in Table 1. The methodological justification cites Hopkins (1987) for the market position-market share relationship, Liu & Yang (2009) for using market position in performance studies, and Szymanski et al. (1993) for the absolute market share measure. The limitation that consumers may not be aware of exact market share is acknowledged, and an alternative measure (SalesRank) is used in robustness checks.",
+        "evidence": [
+          {
+            "quote": "Mr Market share Sales of restaurants/total sales in served business districts",
+            "page": 554,
+            "section": "Table 1"
+          },
+          {
+            "quote": "consumers may not be aware of the exact market share of each restaurant. To check the robustness of our results, we further measured market position using sales rank (SalesRank in Table 4).",
+            "page": 558,
+            "section": "5.3 Robustness Checks"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Product Sales",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "daily online sales (RMB)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform (ABC.com) provides daily online sales figures for each restaurant in RMB. The researchers log-transform this value for analysis. This is the dependent variable in the study.",
+        "evidence": [
+          {
+            "quote": "The dependent variable was the daily online sales of the restaurant. The sales were log-transformed according to prior literature (Chevalier & Mayzlin, 2006; Lu et al., 2013).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "Sales Sales of restaurants Daily online sales of restaurants",
+            "page": 554,
+            "section": "Table 1"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "product sales",
+            "used_by": "researchers",
+            "meaning": "The revenue generated by a restaurant from selling its products (food and beverages) to consumers"
+          },
+          {
+            "term": "sales",
+            "used_by": "researchers and platform",
+            "meaning": "The daily online transaction revenue of a restaurant on the platform"
+          },
+          {
+            "term": "firm performance",
+            "used_by": "researchers",
+            "meaning": "A broader construct encompassing sales and revenue, used in the literature review to describe the outcome of managerial responses"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The dependent variable was the daily online sales of the restaurant.",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "focus on firm performance (sales and revenue), which is relevant to this study",
+            "page": 546,
+            "section": "2.1 Theoretical Foundation of Managerial Responses"
+          },
+          {
+            "quote": "Impact of Managerial Responses on Product Sales",
+            "page": 544,
+            "section": "Title"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "product sales",
+            "system_label": "daily online sales (RMB)",
+            "relationship": "The practice concept 'product sales' (total restaurant revenue) is operationalized using the platform's 'daily online sales' field, which captures only online transactions through ABC.com and excludes offline sales. The paper explicitly acknowledges this limitation. The relationship is a partial proxy: online sales approximate but do not fully represent total product sales.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The dependent variable was the daily online sales of the restaurant.",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "the sales data used in this study did not include offline sales, which should be obtained in future research to test the robustness of our results.",
+            "page": 561,
+            "section": "7.4 Limitations and Research Directions"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the sales measure is described. The log transformation is a standard data processing step justified by prior literature, not a validation procedure. The acknowledgment that offline sales are excluded is a limitation, not a validation.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers directly adopt the platform's 'daily online sales' field as their dependent variable (log-transformed). The platform's sales label becomes the researchers' analytical category for 'sales' without redefinition or recalculation from other data.",
+        "evidence": [
+          {
+            "quote": "The dependent variable was the daily online sales of the restaurant. The sales were log-transformed according to prior literature (Chevalier & Mayzlin, 2006; Lu et al., 2013).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "partial",
+        "limitations_acknowledged": "yes",
+        "explanation": "The operationalization is explicitly documented (daily online sales, log-transformed). The methodological justification for the log transformation cites prior literature (Chevalier & Mayzlin, 2006; Lu et al., 2013), but the justification for why online sales adequately represents the practice concept of 'product sales' is limited to the acknowledgment that offline sales are excluded. The limitation is explicitly stated.",
+        "evidence": [
+          {
+            "quote": "The sales were log-transformed according to prior literature (Chevalier & Mayzlin, 2006; Lu et al., 2013).",
+            "page": 554,
+            "section": "4.2 Empirical Model Specification"
+          },
+          {
+            "quote": "the sales data used in this study did not include offline sales, which should be obtained in future research to test the robustness of our results.",
+            "page": 561,
+            "section": "7.4 Limitations and Research Directions"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper does not explicitly state whether the platform provides the total sales in each business district directly or whether the researchers aggregate individual restaurant sales to compute it. The Table 1 description ('Total sales of the four largest firms/total sales in served business districts') implies aggregation, but the source of the denominator is not explicitly identified as a platform field vs. a researcher calculation.",
+      "The exact number of topics used in the LDA model is not specified in the main text, which affects the interpretation of the topic probability vectors used for cosine similarity."
+    ],
+    "references_to_supplementary_materials": [
+      "Appendix A provides the full experiment design (scenario text, manipulation details).",
+      "Appendix B provides full ANOVA results for the experiment (Tables B1, B2, B3).",
+      "Appendix C provides results of the response quality analysis (Table C1) including identity information variables (RepPIden, RepNIden).",
+      "Appendix D provides the full correlation matrix (Table D1)."
+    ]
+  },
+  "cross_category_dependencies": []
+}

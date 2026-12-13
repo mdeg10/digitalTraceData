@@ -1,0 +1,760 @@
+
+
+{
+  "publication": {
+    "title": "Effect of Market Information on Bidder Attrition in Online Auction Markets",
+    "year": 2022,
+    "doi": "10.25300/MISQ/2022/15136"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from an online auction platform, including bidder participation records, bid amounts, auction design parameters (lot size, duration), and market dynamics. The researchers use system-provided data to operationalize and study bidder attrition behavior in sequential online auctions.",
+    "evidence": [
+      {
+        "quote": "We collected data at the bidder level, and for each bidder, we tracked all the auctions the bidder participated in.",
+        "page": 1019,
+        "section": "Data and Measures"
+      },
+      {
+        "quote": "Data was collected from a well-established, reputable online auction platform owned by a large retailer. This auction house conducts many auctions selling identical items.",
+        "page": 1018,
+        "section": "Data and Measures"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Bidder attrition",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "BiddingTimeit",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "FinalBidit",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "AuctionDurationit",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "LotSizeit",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "NBit",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Pit",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The system-provided data labels are the raw auction records: bid timestamps, bid amounts, auction duration, lot size, number of bidders, and winning price. The observable outcome for attrition is whether a bidder submits a bid (participation) or not. The 'active' and 'inactive' states are researcher-created latent states, not system labels.",
+        "evidence": [
+          {
+            "quote": "For the tth auction in bidder i's sequence, t ∈ {1,2,…,Ti}, we recorded the following variables: the time the bidder placed their final bid (BiddingTimeit), the amount of the final bid (FinalBidit), auction j's duration (AuctionDurationit), the lot size for auction t (LotSizeit), total number of bidders in auction t (NBit), and auction t's winning bid, which is the price winners paid (Pit).",
+            "page": 1019,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "We define participation in an auction as submitting at least one bid in the auction.",
+            "page": 1019,
+            "section": "Data and Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "attrition",
+            "used_by": "researchers",
+            "meaning": "The decision by a bidder to stop participating in the auction sequence before it is over"
+          },
+          {
+            "term": "silent or latent attrition",
+            "used_by": "researchers",
+            "meaning": "Attrition known to the customer but not the firm, where the firm cannot directly observe when a customer has left"
+          },
+          {
+            "term": "active",
+            "used_by": "researchers",
+            "meaning": "A bidder who is still participating in the auction market"
+          },
+          {
+            "term": "inactive",
+            "used_by": "researchers",
+            "meaning": "A bidder who has left the auction market (absorbing state)"
+          },
+          {
+            "term": "exit",
+            "used_by": "researchers",
+            "meaning": "Leaving the auction sequence before it is over"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "This situation where the attrition is known to the customer but not the firm is referred to as silent or latent attrition (Schweidel & Knox, 2013).",
+            "page": 1011,
+            "section": "Introduction"
+          },
+          {
+            "quote": "We refer to these states as 'active' and 'inactive.' All bidders who participate in an auction market start in the 'active' state, and a few might transition into the 'inactive' state at some point in time.",
+            "page": 1021,
+            "section": "Model"
+          },
+          {
+            "quote": "our research is focused on understanding what drives auction participants to exit before the auction sequence is over",
+            "page": 1010,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "missing_record"
+        ],
+        "relationships": [
+          {
+            "practice_term": "attrition / leaving the auction market",
+            "system_label": "bid submission records (BiddingTimeit, FinalBidit)",
+            "relationship": "The practice concept of 'attrition' (leaving the auction market) has no corresponding system-provided record or label. The platform records bid submissions (participation events) but does not provide an explicit 'attrition' or 'churn' flag. The researchers must infer attrition from the absence of participation records using a latent state model.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The 'inactive' state is an absorbing state, meaning that once a bidder enters this state, they will stay there until the end of the auction sequence. This way of defining states captures the way attrition works, and the hidden Markov model mirrors the way that states are known to the bidders but not to the auctioneer or the researcher.",
+            "page": 1022,
+            "section": "Model"
+          },
+          {
+            "quote": "Bidders who leave the auction market certainly do not submit bids anymore, so their probability of participating is zero. On the other hand, there may be bidders who are still following the auction market but only decide to participate in some auctions.",
+            "page": 1023,
+            "section": "Model"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the attrition operationalization (inferring attrition from absence of participation) is explicitly reported. The MCMC convergence checks (trace plots, multiple chains) are model diagnostics, not validation of the label-to-concept mapping. The robustness check with another auction sequence tests whether substantive findings are similar, not whether the attrition operationalization is valid.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers create the latent 'active' and 'inactive' states as analytical categories that are not provided by the platform. They develop a hierarchical Bayesian hidden Markov model to stochastically infer the attrition state from participation patterns, establishing a probabilistic mapping between the absence of bid records and the practice concept of attrition.",
+        "evidence": [
+          {
+            "quote": "We use a flexible nonhomogeneous hidden Markov model, which models attrition through two latent states as shown in Figure 3. We refer to these states as 'active' and 'inactive.'",
+            "page": 1021,
+            "section": "Model"
+          },
+          {
+            "quote": "It is important to note that our estimation of the bidder's state, active or inactive, is probabilistic, meaning that we do not know with certainty if they have left the market or not. Our only assumption is that a bidder is still participating while the bidder is submitting bids.",
+            "page": 1021,
+            "section": "Model"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly document how the absence of bid records is used to infer attrition, explain the probabilistic nature of the state inference, and justify the use of a latent Markov model. They acknowledge the limitation that the state estimation is probabilistic and that bidders who are still following the market but not participating in a given auction create ambiguity.",
+        "evidence": [
+          {
+            "quote": "It is important to note that the estimation of a bidder's state, active or inactive, is probabilistic and captures the uncertainty about the bidder's actual state (Schweidel & Knox, 2013).",
+            "page": 1024,
+            "section": "Identification"
+          },
+          {
+            "quote": "On the other hand, there may be bidders who are still following the auction market but only decide to participate in some auctions. Since our focus is on investigating attrition from the overall sequence of auctions, and to simplify the model, we use a simple binomial distribution to model the probability of participating in a single given auction conditional on being active.",
+            "page": 1023,
+            "section": "Model"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Expected market supply",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "LotSizeit",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "AuctionDurationit",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides the lot size (number of items offered in each auction) and auction timing (start/end times). The NormalizedLotSize and TBA variables are researcher-created derived measures calculated from these platform-provided fields. NormalizedLotSize divides the current lot size by the maximum lot size observed by the bidder. TBA is the time gap between successive auctions.",
+        "evidence": [
+          {
+            "quote": "NormalizedLotSizeit is a measure calculated by dividing the lot size offered in bidder i's tth auction by the maximum lot size the bidder has observed in all prior participations in the sequence, including auction t.",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "TBAit is the time gap between the end time of bidder i's tth auction and the beginning time of the next auction in the sequence, regardless of the bidder's participation in the next auction.",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "the lot size for auction t (LotSizeit)",
+            "page": 1019,
+            "section": "Data and Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "expected market supply",
+            "used_by": "researchers",
+            "meaning": "Bidders' expectations about the available supply of items in future auctions"
+          },
+          {
+            "term": "supply uncertainty",
+            "used_by": "researchers",
+            "meaning": "Uncertainty about future supply arising from the time gap between successive auctions"
+          },
+          {
+            "term": "available supply of items",
+            "used_by": "researchers",
+            "meaning": "The quantity of items available for purchase in the auction sequence"
+          },
+          {
+            "term": "lot size",
+            "used_by": "platform/researchers",
+            "meaning": "The number of units offered in a single auction"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We posit that a longer time period between successive auctions increases supply uncertainty for bidders expecting future auctions selling identical items.",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "H1a: When low-value bidders expect a higher available supply of items, they are less likely to leave the auction market.",
+            "page": 1015,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "sellers determine the number of items to be sold in each auction, auction lot size, to maximize expected payoffs over an auction sequence",
+            "page": 1014,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "expected market supply / supply uncertainty",
+            "system_label": "LotSizeit, auction timing (used to calculate TBA)",
+            "relationship": "The system provides actual lot sizes and auction timing, which are used as observable indicators of bidders' expectations about future supply. The NormalizedLotSize captures relative supply changes as perceived by bidders, and TBA captures supply uncertainty from timing gaps. These are indicators/proxies for the unobservable practice concept of 'expected market supply' rather than direct measurements of it.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "This measure captures the effect of changes in market supply, as perceived by the bidders compared to what they have observed before.",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "Since the lot size in an auction is observable to bidders, we posit that changes in lot size could affect bidders' odds of attrition through two mechanisms.",
+            "page": 1014,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "bidders try to estimate available inventory by observing sellers' actions in auction markets and change their bidding behavior accordingly",
+            "page": 1014,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the supply expectation operationalization (using NormalizedLotSize and TBA as indicators of expected market supply) is explicitly reported. The robustness check with another auction sequence tests substantive findings, not the validity of the supply expectation measure.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "other"
+        ],
+        "explanation": "The researchers assume that observable market design parameters (lot size, auction timing) serve as the primary information cues through which bidders form expectations about market supply. They explicitly posit that bidders 'try to estimate available inventory by observing sellers' actions in auction markets.' The NormalizedLotSize is constructed to capture the relative change in supply as perceived by bidders, and TBA is used as an indicator of supply uncertainty. This is a theoretical assumption about information processing rather than a specific data-mapping rule.",
+        "evidence": [
+          {
+            "quote": "bidders try to estimate available inventory by observing sellers' actions in auction markets and change their bidding behavior accordingly (Goes et al., 2012).",
+            "page": 1014,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "bidders form expectations about future supply from various cues they observe—for example, time between successive auctions.",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document how NormalizedLotSize and TBA are calculated and how they represent bidders' expectations about supply. They provide a clear theoretical rationale (from prospect theory and consumer decision theory) for why these observable parameters serve as information cues for supply expectations. However, they do not acknowledge specific limitations of using these parameters as proxies for unobservable expectations.",
+        "evidence": [
+          {
+            "quote": "Since sellers usually do not reveal the size of their overall inventory for strategic reasons (Yin et al., 2009), bidders try to estimate available inventory by observing sellers' actions in auction markets and change their bidding behavior accordingly (Goes et al., 2012).",
+            "page": 1014,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "We posit that a longer time period between successive auctions increases supply uncertainty for bidders expecting future auctions selling identical items.",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Expected market demand",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "NBit",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "AuctionDurationit",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides the number of bidders in each auction (NBit) and the auction duration (AuctionDurationit). These are used directly as indicators of market demand and competition. No additional derived variables are created for this category beyond the raw platform fields.",
+        "evidence": [
+          {
+            "quote": "total number of bidders in auction t (NBit), and auction t's winning bid",
+            "page": 1019,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "NBit measures the total number of active bidders in auction t who participated by submitting a bid. This measure is observable, and we also argue that it is the right measure to use because bidders only observe active participants.",
+            "page": 1019,
+            "section": "Data and Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "expected market demand",
+            "used_by": "researchers",
+            "meaning": "Bidders' expectations about the level of demand and competition in future auctions"
+          },
+          {
+            "term": "bidding competition",
+            "used_by": "researchers",
+            "meaning": "The intensity of competitive bidding among participants"
+          },
+          {
+            "term": "number of participating bidders",
+            "used_by": "researchers",
+            "meaning": "The count of active bidders in an auction, used as a cue for future competition"
+          },
+          {
+            "term": "auction duration",
+            "used_by": "platform/researchers",
+            "meaning": "The time period during which an auction is open for bidding"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the number of participating bidders (Yao & Mela, 2008) has a positive impact on bidding competition in auctions (Bajari & Hortacsu, 2003).",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "In sequential auctions, where repeat bidders often come back in subsequent auctions (Goes et al., 2010), the number of participating bidders in a current auction provides a cue for the number of bidders and competition in future auctions.",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "expected market demand / bidding competition",
+            "system_label": "NBit, AuctionDurationit",
+            "relationship": "The system provides the actual number of bidders and auction duration, which are used as observable indicators of bidders' expectations about future demand and competition. The current auction's participant count and duration serve as cues for anticipated future competition rather than direct measurements of 'expected demand.'",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the number of participating bidders in a current auction provides a cue for the number of bidders and competition in future auctions. Therefore, upon observing more bidders in a current auction, bidders anticipate higher market demand and, as a result, fiercer competition over time.",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "a longer auction duration could influence bidders' perceptions of demand, competition, and winning probability in an auction market.",
+            "page": 1017,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the demand expectation operationalization (using NBit and AuctionDuration as indicators of expected market demand) is explicitly reported.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "other"
+        ],
+        "explanation": "The researchers assume that observable market parameters (number of bidders, auction duration) serve as information cues through which bidders form expectations about future demand and competition. They explicitly state that bidders use the current auction's participant count as a 'cue' for future competition and that auction duration influences perceptions of demand. This is a theoretical assumption about how bidders process observable market information to form expectations.",
+        "evidence": [
+          {
+            "quote": "the number of participating bidders in a current auction provides a cue for the number of bidders and competition in future auctions.",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "a longer auction duration could influence bidders' perceptions of demand, competition, and winning probability in an auction market.",
+            "page": 1017,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document how NBit and AuctionDuration are used as indicators of expected market demand and provide a clear theoretical rationale based on prior literature (Bajari & Hortacsu, 2003; Yao & Mela, 2008; Dholakia et al., 2002) for why these parameters influence bidders' demand expectations. They also justify the choice of NBit as the appropriate measure: 'bidders only observe active participants.'",
+        "evidence": [
+          {
+            "quote": "This measure is observable, and we also argue that it is the right measure to use because bidders only observe active participants.",
+            "page": 1019,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "prior research has shown that a higher number of bidders leads to a higher number of bids and eventually higher winning bids (Nekipelov, 2007). Therefore, the number of participating bidders (Yao & Mela, 2008) has a positive impact on bidding competition in auctions (Bajari & Hortacsu, 2003).",
+            "page": 1016,
+            "section": "Conceptual Framework"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Bidder participation experience",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "BiddingTimeit",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides bid timestamps (BiddingTimeit). The BidderDuration variable is researcher-created, calculated as the time since the bidder's first bid to the current auction's close time. The formula is: BidderDurationit = ActualCloseTimeit - BidTimei1.",
+        "evidence": [
+          {
+            "quote": "BidderDurationit is the time since a bidder started participation, and measures the number of days a bidder has been involved with the auction sequence. It is calculated as ActualCloseTimeit - BidTimei1.",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "the time the bidder placed their final bid (BiddingTimeit)",
+            "page": 1019,
+            "section": "Data and Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "participation experience",
+            "used_by": "researchers",
+            "meaning": "The accumulated experience a bidder gains through repeated participation in the auction market"
+          },
+          {
+            "term": "participation duration",
+            "used_by": "researchers",
+            "meaning": "The length of time a bidder has been active in the auction sequence"
+          },
+          {
+            "term": "frictional cost",
+            "used_by": "researchers (citing Hann & Terwiesch, 2003)",
+            "meaning": "The disutility of participating in repeated online transactions that increases over time"
+          },
+          {
+            "term": "waiting cost",
+            "used_by": "researchers",
+            "meaning": "The cost imposed on bidders by the time spent monitoring auctions"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "In auction markets, bidders gain experience through participation, which enables them to better estimate market demand and supply and other relevant market information.",
+            "page": 1018,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "Hann and Terwiesch (2003) define the disutility of participating in such repeated online transactions as frictional cost, which can have a significant effect on bidding behavior.",
+            "page": 1018,
+            "section": "Conceptual Framework"
+          },
+          {
+            "quote": "A longer time period spent in an auction market also imposes a waiting cost, which increases bidders' participation costs (Vakrat & Seidmann, 1999b)",
+            "page": 1018,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "participation experience / participation duration",
+            "system_label": "BiddingTimeit (bid timestamps)",
+            "relationship": "The system provides bid timestamps, from which the researchers calculate the elapsed time since first participation (BidderDuration). This calculated duration is used as an indicator of the practice concept of accumulated participation experience. The relationship is one of a derived temporal measure representing a broader experiential concept.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "BidderDurationit is the time since a bidder started participation, and measures the number of days a bidder has been involved with the auction sequence.",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "bidders' participation costs increase with the length of time they stay active in the auction market (measured as the length of time since placing their first bid in their first auction).",
+            "page": 1018,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the participation experience operationalization (using BidderDuration as an indicator of experience) is explicitly reported.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "not_reported",
+        "strategies": [],
+        "explanation": "The calculation of BidderDuration from bid timestamps is routine operationalization. The researchers do not describe a specific bridging strategy beyond the straightforward temporal calculation. The connection between elapsed time and 'experience' is assumed rather than explicitly addressed as a mapping problem.",
+        "evidence": []
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "partial",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document how BidderDuration is calculated and state that it measures participation duration. They provide theoretical justification for why duration matters (frictional costs, waiting costs, sunk costs). However, the justification for why elapsed time adequately captures 'experience' (which includes learning, strategy refinement, etc.) is partial - they assume duration is a proxy for experience without fully addressing the distinction between time spent and actual learning.",
+        "evidence": [
+          {
+            "quote": "BidderDurationit is the time since a bidder started participation, and measures the number of days a bidder has been involved with the auction sequence.",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "bidders' participation costs increase with the length of time they stay active in the auction market (measured as the length of time since placing their first bid in their first auction). This increase in participation costs could lead to a decrease in bidders' expected payoff from future participation.",
+            "page": 1018,
+            "section": "Conceptual Framework"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Bidder value heterogeneity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "FinalBidit",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides the final bid amount for each bidder in each auction (FinalBidit). The MWTP (Maximum Willingness to Pay) is researcher-created, calculated as the maximum bid submitted by a bidder across all their auction participations in the sequence. It is then discretized into 27 levels for the hierarchical model.",
+        "evidence": [
+          {
+            "quote": "the amount of the final bid (FinalBidit)",
+            "page": 1019,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "MWTPi is constructed ex post as the maximum bid submitted by a bidder in all the bidder's auction participations in the sequence. It is calculated as MWTPi = Max(FinalBid_i1, FinalBid_i2, …, FinalBid_iTi).",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "we discretized the MWTP variable. The discretization was done such that we had at least 25 bidders at each level; we used the weighted average of MWTP as the value for each level and performed the discretization to minimize the squared sum of deviations from the actual value. This gave us 27 different levels for MWTP.",
+            "page": 1023,
+            "section": "Model"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "bidder value",
+            "used_by": "researchers",
+            "meaning": "The underlying valuation or willingness to pay of a bidder for the auctioned item"
+          },
+          {
+            "term": "value heterogeneity",
+            "used_by": "researchers",
+            "meaning": "Differences among bidders in their valuations of the auctioned item"
+          },
+          {
+            "term": "willingness to pay (WTP)",
+            "used_by": "researchers",
+            "meaning": "The maximum price a bidder is willing to pay for the item"
+          },
+          {
+            "term": "high-value bidders",
+            "used_by": "researchers",
+            "meaning": "Bidders with higher WTP who are quality-sensitive and less patient"
+          },
+          {
+            "term": "low-value bidders",
+            "used_by": "researchers",
+            "meaning": "Bidders with lower WTP who are price-sensitive bargain hunters"
+          },
+          {
+            "term": "bargain-hunting",
+            "used_by": "researchers",
+            "meaning": "The behavior of low-value bidders seeking deals at lower prices"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "In online auctions, bidders are heterogeneous in their value, demand (Goes et al., 2010), and bidding behavior (Goes et al., 2012).",
+            "page": 1010,
+            "section": "Introduction"
+          },
+          {
+            "quote": "we assume that a bidder's maximum bid across all the auctions in a sequence represents the bidder's maximum willingness to pay (MWTP) and that bidders' MWTP bounds their valuations from below (Bapna et al., 2008; Jeitschko, 1999).",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "we assume that low-value consumers are price sensitive (Gopal et al., 2006; Lee, et al., 2008) and generally have lower search and participation costs compared to high-value bidders.",
+            "page": 1014,
+            "section": "Conceptual Framework"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "bidder value / willingness to pay",
+            "system_label": "FinalBidit (final bid amounts)",
+            "relationship": "The system provides observed bid amounts. The researchers use the maximum observed bid (MWTP) as a proxy/indicator for the bidder's true underlying value or willingness to pay. The paper explicitly states that MWTP 'bounds their valuations from below,' acknowledging that the observed maximum bid is a lower bound on true value, not an exact measurement. This is a proxy relationship, not an identity.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we assume that a bidder's maximum bid across all the auctions in a sequence represents the bidder's maximum willingness to pay (MWTP) and that bidders' MWTP bounds their valuations from below (Bapna et al., 2008; Jeitschko, 1999).",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "Since bidders' final bid in an auction represents their WTP in that auction (Goes et al., 2010), we only consider a bidder's final bid in any given auction.",
+            "page": 1019,
+            "section": "Data and Measures"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of MWTP as a measure of bidder value is explicitly reported. The researchers acknowledge that MWTP 'bounds their valuations from below' but do not provide empirical validation of this proxy relationship.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers create the MWTP measure as a researcher-defined analytical category that connects system-provided bid data to the practice concept of bidder value. They explicitly establish the assumption that maximum observed bids represent WTP, and they discretize MWTP into 27 levels to create a classification of bidder value types (high-value vs. low-value) for the hierarchical model. This creates a distinct analytical classification that is not provided by the platform.",
+        "evidence": [
+          {
+            "quote": "we assume that a bidder's maximum bid across all the auctions in a sequence represents the bidder's maximum willingness to pay (MWTP) and that bidders' MWTP bounds their valuations from below (Bapna et al., 2008; Jeitschko, 1999). MWTPi is constructed ex post as the maximum bid submitted by a bidder in all the bidder's auction participations in the sequence.",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "we discretized the MWTP variable. The discretization was done such that we had at least 25 bidders at each level; we used the weighted average of MWTP as the value for each level and performed the discretization to minimize the squared sum of deviations from the actual value. This gave us 27 different levels for MWTP, so the discretized MWTP values closely mimic the actual continuous values of the measure.",
+            "page": 1023,
+            "section": "Model"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly document how MWTP is calculated and state the assumption that it represents WTP. They provide a literature-based justification (Bapna et al., 2008; Jeitschko, 1999) for using maximum bids as a proxy for value. They acknowledge the limitation that MWTP 'bounds their valuations from below,' meaning it is a lower bound rather than an exact measure of true value.",
+        "evidence": [
+          {
+            "quote": "we assume that a bidder's maximum bid across all the auctions in a sequence represents the bidder's maximum willingness to pay (MWTP) and that bidders' MWTP bounds their valuations from below (Bapna et al., 2008; Jeitschko, 1999).",
+            "page": 1021,
+            "section": "Data and Measures"
+          },
+          {
+            "quote": "We use MWTPi as a proxy to measure bidder i's valuation.",
+            "page": 1021,
+            "section": "Data and Measures"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper does not explicitly distinguish whether the auction platform directly provides the 'number of bidders' (NBit) as a field or whether it is calculated by the researchers from bid records. The paper states 'This measure is observable' suggesting it is available in the data, but the exact mechanism of provision is not fully specified.",
+      "The relationship between 'auction duration' as a platform design parameter and its use as an indicator of 'expected market demand' involves an assumption that bidders interpret duration as a signal of demand/competition, which is theoretically motivated but not empirically validated as a perception measure."
+    ],
+    "references_to_supplementary_materials": []
+  },
+  "cross_category_dependencies": []
+}

@@ -1,0 +1,606 @@
+
+
+{
+  "publication": {
+    "title": "Does Help Help? An Empirical Analysis of Social Desirability Bias in Ratings",
+    "year": 2023,
+    "doi": "10.1287/isre.2020.0406"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from douban.com, a film and book review platform. The data includes system-provided ratings (1-5 stars), review-in-review (RIR) labels (helpful, unhelpful, text replies), review text, and user social network data. The researchers connect these system-provided data labels to practice terminology (social desirability bias, social recognition, perceived quality) and develop a structural model to isolate the RIR-induced social desirability bias in ratings.",
+    "evidence": [
+      {
+        "quote": "we model the rating in the world's largest film and book review platform, douban.com",
+        "page": 1055,
+        "section": "3.1. Setting"
+      },
+      {
+        "quote": "the RIR system allows users, including viewers and raters, to add helpful or unhelpful and write a short text reply to a rating to reveal their satisfaction with that rating",
+        "page": 1055,
+        "section": "3.1. Setting"
+      },
+      {
+        "quote": "This study aims to isolate this bias. Specifically, we develop and estimate a partially ordinal discrete choice model that allows rating responses to reflect a mixture of a conditional multinomial discrete choice model that captures the RIR-induced social desirability incentive and an ordinal discrete choice model that reflects the baseline incentive of quality perception.",
+        "page": 1052,
+        "section": "Abstract"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Rating valence",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "rating (one- to five-star scale)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "helpful",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "unhelpful",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "text replies",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The rating valence is the primary outcome, provided by the douban.com platform as a discrete 1-5 star scale. The RIR labels (helpful, unhelpful, text replies) are platform-provided categories that are directly used to operationalize the social desirability incentive in the rating model. The expected RIRs (p_irt, d_irt, n_irt) are constructed from these platform-provided RIR counts.",
+        "evidence": [
+          {
+            "quote": "the rating is scaled from one to five stars in an ordered, discrete manner; the more stars a rating has, the higher the level of satisfaction expressed by the rater",
+            "page": 1055,
+            "section": "3.1. Setting"
+          },
+          {
+            "quote": "For each rating, we collect how many helpful, unhelpful, and text replies are received each day for 180 days, starting from the posting day.",
+            "page": 1057,
+            "section": "3.2.4. Review-in-Review"
+          },
+          {
+            "quote": "the RIR system allows users, including viewers and raters, to add helpful or unhelpful and write a short text reply to a rating to reveal their satisfaction with that rating",
+            "page": 1055,
+            "section": "3.1. Setting"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "rating valence",
+            "used_by": "researchers",
+            "meaning": "The discrete 1-5 star rating that reflects the rater's perceived product quality and social desirability considerations"
+          },
+          {
+            "term": "social desirability bias",
+            "used_by": "researchers",
+            "meaning": "The tendency to report socially desirable answers; in this context, raters designing their rating to be more helpful, less unhelpful, and generate more text replies"
+          },
+          {
+            "term": "perceived quality",
+            "used_by": "researchers",
+            "meaning": "The rater's own experience-based evaluation of the product, which drives the baseline incentive for rating"
+          },
+          {
+            "term": "social recognition",
+            "used_by": "researchers",
+            "meaning": "The social approval or recognition that raters receive through RIRs from other users"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "This bias may exaggerate the reviews' inconsistency in reflecting the reviewers' perceived quality.",
+            "page": 1052,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "This suggests a social desirability bias in ratings attributable to the expected RIRs.",
+            "page": 1052,
+            "section": "Abstract"
+          },
+          {
+            "quote": "the ordinal component (i.e., the baseline incentive) reflects and controls for the classic rating generation process, that is, raters' rating to reflect the perceived quality determined by their own experience and the classic social influence",
+            "page": 1053,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "This system allows viewers to provide social recognition at a low cost to reviewers who create the primary reviews by clicking on phrases such as 'like,' 'dislike,' 'helpful,' and 'unhelpful' to add an RIR.",
+            "page": 1052,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "same_terminology",
+          "different_names_same_phenomenon"
+        ],
+        "relationships": [
+          {
+            "practice_term": "rating valence",
+            "system_label": "rating (one- to five-star scale)",
+            "relationship": "The platform's 'rating' on a 1-5 star scale is directly used by the researchers as 'rating valence' - the same construct with essentially identical terminology.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "social recognition / social desirability",
+            "system_label": "helpful, unhelpful, text replies (RIR counts)",
+            "relationship": "The platform provides discrete RIR labels (helpful, unhelpful, text replies) which the researchers explicitly equate with 'social recognition' and use as indicators of the 'social desirability incentive.' The paper states that RIRs represent 'the collected social recognition.'",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the rating is scaled from one to five stars in an ordered, discrete manner; the more stars a rating has, the higher the level of satisfaction expressed by the rater",
+            "page": 1055,
+            "section": "3.1. Setting"
+          },
+          {
+            "quote": "the cumulative number of RIRs, which represents the collected social recognition, is calculated and publicly displayed at the bottom of the primary review",
+            "page": 1052,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "This system allows viewers to provide social recognition at a low cost to reviewers who create the primary reviews by clicking on phrases such as 'like,' 'dislike,' 'helpful,' and 'unhelpful' to add an RIR.",
+            "page": 1052,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The paper describes robustness checks (alternative discount factors, hold-out samples, alternative product quality measures from IMDB and Goodreads) but these assess model stability and result robustness rather than the accuracy or reliability of the rating label-to-concept mapping. No procedure explicitly validates whether the 1-5 star rating accurately represents perceived quality or whether RIR counts accurately represent social recognition.",
+        "evidence": [
+          {
+            "quote": "To ease potential concerns about several fixed specifications and the data in developing the model, we run a variety of specifications to assess the robustness of our results. Specifically, we alternate the discount factor and the length of the future horizon in calculating the utility of expected RIRs. In addition, we use a hold-out sample for the first stage estimation and apply an alternative product quality measure by using IMDB and Goodreads scores.",
+            "page": 1066,
+            "section": "6.3. Model Comparison and Robustness"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels",
+          "other"
+        ],
+        "explanation": "The researchers directly adopt the platform's rating scale (1-5 stars) and RIR categories (helpful, unhelpful, text replies) as their analytical categories. Additionally, they develop a novel 'partially ordinal discrete choice framework' that explicitly connects the RIR data (system labels) to the social desirability practice concept by modeling the expected utility of RIRs as a non-ordinal incentive component, distinct from the ordinal quality perception component. This framework is the methodological bridge between system-provided RIR data and the practice concept of social desirability bias.",
+        "evidence": [
+          {
+            "quote": "we develop and estimate a partially ordinal discrete choice model that allows rating responses to reflect a mixture of a conditional multinomial discrete choice model that captures the RIR-induced social desirability incentive and an ordinal discrete choice model that reflects the baseline incentive of quality perception",
+            "page": 1052,
+            "section": "Abstract"
+          },
+          {
+            "quote": "The partially ordinal discrete choice framework allows a mixture of a conditional multinomial discrete choice and an ordinal discrete choice, wherein the dominance of the components of the mixture depends on individuals' heterogeneity.",
+            "page": 1053,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "we record the rating valence on a discrete one- to five-star scale",
+            "page": 1056,
+            "section": "3.2.1. Rating and Other Review Characteristics"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the relationship between the platform's rating scale and RIR labels and the practice concepts of perceived quality and social desirability. The methodological justification is explicit: the partially ordinal framework is justified by the argument that RIR-driven social desirability is non-ordinal (raters may prefer any rating valence that maximizes expected RIR utility, not necessarily the highest or lowest), while quality perception is ordinal. Limitations are acknowledged regarding the text reply measurement (counting only, without content analysis) and the restriction to the douban.com context.",
+        "evidence": [
+          {
+            "quote": "it is improper to assume that the rating alternatives, that is, one-star through five-star, are ordered and that the order is linearly related to the number of expected RIRs; for example, more expected helpful ratings predict a higher rating or predict a lower rating. Instead, raters may prefer the rating that provides them with the highest amount of expected utility derived from the expected RIRs",
+            "page": 1053,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "because of the data limitation of not having the body of text replies, we provide a rough measure of the text replies to each rating by simply counting, which pools different types of replies into one group",
+            "page": 1069,
+            "section": "8. Conclusions and Implications"
+          },
+          {
+            "quote": "Although our quantitative results may be restricted to the douban.com context only according to the generalizability framework of Lynch (1982), our qualitative evidence on substantive fronts and the normative implications based thereon are fairly general",
+            "page": 1069,
+            "section": "8. Conclusions and Implications"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Review-in-Review (RIR)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "helpful",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "unhelpful",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "text replies",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The RIR system on douban.com provides three discrete types of social recognition: 'helpful' (positive RIR), 'unhelpful' (negative RIR), and 'text replies' (written responses). These are platform-defined categories that users can apply to ratings. The counts of each type are collected daily for 180 days per rating.",
+        "evidence": [
+          {
+            "quote": "the RIR system allows users, including viewers and raters, to add helpful or unhelpful and write a short text reply to a rating to reveal their satisfaction with that rating",
+            "page": 1055,
+            "section": "3.1. Setting"
+          },
+          {
+            "quote": "For each rating, we collect how many helpful, unhelpful, and text replies are received each day for 180 days, starting from the posting day.",
+            "page": 1057,
+            "section": "3.2.4. Review-in-Review"
+          },
+          {
+            "quote": "This system allows viewers to provide social recognition at a low cost to reviewers who create the primary reviews by clicking on phrases such as 'like,' 'dislike,' 'helpful,' and 'unhelpful' to add an RIR.",
+            "page": 1052,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "review-in-review (RIR)",
+            "used_by": "researchers",
+            "meaning": "A feature that allows viewers to generate positive or negative evaluations for primary quality evaluations of a product (ratings and reviews)"
+          },
+          {
+            "term": "social recognition",
+            "used_by": "researchers",
+            "meaning": "The social approval or peer recognition that reviewers receive through RIRs; the cumulative number of RIRs represents the collected social recognition"
+          },
+          {
+            "term": "social desirability",
+            "used_by": "researchers",
+            "meaning": "The tendency to report socially desirable answers; in this context, the motivation to design ratings to gain more helpful and avoid unhelpful RIRs"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Review-in-review (RIR) is a feature that allows viewers to generate positive or negative evaluations for primary quality evaluations of a product (e.g., ratings and reviews).",
+            "page": 1052,
+            "section": "Abstract"
+          },
+          {
+            "quote": "the cumulative number of RIRs, which represents the collected social recognition, is calculated and publicly displayed at the bottom of the primary review",
+            "page": 1052,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "This bias may exaggerate the reviews' inconsistency in reflecting the reviewers' perceived quality.",
+            "page": 1052,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "provider_defined_category",
+          "different_names_same_phenomenon"
+        ],
+        "relationships": [
+          {
+            "practice_term": "social recognition",
+            "system_label": "helpful, unhelpful, text replies",
+            "relationship": "The platform defines three discrete RIR categories (helpful, unhelpful, text replies) that assign user interactions to defined groups. The researchers adopt these provider-defined categories and explicitly equate them with 'social recognition' - the platform's 'helpful' label represents positive social recognition, 'unhelpful' represents negative social recognition, and 'text replies' represent engagement-based recognition.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "This system allows viewers to provide social recognition at a low cost to reviewers who create the primary reviews by clicking on phrases such as 'like,' 'dislike,' 'helpful,' and 'unhelpful' to add an RIR.",
+            "page": 1052,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "the cumulative number of RIRs, which represents the collected social recognition, is calculated and publicly displayed at the bottom of the primary review",
+            "page": 1052,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "For some platforms, the recognition is directional, as users can provide both positive social recognition by adding like or helpful and negative one by adding dislike or 'unhelpful.'",
+            "page": 1052,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation procedure is described that assesses whether the RIR labels (helpful, unhelpful, text replies) accurately represent the practice concept of social recognition. The zero-inflated negative binomial model is used to predict RIR arrivals, and its fit is assessed, but this is a prediction model, not a validation of the label-to-concept mapping.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers directly adopt the platform's RIR categories (helpful, unhelpful, text replies) as their analytical categories for measuring social recognition. They do not redefine or reclassify these categories but use them as provided by the douban.com platform, explicitly equating them with 'social recognition' in their theoretical framework.",
+        "evidence": [
+          {
+            "quote": "the RIR system allows users, including viewers and raters, to add helpful or unhelpful and write a short text reply to a rating to reveal their satisfaction with that rating",
+            "page": 1055,
+            "section": "3.1. Setting"
+          },
+          {
+            "quote": "This system allows viewers to provide social recognition at a low cost to reviewers who create the primary reviews by clicking on phrases such as 'like,' 'dislike,' 'helpful,' and 'unhelpful' to add an RIR.",
+            "page": 1052,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the RIR system's structure and the three RIR types. The methodological justification is explicit: RIRs are justified as measures of social recognition because they represent peer approval at low cost, and the directional nature (positive/negative) is explained. A limitation is acknowledged regarding the text reply measurement: the researchers only count replies without analyzing their content, pooling different types of replies into one group.",
+        "evidence": [
+          {
+            "quote": "the RIR system allows users, including viewers and raters, to add helpful or unhelpful and write a short text reply to a rating to reveal their satisfaction with that rating. Satisfied users may reciprocate social recognition by adding a positive RIR (e.g., helpful) or at least not adding a negative RIR (e.g., unhelpful), whereas unsatisfied ones may react in the opposite direction.",
+            "page": 1055,
+            "section": "3.1. Setting"
+          },
+          {
+            "quote": "because of the data limitation of not having the body of text replies, we provide a rough measure of the text replies to each rating by simply counting, which pools different types of replies into one group. More detailed findings could be presented by disentangling the mixture by measuring the attitudes, sentiment, and other qualitative features of those replies through text mining",
+            "page": 1069,
+            "section": "8. Conclusions and Implications"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Sentiment",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "sentiment positive",
+            "source": "analysis_software"
+          },
+          {
+            "label": "sentiment negative",
+            "source": "analysis_software"
+          },
+          {
+            "label": "sentiment neutral",
+            "source": "analysis_software"
+          },
+          {
+            "label": "sentiment compound",
+            "source": "analysis_software"
+          },
+          {
+            "label": "subjectivity",
+            "source": "analysis_software"
+          },
+          {
+            "label": "readability (SMOG score)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The sentiment labels are generated by analysis software: VADER (Valence Aware Dictionary for Sentiment Reasoning) produces positive, negative, neutral, and compound scores; Google Natural Language and Amazon Comprehend produce three-class categorical sentiments; TextBlob produces a subjectivity score; and the TextSTAT library produces a SMOG readability score. These are all software-generated outputs, not platform-provided labels.",
+        "evidence": [
+          {
+            "quote": "we apply the naïve Bayes sentiment classifier Valence Aware Dictionary for Sentiment Reasoning (Hutto and Gilbert 2014) in the Natural Language Toolkit library in Python to label each review with three sentiment scores (i.e., positive, negative, and neutral) and calculate a compound score to represent its overall sentiment (a larger value represents a more positive sentiment).",
+            "page": 1056,
+            "section": "3.2.1. Rating and Other Review Characteristics"
+          },
+          {
+            "quote": "Three-class (positive, neutral, or negative) categorical sentiments based on Google Natural Language and Amazon Comprehend are also calculated for robustness checks",
+            "page": 1056,
+            "section": "3.2.1. Rating and Other Review Characteristics"
+          },
+          {
+            "quote": "Another popular library in Python, TextBlob (Loria et al. 2014), is applied to quantify subjectivity (a larger value represents more subjective text). A Simple Measure of Gobbledygook score (McLaughlin 1969) is calculated by the TextSTAT library (H¨uning 2005) to represent the readability of each review body",
+            "page": 1056,
+            "section": "3.2.1. Rating and Other Review Characteristics"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "sentiment",
+            "used_by": "researchers",
+            "meaning": "The overall emotional tone of the review text, representing the quality evaluation by reviewers in textual form"
+          },
+          {
+            "term": "positive",
+            "used_by": "researchers / analysis software",
+            "meaning": "A classification indicating the review expresses a positive evaluation"
+          },
+          {
+            "term": "neutral",
+            "used_by": "researchers / analysis software",
+            "meaning": "A classification indicating the review expresses a neutral evaluation"
+          },
+          {
+            "term": "negative",
+            "used_by": "researchers / analysis software",
+            "meaning": "A classification indicating the review expresses a negative evaluation"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "an RIR-featured rating is generated along with a text review, in which the text sentiment also reflects the quality evaluation by reviewers",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          },
+          {
+            "quote": "we follow the VADER model's three-class classification rule to artificially discretize it as one of the positive, neutral, or negative reviews (Hutto and Gilbert 2014).",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "same_terminology",
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "sentiment (positive, neutral, negative)",
+            "system_label": "Google Natural Language / Amazon Comprehend three-class categorical sentiments (positive, neutral, negative)",
+            "relationship": "The analysis software outputs use the same terminology ('positive', 'neutral', 'negative') as the practice concept of sentiment classification. The software labels directly match the practice terms.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "sentiment (positive, neutral, negative)",
+            "system_label": "VADER compound score (continuous)",
+            "relationship": "The VADER compound score is a continuous measure that the researchers discretize into three categories (positive, neutral, negative) following the VADER model's classification rule. This is a transformation from a continuous software output to discrete categories matching the practice concept.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we follow the VADER model's three-class classification rule to artificially discretize it as one of the positive, neutral, or negative reviews (Hutto and Gilbert 2014).",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          },
+          {
+            "quote": "Three-class (positive, neutral, or negative) categorical sentiments based on Google Natural Language and Amazon Comprehend are also calculated for robustness checks",
+            "page": 1056,
+            "section": "3.2.1. Rating and Other Review Characteristics"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The use of multiple sentiment classifiers (VADER, Google Natural Language, Amazon Comprehend) is explicitly described as a robustness check for the substantive findings, not as validation of the sentiment operationalization itself. The paper states these are 'calculated for robustness checks' and the sentiment analysis 'can serve as a robustness check for our main results.' No procedure explicitly assesses the accuracy or reliability of the sentiment labels as measures of the practice concept.",
+        "evidence": [
+          {
+            "quote": "Three-class (positive, neutral, or negative) categorical sentiments based on Google Natural Language and Amazon Comprehend are also calculated for robustness checks",
+            "page": 1056,
+            "section": "3.2.1. Rating and Other Review Characteristics"
+          },
+          {
+            "quote": "Because of the correlation and similar underlying data generation processes between sentiment and ratings, the results of this analysis can serve as a robustness check for our main results.",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers adopt the VADER model's existing three-class classification rule to discretize the continuous compound score into positive, neutral, and negative categories. They also adopt the Google Natural Language and Amazon Comprehend three-class sentiment categories as alternative measures. The researchers do not create new sentiment categories but follow the existing classification rules provided by the analysis software.",
+        "evidence": [
+          {
+            "quote": "we follow the VADER model's three-class classification rule to artificially discretize it as one of the positive, neutral, or negative reviews (Hutto and Gilbert 2014).",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          },
+          {
+            "quote": "We further adapt this sentiment model and our main model for rating to the framework of simultaneous equations model for a joint model of the discretized sentiment and rating, considering that these two decisions are made simultaneously and may correlate.",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "partial",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the sentiment operationalization (VADER, Google, Amazon classifiers) and the discretization rule. The methodological justification is partial: the paper justifies the use of sentiment as a robustness check based on the 'correlation and similar underlying data generation processes between sentiment and ratings,' but acknowledges that 'this analysis is not positioned as a main analysis; it does not add to the literature on modeling sentiment and sentiment bias due to the artificial processing involved and because the model does not reflect the natural generation process of sentiment.' This limitation directly concerns the operationalization (artificial discretization of a continuous measure).",
+        "evidence": [
+          {
+            "quote": "Because of the correlation and similar underlying data generation processes between sentiment and ratings, the results of this analysis can serve as a robustness check for our main results.",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          },
+          {
+            "quote": "this analysis is not positioned as a main analysis; it does not add to the literature on modeling sentiment and sentiment bias due to the artificial processing involved and because the model does not reflect the natural generation process of sentiment",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment (Endnote 27)"
+          },
+          {
+            "quote": "we follow the VADER model's three-class classification rule to artificially discretize it as one of the positive, neutral, or negative reviews",
+            "page": 1066,
+            "section": "6.4. Extended Analysis: Sentiment"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper references Online Appendices A1-A5 for technical details of the sieve estimator, model fit results, marginal effects, and joint model specifications. These supplementary materials are not available for systematic coding.",
+      "The exact VADER three-class classification thresholds (e.g., compound score > 0.05 for positive, < -0.05 for negative) are not specified in the main text; the paper only states they 'follow the VADER model's three-class classification rule.'",
+      "The paper mentions that the RIR feature applies only to ratings with review bodies meeting a minimum length threshold (350 Chinese words for books, 140 for movies), but the exact operationalization of 'RIR-featured ratings' as a data filter is described in Online Appendix A5."
+    ],
+    "references_to_supplementary_materials": [
+      "Online Appendix A1: Technical details of the sieve estimator and state transition model specifications for p_irt, d_irt, n_irt",
+      "Online Appendix A2: Robustness checks with alternative specifications (discount factors, horizon lengths, static characteristics)",
+      "Online Appendix A3: Simulation-based marginal effects of expected RIRs",
+      "Online Appendix A4: Sentiment model estimation results (Table A5) and joint model specifications",
+      "Online Appendix A5: Three-fold anomaly detection to confirm absence of bot raters"
+    ]
+  },
+  "cross_category_dependencies": [
+    {
+      "categories_involved": ["Rating valence", "Review-in-Review (RIR)"],
+      "shared_variable_or_measure": "Expected RIRs (p_irt, d_irt, n_irt) constructed from RIR state transition model",
+      "dependency_explanation": "The operationalization of social desirability bias in the rating model explicitly depends on the RIR category. The RIR data (helpful, unhelpful, text reply counts) is used in a first-stage semiparametric model to construct the expected RIRs (p_irt, d_irt, n_irt), which serve as the key inputs to the social desirability incentive component of the rating model. Without the RIR operationalization, the rating model's social desirability component cannot be constructed.",
+      "evidence": [
+        {
+          "quote": "Social-desiring raters obtain the expected RIRs, p_irt, d_irt, and n_irt, as the previously modeled transition probabilities are predicted conditional on rating valence r, which varies from one to five stars, and other state variables.",
+          "page": 1060,
+          "section": "4.1. Social Desirability Incentive"
+        },
+        {
+          "quote": "The first stage estimates the semiparametric model for the state transition of p_irt, d_irt, and n_irt. We apply the classic sieve estimator, typically adopted in unknown and nonparametric high-dimensional functions (Ai and Chen 2003, Chen 2007), together with the negative zero-inflated binomial framework for the count-data response, to fit the data. We then use the model with the best fit to calculate the expected RIRs, p_irt, d_irt, and n_irt, numerically, by taking the average of 1,000 times of simulated responses.",
+          "page": 1062,
+          "section": "5. Identification and Estimation Specification"
+        }
+      ]
+    },
+    {
+      "categories_involved": ["Rating valence", "Sentiment", "Review-in-Review (RIR)"],
+      "shared_variable_or_measure": "Expected RIRs (p_irt, d_irt, n_irt) and partially ordinal discrete choice model framework",
+      "dependency_explanation": "The sentiment model explicitly reuses the same RIR data and the same partially ordinal discrete choice model framework as the rating model. The paper states that the sentiment model is adapted from the rating model and that both are combined into a joint simultaneous equations system. The sentiment operationalization's social desirability component depends on the same expected RIRs constructed from the RIR category, and the model structure is shared between the two outcome categories.",
+      "evidence": [
+        {
+          "quote": "We further adapt this sentiment model and our main model for rating to the framework of simultaneous equations model for a joint model of the discretized sentiment and rating, considering that these two decisions are made simultaneously and may correlate.",
+          "page": 1066,
+          "section": "6.4. Extended Analysis: Sentiment"
+        },
+        {
+          "quote": "Because of the correlation and similar underlying data generation processes between sentiment and ratings, the results of this analysis can serve as a robustness check for our main results.",
+          "page": 1066,
+          "section": "6.4. Extended Analysis: Sentiment"
+        },
+        {
+          "quote": "the results of the sentiment in all models are qualitatively similar to that of rating, reviewers prefer to set the sentiment to have more expected helpful, fewer unhelpful, and more text replies",
+          "page": 1066,
+          "section": "6.4. Extended Analysis: Sentiment"
+        }
+      ]
+    }
+  ]
+}

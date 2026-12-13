@@ -1,0 +1,565 @@
+
+
+{
+  "publication": {
+    "title": "A Natural Disaster Reshapes Prosocial Microlending",
+    "year": 2025,
+    "doi": "10.1287/isre.2022.0723"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from Kiva.org, a prosocial microlending platform. The data includes structured records of individual microloan transactions with fields such as borrower's country, lender's country, microloan amount, fundraising start/end times, narratives, and loan activity categories. These are platform-generated digital trace records used to study lending behavior patterns before and after the 2014 Ebola outbreak.",
+    "evidence": [
+      {
+        "quote": "Our data were publicly available from Kiva.org (https://www.kiva.org/build/data-snapshots). The data set included pertinent details for each microloan requested (e.g., borrower's country, lender's country, microloan amount, microloan repayment terms, fundraising start time, fundraising end time, microloan narrative, and whether the microloan was raised by an individual borrower or a group of borrowers).",
+        "page": 1764,
+        "section": "4.2.1. Data"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Prosocial microlending",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "borrower's country",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "lender's country",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "microloan amount",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "microloan repayment terms",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "fundraising start time",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "fundraising end time",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "microloan narrative",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "group loan (individual borrower or group of borrowers)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "loan activity (148 categories)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "local lending partner",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "All data fields are provided by Kiva.org, the prosocial microlending platform. The platform supplies structured records for each microloan including borrower and lender country, loan amount, repayment terms, fundraising timestamps, narrative text, loan type (individual/group), activity category (148 predefined categories), and the associated local lending partner. These are the raw platform records from which the researchers derive their analytical measures.",
+        "evidence": [
+          {
+            "quote": "Our data set included pertinent details for each microloan requested (e.g., borrower's country, lender's country, microloan amount, microloan repayment terms, fundraising start time, fundraising end time, microloan narrative, and whether the microloan was raised by an individual borrower or a group of borrowers).",
+            "page": 1764,
+            "section": "4.2.1. Data"
+          },
+          {
+            "quote": "we added fixed effects for a detailed range of loan activities, encompassing a total of 148 categories, including both popular activities like 'general stores,' 'farming,' and 'pigs,' and less common ones such as 'cheese making,' 'film,' and 'tourism.'",
+            "page": 1765,
+            "section": "4.2.3. Control Variables"
+          },
+          {
+            "quote": "As to organizational factors, we added fixed effects for local lending partners to account for the heterogeneous ways in which these partners manage microloans",
+            "page": 1765,
+            "section": "4.2.3. Control Variables"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "prosocial microlending",
+            "used_by": "researchers",
+            "meaning": "the provision of uncollateralized, interest-free microloans to borrowers to carry out micro businesses, with a charitable nature"
+          },
+          {
+            "term": "microloan",
+            "used_by": "platform (Kiva) and researchers",
+            "meaning": "a small loan (starting at $25) provided to individuals in developing countries with limited access to formal financial resources"
+          },
+          {
+            "term": "lender",
+            "used_by": "platform (Kiva) and researchers",
+            "meaning": "an individual who provides funds to a borrower on the platform without receiving interest returns"
+          },
+          {
+            "term": "borrower",
+            "used_by": "platform (Kiva) and researchers",
+            "meaning": "an individual in a developing country who requests a microloan to start or sustain a small business"
+          },
+          {
+            "term": "average contribution size",
+            "used_by": "researchers",
+            "meaning": "the total loan amount divided by the number of contributing lenders, representing the degree of generosity exhibited by lenders"
+          },
+          {
+            "term": "average fundraising time per dollar",
+            "used_by": "researchers",
+            "meaning": "the total duration of the fundraising process divided by the loan amount, indicating the speed at which a loan goal is achieved"
+          },
+          {
+            "term": "turnover rate",
+            "used_by": "platform operators",
+            "meaning": "the speed at which loans are funded, repaid, and the funds are relented to new projects"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Prosocial microlending, the provision of uncollateralized microloans to borrowers to carry out micro businesses, has become an important means to alleviate poverty and promote economic growth in developing countries",
+            "page": 1760,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "the average contribution size, calculated as the total loan amount divided by the number of contributing lenders (i.e., the number of funding transactions for the loan); and two, the average fundraising time per dollar, determined by dividing the total duration of the fundraising process by the loan amount.",
+            "page": 1765,
+            "section": "4.2.2. Dependent Variables"
+          },
+          {
+            "quote": "The average contribution size represents the degree of generosity exhibited by lenders in offering funds, whereas the average fundraising time per dollar indicates the speed at which a loan goal is achieved.",
+            "page": 1765,
+            "section": "4.2.2. Dependent Variables"
+          },
+          {
+            "quote": "these two variables are crucial for enhancing the turnover rate (the speed at which loans are funded, repaid, and the funds are relented to new projects), a primary concern for operators, on platforms like Kiva",
+            "page": 1765,
+            "section": "4.2.2. Dependent Variables"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "different_names_same_phenomenon",
+          "provider_defined_category",
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "prosocial microloan",
+            "system_label": "microloan (loan record on Kiva.org)",
+            "relationship": "The platform labels records as 'loans' or 'microloans' while researchers specify them as 'prosocial microloans' to emphasize the interest-free, uncollateralized, charitable nature. Both refer to the same underlying phenomenon of a small loan transaction on the platform.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "loan activity / loan purpose",
+            "system_label": "148 loan activity categories (e.g., 'general stores,' 'farming,' 'pigs,' 'cheese making,' 'film,' 'tourism')",
+            "relationship": "Kiva provides 148 predefined activity categories that classify each loan. Researchers adopt these provider-defined categories as fixed effects in their model to control for variation in loan purposes.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "average contribution size (lender generosity)",
+            "system_label": "microloan amount, number of contributing lenders (funding transactions)",
+            "relationship": "The practice concept of lender generosity is operationalized as a derived measure (total loan amount divided by number of contributing lenders) calculated from platform-provided fields. The system provides the raw components but not the derived measure itself.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "average fundraising time per dollar (funding speed)",
+            "system_label": "fundraising start time, fundraising end time, microloan amount",
+            "relationship": "The practice concept of funding speed is operationalized as a derived measure (total duration divided by loan amount) calculated from platform-provided timestamps and amount. The system provides the raw components but not the derived measure itself.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Unlike traditional microloans, which have interest rates ranging from 5% to 60% per year, prosocial microlending involves providing small, uncollateralized, interest-free loans to individuals in need",
+            "page": 1761,
+            "section": "2.1. Prosocial Microlending"
+          },
+          {
+            "quote": "the average contribution size, calculated as the total loan amount divided by the number of contributing lenders (i.e., the number of funding transactions for the loan); and two, the average fundraising time per dollar, determined by dividing the total duration of the fundraising process by the loan amount.",
+            "page": 1765,
+            "section": "4.2.2. Dependent Variables"
+          },
+          {
+            "quote": "we added fixed effects for a detailed range of loan activities, encompassing a total of 148 categories, including both popular activities like 'general stores,' 'farming,' and 'pigs,' and less common ones such as 'cheese making,' 'film,' and 'tourism.'",
+            "page": 1765,
+            "section": "4.2.3. Control Variables"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation procedure is reported that directly assesses the accuracy, appropriateness, or reliability of the operationalization of prosocial microlending measures (average contribution size, average fundraising time per dollar). The operationalization is a straightforward arithmetic calculation from platform fields. The robustness checks (alternative control groups, different outbreak period definitions, alternative model specifications) test the robustness of the substantive findings (redistribution effect) rather than validating the measurement of the lending behavior itself. The randomized controlled experiment validates the underlying mechanism (prosocial motivation), not the operationalization of the lending measures.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels",
+          "relying_on_provider_labels"
+        ],
+        "explanation": "Researchers adopt Kiva.org's loan records directly as their unit of analysis, using the platform's 'microloan' records as representations of prosocial microlending transactions. They also rely on Kiva's provider-defined 148 loan activity categories and local lending partner classifications without independently redefining them, using them as fixed effects in the model.",
+        "evidence": [
+          {
+            "quote": "Our study is centered on Kiva.org, the world's foremost prosocial microlending platform. Kiva.org primarily targets individuals in developing countries who have limited access to funds, supporting their endeavors in microbusinesses",
+            "page": 1763,
+            "section": "4.1.1. Kiva.org"
+          },
+          {
+            "quote": "we added fixed effects for a detailed range of loan activities, encompassing a total of 148 categories",
+            "page": 1765,
+            "section": "4.2.3. Control Variables"
+          },
+          {
+            "quote": "we added fixed effects for local lending partners to account for the heterogeneous ways in which these partners manage microloans (e.g., handling of loan default risks).",
+            "page": 1765,
+            "section": "4.2.3. Control Variables"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly document which platform fields are used and how the dependent variables are calculated. They provide clear theoretical justification for why these measures represent the practice concept (contribution size = generosity, fundraising time per dollar = speed). They acknowledge a limitation regarding dynamic project-specific characteristics (e.g., remaining funding needed to achieve a loan goal) not being controlled, which directly affects the operationalization of lending behavior.",
+        "evidence": [
+          {
+            "quote": "the average contribution size, calculated as the total loan amount divided by the number of contributing lenders (i.e., the number of funding transactions for the loan); and two, the average fundraising time per dollar, determined by dividing the total duration of the fundraising process by the loan amount.",
+            "page": 1765,
+            "section": "4.2.2. Dependent Variables"
+          },
+          {
+            "quote": "The average contribution size represents the degree of generosity exhibited by lenders in offering funds, whereas the average fundraising time per dollar indicates the speed at which a loan goal is achieved. Collectively, they reflect the general preferences of lenders in prosocial microlending choices.",
+            "page": 1765,
+            "section": "4.2.2. Dependent Variables"
+          },
+          {
+            "quote": "although static project-specific characteristics (e.g., loan size, loan term, narrative length; see Section 4.2.3 for the details of all fixed effects and control variables) had been controlled in our model estimations, dynamic project-specific characteristics (e.g., remaining funding needed to achieve a loan goal) were not considered in the loan-level analyses.",
+            "page": 1777,
+            "section": "9.3. Limitations and Future Research"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Prosocial motivation",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "number of new deaths (in thousand)",
+            "source": "other: World Health Organization"
+          },
+          {
+            "label": "Search Volume Index (SVI)",
+            "source": "other: Google Trends"
+          }
+        ],
+        "explanation": "Prosocial motivation is an unobservable psychological construct. The researchers use two external data sources as proxies: the number of new Ebola deaths per month from WHO Ebola situation reports (as a measure of disaster severity proxying motivation intensity), and the Search Volume Index from Google Trends (as a measure of human attention proxying motivation intensity). Neither is a platform-provided label from Kiva.org.",
+        "evidence": [
+          {
+            "quote": "We measured the severity of the Ebola outbreak using the number of deaths caused by Ebola. Thus, in the DID model estimation, the dummy variable Post_Ebola_t was replaced with a variable indicating the number of new deaths in month t. The data of this variable were obtained from the WHO Ebola situation reports (World Health Organization 2015).",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          },
+          {
+            "quote": "the intensity of global human attention paid to the Ebola outbreak was measured by using the Search Volume Index (SVI) provided by Google Trends (https://www.google.com/trends).",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "prosocial motivation",
+            "used_by": "researchers",
+            "meaning": "the desire to enhance the well-being of other people, an other-focused psychological state in which people are focused on the goal of helping others"
+          },
+          {
+            "term": "intensity of prosocial motivation",
+            "used_by": "researchers",
+            "meaning": "the degree or strength of prosocial motivation, proxied by disaster severity (number of deaths) or human attention (SVI)"
+          },
+          {
+            "term": "empathy",
+            "used_by": "researchers (citing Hoffman 1984)",
+            "meaning": "being aware of another person's internal states and putting oneself in the place of another to experience his or her feeling"
+          },
+          {
+            "term": "outcome-focused",
+            "used_by": "researchers",
+            "meaning": "a telic state in which people push themselves toward achieving the goal of benefiting others"
+          },
+          {
+            "term": "other-focused",
+            "used_by": "researchers",
+            "meaning": "a psychological state in which people's attention is directed away from themselves and toward those who need help"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "prosocial motivation—the desire to enhance the well-being of other people—affects people's attention focus and cognitive processing in various contexts",
+            "page": 1761,
+            "section": "3. Theoretical Background and Hypothesis Development"
+          },
+          {
+            "quote": "prosocial motivation is an other-focused psychological state in which people are focused on the goal of helping others",
+            "page": 1761,
+            "section": "3. Theoretical Background and Hypothesis Development"
+          },
+          {
+            "quote": "when prosocially motivated, people are outcome-focused—they push themselves toward achieving the goal of benefiting others",
+            "page": 1761,
+            "section": "3. Theoretical Background and Hypothesis Development"
+          },
+          {
+            "quote": "We used the severity of the outbreak as a proxy for this intensity, based on the premise that more severe natural disasters generally evoke stronger prosocial motivation.",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "intensity of prosocial motivation",
+            "system_label": "number of new deaths (in thousand) from WHO Ebola situation reports",
+            "relationship": "The number of deaths is used as a proxy/indicator for the unobservable construct of prosocial motivation intensity. The relationship is explicitly stated as a proxy based on the theoretical premise that more severe disasters evoke stronger prosocial motivation. The death count does not directly measure motivation but approximates its intensity.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "intensity of prosocial motivation",
+            "system_label": "Search Volume Index (SVI) from Google Trends",
+            "relationship": "The SVI is used as a proxy/indicator for the intensity of prosocial motivation, based on the assumption that human attention to the disaster is highly correlated with the intensity of lenders' prosocial motivation. The SVI does not directly measure motivation but approximates it through search behavior.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We used the severity of the outbreak as a proxy for this intensity, based on the premise that more severe natural disasters generally evoke stronger prosocial motivation.",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          },
+          {
+            "quote": "as the intensity of lenders' prosocial motivation triggered by the Ebola outbreak was likely to be highly correlated with their attention paid to the disaster, we also conducted a set of analyses using human attention as a proxy for the intensity of lenders' prosocial motivation.",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation procedure is reported that directly assesses the accuracy or reliability of the proxy measures (death counts, SVI) for prosocial motivation. The randomized controlled experiment validates the theoretical mechanism (that disaster triggers prosocial motivation which affects lending choices) but does not validate the specific proxy operationalization used in the observational analysis. The dose-response pattern (more deaths → stronger effects) supports the proxy relationship but is not framed as a validation of the measurement.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "consulting_external_sources"
+        ],
+        "explanation": "The researchers consult external data sources (WHO Ebola situation reports for death counts, Google Trends for SVI) to operationalize the unobservable construct of prosocial motivation intensity. They explicitly state the theoretical rationale for using these external measures as proxies for the psychological construct.",
+        "evidence": [
+          {
+            "quote": "The data of this variable were obtained from the WHO Ebola situation reports (World Health Organization 2015).",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          },
+          {
+            "quote": "the intensity of global human attention paid to the Ebola outbreak was measured by using the Search Volume Index (SVI) provided by Google Trends (https://www.google.com/trends).",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document the proxy relationship between external data (death counts, SVI) and the practice concept of prosocial motivation intensity. They provide a clear theoretical justification: 'more severe natural disasters generally evoke stronger prosocial motivation' and 'the intensity of lenders' prosocial motivation triggered by the Ebola outbreak was likely to be highly correlated with their attention paid to the disaster.' No specific limitations are acknowledged regarding the proxy measures for prosocial motivation.",
+        "evidence": [
+          {
+            "quote": "We used the severity of the outbreak as a proxy for this intensity, based on the premise that more severe natural disasters generally evoke stronger prosocial motivation.",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          },
+          {
+            "quote": "as the intensity of lenders' prosocial motivation triggered by the Ebola outbreak was likely to be highly correlated with their attention paid to the disaster, we also conducted a set of analyses using human attention as a proxy for the intensity of lenders' prosocial motivation.",
+            "page": 1771,
+            "section": "6.2. Intensity of Prosocial Motivation"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Geographic distance to disaster",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Distance (measured in thousand miles)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The geographic distance variable is calculated by the researchers, not provided by any platform or data system. The paper states 'Distance is measured in thousand miles' in Table 3 notes. The researchers calculated geographical distances between unaffected African countries and the Ebola-affected region (Guinea, Liberia, Sierra Leone). This is a researcher-created spatial measure, not a system-provided label.",
+        "evidence": [
+          {
+            "quote": "Distance is measured in thousand miles.",
+            "page": 1770,
+        "section": "Table 3 (Notes)"
+          },
+          {
+            "quote": "we leveraged data on all unaffected African countries and calculated their geographical distances to the affected region.",
+            "page": 1771,
+            "section": "6.3. Geographic Distance to Disaster"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "geographic distance to disaster",
+            "used_by": "researchers",
+            "meaning": "the geographical proximity or distance between a borrower's region and the disaster-affected region, which determines the gradient of attention and funding"
+          },
+          {
+            "term": "inner surrounding regions",
+            "used_by": "researchers",
+            "meaning": "regions geographically close to the disaster-affected region (unaffected West African countries), which receive redirected prosocial attention"
+          },
+          {
+            "term": "outer surrounding regions",
+            "used_by": "researchers",
+            "meaning": "regions geographically far from the disaster-affected region (East African countries), which lose prosocial attention and funding"
+          },
+          {
+            "term": "gradient fashion",
+            "used_by": "researchers (citing LaBerge and Brown 1989)",
+            "meaning": "the pattern by which attention paid to surrounding regions attenuates as distance from the disaster increases"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "lenders' attention paid to the surrounding regions is distributed in a gradient fashion associated with their geographical distance to the disaster.",
+            "page": 1760,
+            "section": "Abstract"
+          },
+          {
+            "quote": "If we divide surrounding regions into inner and outer segments based on their proximity to the affected region, borrowers located at the outer surrounding regions (i.e., with a considerable distance from the disaster) are likely to fall beyond the sight of lenders and may not be able to benefit from the disaster.",
+            "page": 1762,
+            "section": "3. Theoretical Background and Hypothesis Development"
+          },
+          {
+            "quote": "the amount of gained attention in the surrounding regions is negatively associated with its distance to the disaster (LaBerge and Brown 1989)",
+            "page": 1761,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "geographic distance to disaster / geographical proximity",
+            "system_label": "Distance (measured in thousand miles) - researcher-created variable",
+            "relationship": "The practice concept of geographic proximity to the disaster is operationalized by a researcher-calculated spatial distance measure (in thousand miles) between countries. This is not a system-provided label but a researcher-created variable that directly represents the practice concept. The relationship is one of direct operationalization: the calculated distance IS the geographic distance.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we leveraged data on all unaffected African countries and calculated their geographical distances to the affected region. We then tested whether geographical distance to the disaster influenced the average contribution size and the average fundraising time per dollar for microloans after the Ebola outbreak.",
+            "page": 1771,
+            "section": "6.3. Geographic Distance to Disaster"
+          },
+          {
+            "quote": "Distance is measured in thousand miles.",
+            "page": 1770,
+            "section": "Table 3 (Notes)"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation procedure is reported for the geographic distance measure. The distance is a straightforward spatial calculation between country locations. The gradient pattern (closer countries benefit more, farther countries benefit less) is the substantive finding being tested, not a validation of the distance measure itself.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers create spatial analytical categories (inner surrounding regions vs. outer surrounding regions) based on their proximity to the affected region. They also create a continuous distance variable (in thousand miles) to test the gradient hypothesis. These categories and measures are not supplied by any platform or data provider but are developed by the researchers to connect geographic data to the practice concept of attention gradient.",
+        "evidence": [
+          {
+            "quote": "If we divide surrounding regions into inner and outer segments based on their proximity to the affected region, borrowers located at the outer surrounding regions (i.e., with a considerable distance from the disaster) are likely to fall beyond the sight of lenders and may not be able to benefit from the disaster.",
+            "page": 1762,
+            "section": "3. Theoretical Background and Hypothesis Development"
+          },
+          {
+            "quote": "we leveraged data on all unaffected African countries and calculated their geographical distances to the affected region.",
+            "page": 1771,
+            "section": "6.3. Geographic Distance to Disaster"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document how geographic distance is measured (in thousand miles) and how it is used to test the gradient hypothesis. They provide a clear theoretical justification based on attentional research (LaBerge and Brown 1989) for why attention decays with distance, and reference prior literature on spatially biased search strategies. No specific limitations are acknowledged regarding the distance operationalization.",
+        "evidence": [
+          {
+            "quote": "the amount of gained attention in the surrounding regions is negatively associated with its distance to the disaster (LaBerge and Brown 1989)",
+            "page": 1761,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "Existing literature has demonstrated such spatially biased search strategy for selecting alternative targets in diverse fields (e.g., Chakrabarti and Mitchell 2013, Meyners et al. 2017). It is also suggested that, instead of absolute distance, decision making is sometimes more significantly influenced by relative geographic proximity (Meyners et al. 2017).",
+            "page": 1762,
+            "section": "3. Theoretical Background and Hypothesis Development"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper references extensive supplementary materials (Web Appendices A-E) containing additional analyses, variable definitions (Table A1), descriptive statistics (Table A2), and detailed robustness checks. These are not included in the provided main text and could contain additional operationalization details or validation procedures.",
+      "The exact method of calculating geographic distances (e.g., capital-to-capital, centroid-to-centroid, or border-to-border) is not specified in the main text, only that 'Distance is measured in thousand miles.'",
+      "The paper mentions a 'refined SVI based on the geographical locations of lenders for each loan' in Web Appendix C2, but the main text does not detail how this refined measure was constructed."
+    ],
+    "references_to_supplementary_materials": [
+      "Web Appendix A: Variable definitions (Table A1), descriptive statistics (Table A2), list of treatment and control countries",
+      "Web Appendix B: Complete regression results (Table B1), map visualization (Figure B1)",
+      "Web Appendix C: Mechanism test details (C1: individual lender analysis, C2: SVI analyses, C3: RCT design and results)",
+      "Web Appendix D: Additional analyses (D1: experienced African loan funders, D2: lenders' preparatory support, D3: borrower migration, D4: other natural disasters, D5: other significant events)",
+      "Web Appendix E: Robustness checks, sensitivity tests, and falsification tests"
+    ]
+  },
+  "cross_category_dependencies": []
+}

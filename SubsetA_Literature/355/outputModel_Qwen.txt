@@ -1,0 +1,549 @@
+
+
+{
+  "publication": {
+    "title": "Sponsored Tasks and Solver Participation in Crowdsourcing Contests",
+    "year": 2025,
+    "doi": "10.1287/isre.2021.0246"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data collected from the crowdsourcing platform crowdspring, including task-level records (prize amount, sponsorship status, posting/ending times, descriptions) and solution-level records (submission times, solver identities, seeker ratings). The researchers connect these system-provided data fields with practice terminology such as solver ability, competition intensity, and solver experience to study participation behavior in crowdsourcing contests.",
+    "evidence": [
+      {
+        "quote": "We have obtained detailed information regarding tasks and solutions. Task information includes the prize amount, description, posting and ending times of each task, and whether the task is sponsored. Solution information includes when and by which solver each solution was submitted.",
+        "page": 698,
+        "section": "4. Data and Measures"
+      },
+      {
+        "quote": "We collected 9,948 tasks posted from April 2010 to March 2015 and focused exclusively on public tasks because solver participation dynamics differ significantly between public and private tasks",
+        "page": 698,
+        "section": "4. Data and Measures"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Sponsorship",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Sponsorship (binary: 1 = sponsored, 0 = not sponsored)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "package (Economic, Standard, Pro)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform crowdspring provides a binary sponsorship status for each task, determined by whether the seeker selected a package that includes the sponsorship feature. The platform also provides package information (Economic, Standard, Pro) which is used as a fixed effect in the models. The sponsorship status is a platform-defined attribute of each task listing.",
+        "evidence": [
+          {
+            "quote": "We use a binary variable to capture whether a task is sponsored, with one being sponsored and zero being not sponsored.",
+            "page": 698,
+            "section": "4.2. Independent and Control Variables"
+          },
+          {
+            "quote": "When posting tasks on the platform, seekers can choose from three different packages: Economic, Standard, and Pro. Each package allows seekers to select specific features, such as sponsorship and search engine exclusion, for their tasks.",
+            "page": 698,
+            "section": "4. Data and Measures"
+          },
+          {
+            "quote": "Task information includes the prize amount, description, posting and ending times of each task, and whether the task is sponsored.",
+            "page": 698,
+            "section": "4. Data and Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "sponsorship",
+            "used_by": "platform and researchers",
+            "meaning": "A paid feature whereby seekers pay an extra fee to the platform to highlight their tasks with prominent colors, fonts, or special positions on task lists to attract solvers' attention."
+          },
+          {
+            "term": "sponsored tasks",
+            "used_by": "platform and researchers",
+            "meaning": "Tasks that have been highlighted via the platform's sponsorship program, typically displayed with prominent colors and fonts or given special positions such as the top of a page."
+          },
+          {
+            "term": "sponsorship program",
+            "used_by": "platform",
+            "meaning": "The platform's paid service under which seekers can promote their tasks to increase solver awareness and participation."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "many crowdsourcing platforms offer sponsorship programs under which seekers pay an extra fee for highlighting their tasks to draw solvers' attention",
+            "page": 693,
+            "section": "Abstract"
+          },
+          {
+            "quote": "Sponsored tasks are typically highlighted with prominent colors and fonts or given special positions on the task lists, such as the top of a page, to attract solvers' attention.",
+            "page": 694,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "provider_defined_category"
+        ],
+        "relationships": [
+          {
+            "practice_term": "sponsorship",
+            "system_label": "Sponsorship (binary: 1 = sponsored, 0 = not sponsored)",
+            "relationship": "The platform defines a discrete binary category (sponsored vs. unsponsored) as part of its package system. The researchers adopt this provider-defined category directly as their analytical independent variable without redefining it. The terminology used by the platform and the researchers is essentially identical.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We use a binary variable to capture whether a task is sponsored, with one being sponsored and zero being not sponsored.",
+            "page": 698,
+            "section": "4.2. Independent and Control Variables"
+          },
+          {
+            "quote": "Each package allows seekers to select specific features, such as sponsorship and search engine exclusion, for their tasks.",
+            "page": 698,
+            "section": "4. Data and Measures"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the sponsorship operationalization is reported. The IV estimation addresses endogeneity of the sponsorship variable for causal identification, but does not validate the label-to-concept mapping itself.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels",
+          "relying_on_provider_labels"
+        ],
+        "explanation": "The researchers directly adopt the platform's binary sponsorship status as their analytical variable without creating a new category. They rely on the platform's definition of what constitutes a sponsored task (highlighting with color/font or special positioning) without independently redefining it.",
+        "evidence": [
+          {
+            "quote": "We use a binary variable to capture whether a task is sponsored, with one being sponsored and zero being not sponsored.",
+            "page": 698,
+            "section": "4.2. Independent and Control Variables"
+          },
+          {
+            "quote": "Sponsored tasks are typically highlighted with prominent colors and fonts or given special positions on the task lists, such as the top of a page, to attract solvers' attention.",
+            "page": 694,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document the sponsorship variable as a binary platform-provided indicator. The methodological justification is explicit: the paper develops a theoretical framework (exposure effect vs. anticipated-competition effect) explaining why sponsorship should influence participation differently depending on prize amount and solver ability. No limitations specific to the sponsorship label or its operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "We use a binary variable to capture whether a task is sponsored, with one being sponsored and zero being not sponsored.",
+            "page": 698,
+            "section": "4.2. Independent and Control Variables"
+          },
+          {
+            "quote": "Sponsorship could influence task participation in two ways. First, similar to sponsored advertisements on search engines (e.g., Bing and Google) and e-commerce platforms (e.g., Taobao), the sponsorship of a task on a crowdsourcing platform can increase its exposure and make more solvers aware of the task.",
+            "page": 697,
+            "section": "3.1. Effects on Number of Solvers"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Solver ability",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "winning history (which solvers won which tasks)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "ratings (1–5 scale assigned by seekers to submissions)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides records of which solvers won tasks (winning history) and seeker-assigned ratings (1–5) for each submission. These platform-provided data fields are used by the researchers to construct their ability classification. The primary measure uses winning history; the alternative robustness measure uses average ratings.",
+        "evidence": [
+          {
+            "quote": "Following the existing literature (see, e.g., Chen et al. 2021), we proxy a participant's ability with prior winning experience before a focal task.",
+            "page": 698,
+            "section": "4.1. Dependent Variables"
+          },
+          {
+            "quote": "On crowdspring, seekers evaluate submissions by giving ratings between 1 and 5. The ratings reflect solvers' abilities.",
+            "page": 704,
+            "section": "6.2. Robustness Checks"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "high-ability solvers",
+            "used_by": "researchers",
+            "meaning": "Solvers who have won at least once before joining a focal task. Used as a proxy for solvers with demonstrated skill and experience in producing satisfactory solutions."
+          },
+          {
+            "term": "low-ability solvers",
+            "used_by": "researchers",
+            "meaning": "Solvers who have never won before joining a focal task. Used as a proxy for solvers without demonstrated success in producing satisfactory solutions."
+          },
+          {
+            "term": "solver ability",
+            "used_by": "researchers",
+            "meaning": "The underlying construct representing a solver's skill, competence, and capacity to produce solutions that satisfy seekers' requirements in crowdsourcing contests."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We call the solvers who have won at least once before joining a focal task high-ability solvers and solvers who have never won low-ability solvers.",
+            "page": 698,
+            "section": "4.1. Dependent Variables"
+          },
+          {
+            "quote": "High-ability solvers usually provide better solutions, making their participation another important dimension for seekers",
+            "page": 696,
+            "section": "3. Relationships Between Sponsorship and Participation in Crowdsourcing Contests"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "solver ability (high-ability / low-ability)",
+            "system_label": "winning history (prior wins before focal task)",
+            "relationship": "The platform's winning record is used as a proxy for the broader practice concept of solver ability. The paper explicitly states that winning experience is used to 'proxy' ability. A winning record is an observable indicator of ability but is not identical to ability itself, as it captures only demonstrated success in prior contests rather than the full range of a solver's competence.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Following the existing literature (see, e.g., Chen et al. 2021), we proxy a participant's ability with prior winning experience before a focal task.",
+            "page": 698,
+            "section": "4.1. Dependent Variables"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "An alternative ratings-based measure is used in a robustness check (Column C6 in Table 5), but the paper presents this as testing whether substantive findings remain consistent, not as validating the accuracy or reliability of the winning-history-based ability operationalization. Per the strict validation rule, an alternative measure used to test robustness of findings does not constitute validation of the operationalization.",
+        "evidence": [
+          {
+            "quote": "Finally, we also use a propensity-score-matching (PSM) technique (Rosenbaum and Rubin 1983) to show the robustness of our finding.",
+            "page": 704,
+            "section": "6.2. Robustness Checks"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers create a binary analytical classification (high-ability vs. low-ability solvers) that is not supplied by the platform. The platform provides raw winning records, but the categorization into 'high-ability' and 'low-ability' solvers is a researcher-defined analytical category that connects system-provided data (winning history) to the practice concept of solver ability. The explicit rule (won at least once = high-ability; never won = low-ability) establishes this new classification.",
+        "evidence": [
+          {
+            "quote": "In particular, we place solvers into two categories: high-ability solvers and low-ability solvers. We call the solvers who have won at least once before joining a focal task high-ability solvers and solvers who have never won low-ability solvers.",
+            "page": 698,
+            "section": "4.1. Dependent Variables"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document the operationalization: winning history is used as a proxy for ability, with a clear binary rule (won at least once vs. never won). The methodological justification is explicit: they reference prior literature (Chen et al. 2021) and explain the theoretical logic that high-ability solvers provide better solutions and that winning history indicates demonstrated competence. No limitations specific to the ability proxy are acknowledged.",
+        "evidence": [
+          {
+            "quote": "Following the existing literature (see, e.g., Chen et al. 2021), we proxy a participant's ability with prior winning experience before a focal task.",
+            "page": 698,
+            "section": "4.1. Dependent Variables"
+          },
+          {
+            "quote": "High-ability solvers usually provide better solutions, making their participation another important dimension for seekers (Terwiesch and Xu 2008, Liu et al. 2014).",
+            "page": 696,
+            "section": "3. Relationships Between Sponsorship and Participation in Crowdsourcing Contests"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Observed Competition Intensity (OCI)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "solution ratings (1–5, assigned by seekers)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "solutions (individual submissions with associated ratings)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides individual solution records, each with a seeker-assigned rating on a 1–5 scale. These are publicly available on the platform. The researchers use the count of solutions with ratings greater than three as their OCI measure. The individual ratings and solution records are platform-provided data fields.",
+        "evidence": [
+          {
+            "quote": "In the tasks we are examining, both the solutions and the seekers' ratings of solution quality are publicly available on the platform, allowing solvers to easily infer competition intensity.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          },
+          {
+            "quote": "On crowdspring, seekers evaluate submissions by giving ratings between 1 and 5.",
+            "page": 704,
+            "section": "6.2. Robustness Checks"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "Observed Competition Intensity (OCI)",
+            "used_by": "researchers",
+            "meaning": "The current level of competition in a task as observable by potential solvers, measured by the number of solutions that have received ratings greater than three from the seeker. Represents the quality and quantity of existing submissions that a solver can observe before deciding to join."
+          },
+          {
+            "term": "competition intensity",
+            "used_by": "researchers",
+            "meaning": "The degree of competitive pressure in a task, reflecting how many high-quality solutions already exist and how difficult it would be for a new solver to produce a winning submission."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Before joining a focal task, potential solvers can observe the current competition intensity (that we term OCI) as tasks progress, and this information may influence their decisions to join.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          },
+          {
+            "quote": "A higher number of such solutions indicates a greater OCI, which can influence solvers' decisions to join.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "multiple_records_one_concept"
+        ],
+        "relationships": [
+          {
+            "practice_term": "Observed Competition Intensity (OCI) / competition intensity",
+            "system_label": "solution ratings (individual 1–5 ratings for each solution)",
+            "relationship": "Multiple individual solution records, each with a seeker-assigned rating, are combined (counted) to operationalize the single practice concept of competition intensity. Specifically, all solutions with ratings greater than three are counted to produce a single OCI value per task per day. The individual rating records are distinct system records that jointly represent the aggregate concept of how competitive a task currently is.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We measure OCI by counting the number of solutions with ratings greater than three.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          },
+          {
+            "quote": "Most ratings are assigned within a day, enabling solvers to gauge the prevailing competition accurately.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the OCI operationalization is reported. The threshold of ratings greater than three is stated but not validated against an external measure of competition intensity or through manual checks.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories",
+          "explicit_classification_rules"
+        ],
+        "explanation": "The researchers create the analytical category 'Observed Competition Intensity' which is not a platform-provided label. The platform provides individual solution ratings, but the concept of OCI as an aggregate competition measure is researcher-defined. Additionally, they establish an explicit classification rule: only solutions with ratings greater than three are counted toward OCI, providing a clear threshold for which records contribute to the measure.",
+        "evidence": [
+          {
+            "quote": "We measure OCI by counting the number of solutions with ratings greater than three.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          },
+          {
+            "quote": "Before joining a focal task, potential solvers can observe the current competition intensity (that we term OCI) as tasks progress",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The operationalization is explicitly documented with a clear formula (count of solutions with ratings > 3). The methodological justification is explicit: the authors explain that OCI represents what solvers can observe before joining, that ratings are assigned within a day enabling accurate gauging, and that higher OCI indicates greater competition that influences joining decisions. No limitations specific to the OCI measure are acknowledged.",
+        "evidence": [
+          {
+            "quote": "We measure OCI by counting the number of solutions with ratings greater than three. Most ratings are assigned within a day, enabling solvers to gauge the prevailing competition accurately.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          },
+          {
+            "quote": "For example, if a task has received many high-quality solutions, the competition is intense, and solvers are less likely to join such tasks.",
+            "page": 707,
+            "section": "7.1. Evidence on the Future Competition Effect"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Solver experience",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "task participation records (which solvers participated in which tasks and when)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform provides records of which solvers participated in which tasks, including submission times. The researchers use these participation records to count the number of tasks a solver participated in before joining a focal task, creating the SolverExperience variable.",
+        "evidence": [
+          {
+            "quote": "Solution information includes when and by which solver each solution was submitted.",
+            "page": 698,
+            "section": "4. Data and Measures"
+          },
+          {
+            "quote": "we use the number of tasks that a solver participated in before joining a focal task as their experience (SolverExperience)",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "SolverExperience / solver experience",
+            "used_by": "researchers",
+            "meaning": "The number of tasks a solver has participated in before joining a focal task, representing the solver's accumulated familiarity and learning about the platform, its tasks, and the competitive dynamics of crowdsourcing contests."
+          },
+          {
+            "term": "experienced solvers",
+            "used_by": "researchers",
+            "meaning": "Solvers with more prior task participations on the platform, who are expected to have better understanding of competition effects and strategic task selection."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we use the number of tasks that a solver participated in before joining a focal task as their experience (SolverExperience)",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          },
+          {
+            "quote": "experienced solvers could have observed sponsored tasks attracting more participants than unsponsored tasks during their tenures on the platform. Thus, they may better anticipate the competition effect from sponsorship.",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "solver experience / SolverExperience",
+            "system_label": "task participation records (count of prior tasks)",
+            "relationship": "The count of prior task participations from platform records serves as an indicator of solver experience and platform familiarity. The participation count is an observable behavioral metric used to approximate the broader concept of experience, which encompasses learning, strategic understanding, and familiarity with platform dynamics. The relationship is that of a behavioral indicator to a latent construct.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we use the number of tasks that a solver participated in before joining a focal task as their experience (SolverExperience)",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          },
+          {
+            "quote": "We would expect that experienced solvers might have a good understanding of the effect of sponsorship on competition.",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the SolverExperience operationalization is reported. The measure is defined and used without testing its reliability or validity as an indicator of experience.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers create the analytical variable 'SolverExperience' by counting prior task participations. The platform provides raw participation records but does not supply an 'experience' measure or category. The researchers define experience as the count of prior tasks, establishing a new analytical category that connects system-provided participation data to the practice concept of solver experience and platform familiarity.",
+        "evidence": [
+          {
+            "quote": "we use the number of tasks that a solver participated in before joining a focal task as their experience (SolverExperience)",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "partial",
+        "limitations_acknowledged": "no",
+        "explanation": "The operationalization is explicitly documented (count of prior tasks). The methodological justification is partial: the authors provide a theoretical rationale for why experience matters (experienced solvers may have observed sponsorship effects and learned to anticipate competition), but do not fully justify why task count specifically is the appropriate measure of experience rather than, e.g., time on platform, number of wins, or diversity of tasks. No limitations specific to the experience measure are acknowledged.",
+        "evidence": [
+          {
+            "quote": "we use the number of tasks that a solver participated in before joining a focal task as their experience (SolverExperience)",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          },
+          {
+            "quote": "experienced solvers could have observed sponsored tasks attracting more participants than unsponsored tasks during their tenures on the platform. Thus, they may better anticipate the competition effect from sponsorship.",
+            "page": 710,
+            "section": "7.4. Effects of Sponsorship and Solver Experience"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper references Online Appendices (1–4) for additional robustness results, detailed matching procedures, and budget threshold analysis. These supplementary materials are not included in the provided text and could contain additional validation or operationalization details.",
+      "The alternative ability measure (ratings-based, threshold of 3) is presented in Table 5 Column C6 but its role as validation vs. robustness check is ambiguous. The paper frames it under 'Robustness Checks' but it could also be interpreted as an alternative operationalization test."
+    ],
+    "references_to_supplementary_materials": [
+      "Online Appendix 1: Full correlation matrix (Table A.1)",
+      "Online Appendix A.3.1: Results for low-ability solvers as dependent variable",
+      "Online Appendix 2: Details of propensity-score-matching",
+      "Online Appendix 3.2: Interaction between sponsorship and OCI after accounting for sponsorship × prize",
+      "Online Appendix 4: Budget threshold analysis ($338)"
+    ]
+  },
+  "cross_category_dependencies": []
+}

@@ -1,0 +1,605 @@
+
+
+{
+  "publication": {
+    "title": "A Strategic Group Analysis of Competitor Behavior in Search Advertising",
+    "year": 2021,
+    "doi": "10.17705/1jais.00710"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from Google search results (sponsored search advertisements, their positions, and advertiser identities), consumer clickstream data from a third-party data vendor, and Google AdWords reports (positions and CTRs). The researchers connect system-provided data labels (advertiser names, ad positions, click/visit records, CTR values) with practice terminology from strategy and advertising literature (strategic groups, competition, co-location, click-through behavior). This constitutes a relevant analysis of digital trace data with explicit connections between system labels and practice concepts.",
+    "evidence": [
+      {
+        "quote": "We collected the search data from Google approximately once every 1.5 hours during a five-month time window, which yielded data on 2,308 search results.",
+        "page": 1665,
+        "section": "3.2 Extracting Advertisers from Google Search Results"
+      },
+      {
+        "quote": "We also obtained clickstream data from a third-party data vendor for the same period in which we collected the sponsored search data. The data include consumers' entire clickstream histories after they searched the keyword 'digital camera' in Google.",
+        "page": 1667,
+        "section": "3.4 Clickstream Data and Browsing Behavior"
+      },
+      {
+        "quote": "The data is from a retailer of leather products and includes Google AdWords reports for advertisement positions and click-through rates for various keywords pertaining to iPad leather covers during April and May 2012.",
+        "page": 1661,
+        "section": "1 Introduction"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Strategic Group",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Advertiser names in Google search results",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Competitor lists from Hoover's database",
+            "source": "other: Hoover's database"
+          },
+          {
+            "label": "Competitor lists from LexisNexis Global Markets Direct database",
+            "source": "other: LexisNexis repository"
+          },
+          {
+            "label": "Strategic group cluster assignments (online retailers, manufacturers, offline retailers, others)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The strategic group classification is a researcher-created analytical category. The inputs are advertiser names from Google search results (platform-provided) and competitor relationship lists from two external databases (Hoover's and LexisNexis). The researchers then apply hierarchical clustering (Ward's method) to these competitor sets to produce the final group assignments. The group labels (online retailers, manufacturers, offline retailers, others) are assigned by the researchers based on the nature of firms in each cluster.",
+        "evidence": [
+          {
+            "quote": "In the first step, we obtained a set of main competitors for each advertiser from the Hoover's database.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          },
+          {
+            "quote": "We used another database (i.e., the Global Markets Direct database) in the LexisNexis repository as a secondary source to identify additional competitors that were not captured by the Hoover's database.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          },
+          {
+            "quote": "In the second step, we used a hierarchical clustering technique to identify strategic groups based on the sets of competitors shown in Table 1.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          },
+          {
+            "quote": "Based on the nature of firms included in each cluster (after dropping the information portals), we labeled the clusters as online retailers, manufacturers, offline retailers, and others, respectively.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "strategic group",
+            "used_by": "researchers (drawing on Porter, 1979)",
+            "meaning": "A group of firms that closely compete against each other within an industry, and where firms in the same group are similar to one another along key strategic dimensions"
+          },
+          {
+            "term": "within-group competitor",
+            "used_by": "researchers",
+            "meaning": "A competitor belonging to the same strategic group as the focal firm"
+          },
+          {
+            "term": "across-group competitor",
+            "used_by": "researchers",
+            "meaning": "A competitor belonging to a different strategic group than the focal firm"
+          },
+          {
+            "term": "head-to-head competition",
+            "used_by": "researchers",
+            "meaning": "Direct competition in a sponsored search auction between firms from the same strategic group"
+          },
+          {
+            "term": "online retailers / manufacturers / offline retailers / others",
+            "used_by": "researchers",
+            "meaning": "Labels assigned to the four identified strategic groups based on the nature of firms in each cluster"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Porter (1979) formalizes the notion of a strategic group to be a group of firms that closely compete against each other within an industry, and where firms in the same group are similar to one another along key strategic dimensions (e.g., degree of vertical integration and extent of product diversity).",
+            "page": 1660,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "Firms within a strategic group recognize their mutual dependence more markedly than dependence on firms outside the group and select the members of that group as their key competitors (Kotler & Armstrong, 1989).",
+            "page": 1660,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "the added term WCAppear, indicating the appearance of any competitor from the same strategic group as the focal firm i (i.e., appearance of a within-group competitor)",
+            "page": 1668,
+            "section": "4.1 The Competition Effect"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "strategic group",
+            "system_label": "Competitor lists from Hoover's and LexisNexis databases + advertiser names from Google search results",
+            "relationship": "The practice concept of 'strategic group' (from strategy theory) is operationalized through a multi-step researcher-created process: (1) extracting competitor relationship lists from two external databases, (2) computing a similarity score for each firm pair based on co-occurrence in competitor sets, (3) converting to a distance matrix, and (4) applying Ward's hierarchical clustering. No single system label directly represents 'strategic group'; it is a derived analytical category constructed from external reference data.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The similarity score for the pair (i, j) was defined as the number of times firm i appeared in the same competitor set along with firm j.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          },
+          {
+            "quote": "To convert the similarity matrix into a distance matrix, we used the function dij = 1 - sij/S to calculate the distance between two firms i and j where S is the maximum similarity score plus one.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          },
+          {
+            "quote": "Following Nath and Gruca (1997), we used the Ward's clustering method to identify the strategic groups; this method has been found to often outperform other hierarchical clustering methods (Jain & Dubes, 1988).",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The paper does not report any formal validation of the strategic group classification. The authors state that the four groups 'provide a reasonable representation of the strategic groups in the digital camera market' but do not compare the classification against expert judgments, ground truth data, or alternative methods. No inter-rater reliability, sensitivity analysis of clustering parameters, or external validation is described.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "consulting_external_sources",
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers consult two external databases (Hoover's and LexisNexis) to obtain competitor relationship data, which serves as the input for creating the strategic group classification. They then create a new analytical category (strategic groups) that does not exist in any single system or database, using a defined methodological process (similarity scoring + Ward's hierarchical clustering). The group labels (online retailers, manufacturers, offline retailers, others) are assigned by the researchers based on their interpretation of the firms in each cluster.",
+        "evidence": [
+          {
+            "quote": "We identified strategic groups for the digital camera market using a variant of the third type. Instead of soliciting the list of competitors from managers or consumers, we identified key competitors through objective third-party resources such as the Hoover's database, an authoritative source for determining competitors (Pant & Sheng, 2015), and the LexisNexis repository.",
+            "page": 1666,
+            "section": "3.1 Strategic Group Identification Approaches"
+          },
+          {
+            "quote": "It is important to note that using external data such as the Hoover's database to identify strategic groups is necessary here. Because we needed to use the strategic group memberships to investigate consumers' website visit behaviors, inferring the strategic group membership directly from consumers' visit behaviors (as done in Ringel and Skiera (2016) where they visualize the competition network using consumer search data directly) would have led to endogeneity issues.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly document the two-step process for identifying strategic groups, including the data sources, similarity scoring formula, distance conversion, and clustering method. They provide a clear theoretical justification rooted in strategic group theory (Porter, 1979; Fiegenbaum & Thomas, 1995) and explain why external databases were used rather than inferring groups from consumer behavior (to avoid endogeneity). They acknowledge a limitation: 'When estimating the impact of strategic groups, we do not drill down into the characteristics of the identified strategic groups. We only considered the broad impact incurred by firms within or across groups.'",
+        "evidence": [
+          {
+            "quote": "It is important to note that using external data such as the Hoover's database to identify strategic groups is necessary here. Because we needed to use the strategic group memberships to investigate consumers' website visit behaviors, inferring the strategic group membership directly from consumers' visit behaviors (as done in Ringel and Skiera (2016) where they visualize the competition network using consumer search data directly) would have led to endogeneity issues.",
+            "page": 1666,
+            "section": "3.3 Two-Step Process for Strategic Group Identification"
+          },
+          {
+            "quote": "When estimating the impact of strategic groups, we do not drill down into the characteristics of the identified strategic groups. We only considered the broad impact incurred by firms within or across groups.",
+            "page": 1675,
+            "section": "7 Conclusion"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Click-Through Behavior (Visit/CTR)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Clickstream visit records (consumer website visits after searching 'digital camera')",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Google AdWords click-through rates (CTR)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Google AdWords average positions",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Session (grouped contiguous visits with 30-minute inactivity threshold)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "Consumer click-through behavior is measured through two data sources: (1) clickstream data from a third-party data vendor providing consumers' entire clickstream histories after searching 'digital camera' on Google, and (2) Google AdWords reports providing CTRs and positions. The session grouping (30-minute inactivity threshold) is a researcher-created operationalization for defining the unit of analysis. The raw visit records and CTR values are provided by the data sources.",
+        "evidence": [
+          {
+            "quote": "We also obtained clickstream data from a third-party data vendor for the same period in which we collected the sponsored search data. The data include consumers' entire clickstream histories after they searched the keyword 'digital camera' in Google.",
+            "page": 1667,
+            "section": "3.4 Clickstream Data and Browsing Behavior"
+          },
+          {
+            "quote": "Similar to the methods applied in Zheng et al. (2003), we grouped contiguous visits of webpages into sessions, using an inactivity threshold of 30 minutes to denote the beginning of a new session.",
+            "page": 1667,
+            "section": "3.4 Clickstream Data and Browsing Behavior"
+          },
+          {
+            "quote": "The data is from a retailer of leather products and includes Google AdWords reports for advertisement positions and click-through rates for various keywords pertaining to iPad leather covers during April and May 2012.",
+            "page": 1661,
+            "section": "1 Introduction"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "click-through rate (CTR)",
+            "used_by": "researchers and advertising industry",
+            "meaning": "The rate at which consumers click on an advertisement, typically expressed as clicks divided by impressions"
+          },
+          {
+            "term": "click-through behavior",
+            "used_by": "researchers",
+            "meaning": "The consumer behavior of clicking on a sponsored search advertisement"
+          },
+          {
+            "term": "visit",
+            "used_by": "researchers",
+            "meaning": "Whether a consumer visits a focal firm's website during a session after searching"
+          },
+          {
+            "term": "consideration set",
+            "used_by": "researchers (drawing on Nedungadi, 1990)",
+            "meaning": "The set of brands brought to mind on a particular choice occasion"
+          },
+          {
+            "term": "negative externality",
+            "used_by": "researchers",
+            "meaning": "The adverse effect that competing advertisements have on a focal firm's CTR"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we investigate how firm competition impacts consumers' click-through behaviors in search advertising from a strategic group perspective",
+            "page": 1659,
+            "section": "Abstract"
+          },
+          {
+            "quote": "Let the variable Visitijt denote whether or not a focal firm i from group j is visited in session t.",
+            "page": 1668,
+            "section": "4 Model and Analysis"
+          },
+          {
+            "quote": "This is often referred to as a consideration set, defined as the set of brands brought to mind on a particular choice occasion (Nedungadi, 1990).",
+            "page": 1662,
+            "section": "2.1 The Competition Effect"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "different_names_same_phenomenon"
+        ],
+        "relationships": [
+          {
+            "practice_term": "click-through behavior / CTR",
+            "system_label": "Clickstream visit records; Google AdWords CTR",
+            "relationship": "The practice concept of 'click-through behavior' (consumer clicking on a sponsored ad) is operationalized through two different system-provided measures: (1) clickstream 'visit' records indicating whether a consumer visited a firm's website after a search, and (2) Google AdWords 'CTR' values. These are different names/labels for the same underlying phenomenon (consumer engagement with a search ad), though the clickstream visit is a broader measure (any visit to the site) while AdWords CTR is specifically the click rate on the ad. The researchers match clickstream sessions to search results to establish the connection between the visit and the ad appearance.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we matched the visit sessions with the search results we collected in terms of recency: the search results that appeared most recently before the beginning of a clickstream session were matched to the session. In so doing, we mimicked the search results that the consumer would most likely have seen.",
+            "page": 1667,
+            "section": "3.4 Clickstream Data and Browsing Behavior"
+          },
+          {
+            "quote": "For the focal firm on each day, Google AdWords reports data that include the CTRs aggregated over the previous 30 days for each keyword. We used the log odds of the CTRs as the dependent variable.",
+            "page": 1672,
+            "section": "6 Multi-Keyword Bidding"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "robustness_checks"
+        ],
+        "explanation": "The researchers conduct a preliminary validation (Model 1) showing that appearance in sponsored search results significantly increases the likelihood of a consumer visiting the firm, confirming that the clickstream data properly captures the effect of search advertising. Additionally, robustness checks are performed: (1) controlling for Google Trends to account for shifting consumer interests, (2) including organic search results to check for confounding, and (3) controlling for ad ranks. These checks test whether the click-through measurement and the substantive findings are robust to alternative specifications. However, these are primarily robustness checks of the substantive findings rather than direct validation of the operationalization.",
+        "evidence": [
+          {
+            "quote": "To ensure that our data captured the impact of search advertising on consumer visits to a firm's site, we first examined whether consumers were indeed visiting a firm more often if the firm participated in sponsored search.",
+            "page": 1668,
+            "section": "4 Model and Analysis"
+          },
+          {
+            "quote": "The odds ratio corresponding to the estimate in Column 3 is 2.05 (e^0.718), suggesting that the appearance of a firm would increase the odds of being visited by a factor of 2.05. Taken together, these results establish the value to a firm's participation in search advertising.",
+            "page": 1668,
+            "section": "4 Model and Analysis"
+          },
+          {
+            "quote": "We conducted additional analyses that used Google Trends data to control for such potential change of interests and found the results to be qualitatively unchanged.",
+            "page": 1671,
+            "section": "5 Robustness Checks"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers adopt the existing clickstream visit records and AdWords CTR values as direct measures of click-through behavior. The clickstream data (visits to websites) is used as the operationalization of whether a consumer 'clicked through' to a firm's site. The AdWords CTR is used directly as the dependent variable in the multi-keyword analysis. The session matching procedure (matching the most recent search results to a clickstream session) is a methodological step to connect the ad appearance data with the visit data, but the core measure (visit/CTR) is adopted directly from the data providers.",
+        "evidence": [
+          {
+            "quote": "Let the variable Visitijt denote whether or not a focal firm i from group j is visited in session t. The variable Appearit denotes whether or not the focal firm i appeared in the sponsored search results matched to session t.",
+            "page": 1668,
+            "section": "4 Model and Analysis"
+          },
+          {
+            "quote": "We used the log odds of the CTRs as the dependent variable.",
+            "page": 1672,
+            "section": "6 Multi-Keyword Bidding"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document how click-through behavior is measured: through clickstream visit records matched to search results (for the digital camera dataset) and through AdWords CTR values (for the iPad leather cover dataset). They justify the session matching procedure (using recency, dropping sessions where the closest preceding search results were more than two hours prior) and the 30-minute inactivity threshold for session definition. They also conduct a preliminary validation that appearance in search results increases visit likelihood. However, they do not explicitly acknowledge limitations specific to the click-through operationalization (e.g., that a 'visit' in clickstream data may not always correspond to a click on the sponsored ad specifically, as it could result from organic search or direct navigation).",
+        "evidence": [
+          {
+            "quote": "the search results that appeared most recently before the beginning of a clickstream session were matched to the session. In so doing, we mimicked the search results that the consumer would most likely have seen. If the closest preceding search results were more than two hours prior to the beginning of a clickstream session, we dropped the session since these results may not closely emulate the search results for that particular session.",
+            "page": 1667,
+            "section": "3.4 Clickstream Data and Browsing Behavior"
+          },
+          {
+            "quote": "We limited our attention to the sessions that had at least one keyword related to digital cameras in any one of the URLs. In the end, we were left with 1,249 sessions for our analyses.",
+            "page": 1668,
+            "section": "3.4 Clickstream Data and Browsing Behavior"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Ad Appearance and Position",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Advertiser identity in sponsored search results",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Ad position/rank in sponsored search results",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Google AdWords average position",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Appear (indicator of whether focal firm appears in search results)",
+            "source": "researcher_created"
+          },
+          {
+            "label": "RankDiff (rank difference between focal firm and closest within-group competitor)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The raw data for ad appearance and position comes from Google search results (which advertiser appears at which rank) and Google AdWords reports (average positions). The researchers create derived variables: 'Appear' (binary indicator of whether the focal firm appears) and 'RankDiff' (the rank difference between the focal firm and its closest within-group competitor). The underlying position/rank data is provided by Google.",
+        "evidence": [
+          {
+            "quote": "On average, 10.97 advertising firms appeared in sponsored search results. In total, the 'digital camera' market resulted in 211 distinct advertisers being displayed.",
+            "page": 1665,
+            "section": "3.2 Extracting Advertisers from Google Search Results"
+          },
+          {
+            "quote": "The variable Appearit denotes whether or not the focal firm i appeared in the sponsored search results matched to session t.",
+            "page": 1668,
+            "section": "4 Model and Analysis"
+          },
+          {
+            "quote": "we calculated the rank difference (RankDiff) between a focal firm and its closest within-group competitor and examined if RankDiff had an impact on the focal firm's CTR.",
+            "page": 1669,
+            "section": "4.2 The Co-Location Effect"
+          },
+          {
+            "quote": "Google AdWords reports data that include the CTRs aggregated over the previous 30 days for each keyword. We used the log odds of the CTRs as the dependent variable. Accordingly, we also aggregated the rank of a firm over the previous 30 days to match the way the dependent variable was aggregated in the source data.",
+            "page": 1672,
+            "section": "6 Multi-Keyword Bidding"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "sponsored search auction",
+            "used_by": "researchers and advertising industry",
+            "meaning": "The auction mechanism through which advertisers bid for positions in search engine results"
+          },
+          {
+            "term": "rank / position / slot",
+            "used_by": "researchers and advertising industry",
+            "meaning": "The ordinal position of an advertisement in the search results listing"
+          },
+          {
+            "term": "co-location",
+            "used_by": "researchers",
+            "meaning": "The phenomenon of a firm's advertisement appearing close to (in rank proximity to) its within-group competitors"
+          },
+          {
+            "term": "head-to-head competition",
+            "used_by": "researchers",
+            "meaning": "Direct competition in the same sponsored search auction between firms from the same strategic group"
+          },
+          {
+            "term": "Position Preference",
+            "used_by": "Google (platform)",
+            "meaning": "A Google AdWords feature that allows an advertiser to choose to display its ads only when ranked higher or lower than a specific position"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "These include which keywords to bid on, what the ideal rank (slot) to obtain is, how much to bid, when to activate or pause advertising campaigns, etc.",
+            "page": 1659,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "Google AdWords provides a 'Position Preference' feature that allows an advertiser to choose to display its ads only when it is ranked higher or lower than a specific position or it is in a range between two specific positions.",
+            "page": 1661,
+            "section": "1 Introduction (footnote 3)"
+          },
+          {
+            "quote": "the smaller the rank difference (the closer a focal firm is to its within-group competitor), the larger the CTR for the focal firm",
+            "page": 1670,
+            "section": "4.2 The Co-Location Effect"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "same_terminology"
+        ],
+        "relationships": [
+          {
+            "practice_term": "rank / position / slot",
+            "system_label": "Ad position in Google search results; Google AdWords average position",
+            "relationship": "The practice concept of an advertisement's 'rank' or 'position' in search results is directly captured by the system-provided position data from Google search results and Google AdWords reports. The terminology is essentially identical: the platform records the position/rank of each ad, and the researchers use this same concept to analyze co-location and competitive dynamics.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "ad appearance in sponsored search results",
+            "system_label": "Advertiser identity in Google search results",
+            "relationship": "The practice concept of whether an advertisement 'appears' in search results is directly captured by the presence of an advertiser's name in the Google search results data. The system records which advertisers appear, and the researchers use this to create the 'Appear' indicator variable.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "On average, 10.97 advertising firms appeared in sponsored search results.",
+            "page": 1665,
+            "section": "3.2 Extracting Advertisers from Google Search Results"
+          },
+          {
+            "quote": "the rank of an advertisement is ultimately determined by the search engine's confidential ranking algorithm, key components of which include past CTRs and the bid amount of the advertiser",
+            "page": 1661,
+            "section": "1 Introduction (footnote 3)"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "robustness_checks"
+        ],
+        "explanation": "The researchers conduct robustness checks by controlling for the rank of advertisements (Appendix D), replacing the binary 'Appear' variable with the continuous 'Rank' variable to verify that the competition and co-location effects hold after accounting for the specific position. They also test the differential impact of within-group competitors appearing above vs. below the focal firm. These checks validate that the position data properly captures the competitive dynamics.",
+        "evidence": [
+          {
+            "quote": "It would be amiss if we ignored the impact on CTR of the ranks of the advertisers when examining H1a and H2a. Therefore, we replicated the analyses in the paper by controlling for the ranks of the advertisers. The results are largely consistent with those reported in the main text.",
+            "page": 1683,
+            "section": "Appendix D: Robustness Analyses by Considering the Rank of Advertisements"
+          },
+          {
+            "quote": "In all four of the model variants shown in the table, the estimated coefficients for Rank are negative and significant. This means that focal firms are visited more frequently when they are ranked higher in the sponsored search results (i.e., with a smaller value for the Rank variable).",
+            "page": 1683,
+            "section": "Appendix D: Robustness Analyses by Considering the Rank of Advertisements"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers directly adopt the position/rank data provided by Google search results and Google AdWords as their measure of ad position. They do not re-define or re-interpret the position data; they use it as provided. The 'Appear' indicator and 'RankDiff' are simple derived variables created from the platform-provided position data and the researcher-created strategic group classification.",
+        "evidence": [
+          {
+            "quote": "we calculated the rank difference (RankDiff) between a focal firm and its closest within-group competitor and examined if RankDiff had an impact on the focal firm's CTR.",
+            "page": 1669,
+            "section": "4.2 The Co-Location Effect"
+          },
+          {
+            "quote": "Accordingly, we also aggregated the rank of a firm over the previous 30 days to match the way the dependent variable was aggregated in the source data.",
+            "page": 1672,
+            "section": "6 Multi-Keyword Bidding"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "partial",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly document how ad appearance and position data are collected (from Google search results via Perl scripts, and from Google AdWords reports). They acknowledge that 'the rank of an advertisement is ultimately determined by the search engine's confidential ranking algorithm' and that strategic advertisers can influence their positions through bidding. They note that firms can use the 'Position Preference' feature and learn competitors' bidding strategies. However, the methodological justification for why position/rank is the appropriate measure of competitive proximity is implicit rather than fully explicit - they rely on the established literature that higher positions receive more clicks.",
+        "evidence": [
+          {
+            "quote": "the rank of an advertisement is ultimately determined by the search engine's confidential ranking algorithm, key components of which include past CTRs and the bid amount of the advertiser, strategic advertisers can still exercise considerable influence on their positions.",
+            "page": 1661,
+            "section": "1 Introduction (footnote 3)"
+          },
+          {
+            "quote": "prior research has shown that, via experimentation, an advertiser can relatively easily learn the bidding strategies of its competitors (Edelman & Schwarz, 2010; Varian, 2007), which the advertiser can then factor into its decision. Therefore, a firm's decision regarding which rank to obtain can be largely considered to be an endogenous marketing decision of the firm.",
+            "page": 1661,
+            "section": "1 Introduction (footnote 3)"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The exact identity of the third-party data vendor providing clickstream data is concealed due to a nondisclosure agreement, making it impossible to verify the specific fields and labels provided by that vendor.",
+      "The identity of the leather product retailer providing AdWords data is also concealed, limiting verification of the exact data fields available.",
+      "The paper does not report how the 53 firms (appearing in at least 20 search results) were selected from the 211 distinct advertisers beyond the frequency threshold, and whether this selection affects the strategic group composition."
+    ],
+    "references_to_supplementary_materials": [
+      "Appendix A (p. 1679): Differential impact of within-group competitors above vs. below focal firm",
+      "Appendix B (p. 1680-1681): Robustness analyses controlling for Google Trends",
+      "Appendix C (p. 1682): Robustness analyses considering organic search results",
+      "Appendix D (p. 1683-1684): Robustness analyses controlling for rank of advertisements"
+    ]
+  },
+  "cross_category_dependencies": [
+    {
+      "categories_involved": ["Strategic Group", "Ad Appearance and Position"],
+      "shared_variable_or_measure": "WCAppear (within-group competitor appearance indicator)",
+      "dependency_explanation": "The WCAppear variable, which operationalizes the competition effect, requires information from both the Strategic Group category (to determine which firms belong to the same strategic group as the focal firm) and the Ad Appearance and Position category (to determine which firms actually appear in the search results). The variable is only constructible when both the group membership classification and the ad appearance data are available.",
+      "evidence": [
+        {
+          "quote": "the added term WCAppear, indicating the appearance of any competitor from the same strategic group as the focal firm i (i.e., appearance of a within-group competitor)",
+          "page": 1668,
+          "section": "4.1 The Competition Effect"
+        }
+      ]
+    },
+    {
+      "categories_involved": ["Strategic Group", "Ad Appearance and Position"],
+      "shared_variable_or_measure": "RankDiff (rank difference to closest within-group competitor)",
+      "dependency_explanation": "The RankDiff variable, which operationalizes the co-location effect, requires information from both the Strategic Group category (to identify which competitors are within-group) and the Ad Appearance and Position category (to obtain the rank positions of the focal firm and its within-group competitors). The rank difference can only be calculated when both the group membership and the position data are available.",
+      "evidence": [
+        {
+          "quote": "we calculated the rank difference (RankDiff) between a focal firm and its closest within-group competitor and examined if RankDiff had an impact on the focal firm's CTR.",
+          "page": 1669,
+          "section": "4.2 The Co-Location Effect"
+        }
+      ]
+    }
+  ]
+}

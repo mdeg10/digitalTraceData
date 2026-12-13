@@ -1,0 +1,509 @@
+
+
+{
+  "publication": {
+    "title": "Focus Within or On Others: The Impact of Reviewers' Attentional Focus on Review Helpfulness",
+    "year": 2021,
+    "doi": "10.1287/isre.2021.1007"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from Apple's App Store (1,623,497 reviews) and connects system-provided data labels (personal pronouns in review text, helpful votes, total votes, ratings) with practice terminology (attentional focus, review helpfulness, review two-sidedness). It uses LIWC (analysis software) to extract pronoun categories from platform-provided text and calculates researcher-defined measures. The paper explicitly operationalizes practice concepts from digital trace data.",
+    "evidence": [
+      {
+        "quote": "We collected all their historical reviews (n = 1,721,093) and recorded each review's rating, text content, helpful votes, and total votes.",
+        "page": 804,
+        "section": "Study 1: Data and Variables"
+      },
+      {
+        "quote": "we used the text analysis software Linguistic Inquiry and Word Count (LIWC) (Pennebaker et al. 2007) and calculated the ratio of second-person pronouns divided by the sum of first-person and second-person pronouns in each review.",
+        "page": 804,
+        "section": "Study 1: Data and Variables"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Attentional Focus (Other-focus vs. Self-focus)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "text content",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "first-person pronouns (e.g., 'I,' 'me,' 'my')",
+            "source": "analysis_software"
+          },
+          {
+            "label": "second-person pronouns (e.g., 'you,' 'your')",
+            "source": "analysis_software"
+          },
+          {
+            "label": "ratio of second-person pronouns divided by the sum of first-person and second-person pronouns",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The review text content is provided by Apple's App Store (platform). LIWC (analysis software) identifies and categorizes first-person and second-person pronouns within the text. The researchers then calculate a ratio (second-person / (first-person + second-person)) as their operationalization of other-focus. In experiments, the stimuli are researcher-created, but the same LIWC-based logic applies to the manipulation design.",
+        "evidence": [
+          {
+            "quote": "we used the text analysis software Linguistic Inquiry and Word Count (LIWC) (Pennebaker et al. 2007) and calculated the ratio of second-person pronouns divided by the sum of first-person and second-person pronouns in each review.",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          },
+          {
+            "quote": "greater use of first-person pronouns (e.g., 'I,' 'me,' 'my') reflects the self-focus of an individual (Pennebaker et al. 2003), and greater use of second-person pronouns (e.g., 'you,' 'your') reflects the other-focus (e.g., considering a situation from another's viewpoint) (Ickes et al. 1986, Simmons et al. 2005).",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "attentional focus",
+            "used_by": "researchers",
+            "meaning": "One's focus of attention on oneself or others; a cognitive process involving turning one's attention to the thoughts and feelings of others"
+          },
+          {
+            "term": "other-focus",
+            "used_by": "researchers",
+            "meaning": "Directing one's attention to others (prospective consumers) rather than oneself"
+          },
+          {
+            "term": "self-focus",
+            "used_by": "researchers",
+            "meaning": "Focusing one's attention on oneself"
+          },
+          {
+            "term": "perspective taking",
+            "used_by": "researchers",
+            "meaning": "Alternative term for attentional focus; the shift in perspective from oneself to others"
+          },
+          {
+            "term": "invisible words",
+            "used_by": "researchers",
+            "meaning": "Personal pronouns and function words that do not convey substantive meanings but reflect psychological states"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Reviewers' attentional focus can manifest through subtle changes in their writing styles, such as their use of personal pronouns (e.g., 'I,' 'you') and others-related words (e.g., 'users,' 'someone').",
+            "page": 801,
+            "section": "Introduction"
+          },
+          {
+            "quote": "We consider attentional focus and perspective taking as interchangeable, and we use the former throughout this paper.",
+            "page": 802,
+            "section": "Theoretical Development and Hypotheses: Attentional Focus"
+          },
+          {
+            "quote": "Although these words appear frequently in reviews, they do not convey substantial meanings and are largely 'invisible' for readers.",
+            "page": 801,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "attentional focus / other-focus",
+            "system_label": "first-person and second-person pronouns in review text (LIWC categories)",
+            "relationship": "Personal pronouns serve as linguistic indicators/proxies of the cognitive state of attentional focus. The ratio of second-person to total personal pronouns is used as a derived measure approximating the degree of other-focus. Pronouns are observable linguistic markers that the authors argue reflect the underlying cognitive orientation, but they are not identical to the cognitive state itself.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the use of personal pronouns can indicate one's focus of attention: greater use of first-person pronouns (e.g., 'I,' 'me,' 'my') reflects the self-focus of an individual (Pennebaker et al. 2003), and greater use of second-person pronouns (e.g., 'you,' 'your') reflects the other-focus (e.g., considering a situation from another's viewpoint) (Ickes et al. 1986, Simmons et al. 2005).",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          },
+          {
+            "quote": "To quantify the extent of other-focus (relative to self-focus), we used the text analysis software Linguistic Inquiry and Word Count (LIWC) (Pennebaker et al. 2007) and calculated the ratio of second-person pronouns divided by the sum of first-person and second-person pronouns in each review.",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "other"
+        ],
+        "explanation": "In the experimental studies (Studies 2, 3, 4A, 4B, 5), manipulation checks confirm that changing personal pronouns in the stimuli successfully changes participants' perceived attentional focus, thereby validating the mapping between pronouns (system label) and attentional focus (practice concept). For the archival study (Study 1), the operationalization relies on prior literature (Pennebaker et al. 2003, Ickes et al. 1986, Simmons et al. 2005) without direct empirical validation in this paper. The robustness checks (Heckman selection model, negative binomial regression, endogeneity tests) test the statistical model, not the operationalization of attentional focus per se.",
+        "evidence": [
+          {
+            "quote": "perceived other-focus in the self-focused condition was significantly lower than that in the other-focused condition (M = 3.97 vs. 6.44, F(1, 156) = 85.39, p < 0.001).",
+            "page": 807,
+            "section": "Study 2: Results"
+          },
+          {
+            "quote": "perceived other-focus in the self-focused condition was significantly lower than that in the other-focused condition (M = 3.87 vs. 6.51, F(1, 188) = 123.06, p < 0.001)",
+            "page": 809,
+            "section": "Study 3: Results"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "explicit_classification_rules",
+          "excluding_unmappable_records"
+        ],
+        "explanation": "The researchers establish an explicit classification rule: the ratio of second-person pronouns to the sum of first-person and second-person pronouns quantifies other-focus. They also explicitly exclude reviews that do not contain either type of personal pronoun, as these cannot be mapped to the attentional focus concept. The LIWC software provides the pronoun categorization, and the researchers define the specific formula for the ratio.",
+        "evidence": [
+          {
+            "quote": "To quantify the extent of other-focus (relative to self-focus), we used the text analysis software Linguistic Inquiry and Word Count (LIWC) (Pennebaker et al. 2007) and calculated the ratio of second-person pronouns divided by the sum of first-person and second-person pronouns in each review.",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          },
+          {
+            "quote": "We excluded reviews that did not contain either type of personal pronouns and retained the rest for the analyses (n = 301,517 reviews).",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The authors explicitly document how personal pronouns indicate attentional focus, citing multiple prior studies (Pennebaker et al. 2003, Ickes et al. 1986, Simmons et al. 2005). They provide a clear theoretical rationale for why pronoun use reflects cognitive focus. They acknowledge limitations: in the archival study, unobserved factors may confound the relationship (e.g., other-focused reviewers may also craft different substantive content), and the effect size is small because pronouns are 'invisible' and 'forgettable.' They also note that the archival data cannot rule out that the overall positive effect was driven by differential efforts rather than the pronoun manipulation itself.",
+        "evidence": [
+          {
+            "quote": "the influence of reviewers' attentional focus may arise from differences in the substantive content (e.g., opinions) caused by the differential efforts of reviewers who focus on others and those who focus on themselves.",
+            "page": 806,
+            "section": "Study 1: Discussion"
+          },
+          {
+            "quote": "Although the effect size of attentional focus appears small, this is expected because it was caused by a subtle change in reviewers' use of personal pronouns ('I' vs. 'you'). These personal pronouns do not convey substantive meanings, and they are largely 'invisible' and 'forgettable.'",
+            "page": 817,
+            "section": "Endnote 3"
+          },
+          {
+            "quote": "it is possible that the overall positive effect of other-focus was driven by more efforts of other-focused reviewers rather than the direct manifestations of other-focus in the use of second-person pronouns",
+            "page": 808,
+            "section": "Study 2: Discussion"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Review Helpfulness",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "helpful votes",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "total votes",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "rating",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "ratio of the number of helpful votes divided by the total number of votes",
+            "source": "researcher_created"
+          },
+          {
+            "label": "nine-point scale items (e.g., 'not at all helpful/very helpful')",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "In the archival study (Study 1), helpful votes and total votes are platform-provided fields from Apple's App Store. The researchers calculate a ratio as their dependent variable. In experiments (Studies 2-5), they use researcher-created survey items (nine-point scale) adapted from Sen and Lerman (2007) to measure perceived review helpfulness. Rating is also a platform-provided field used as a control variable.",
+        "evidence": [
+          {
+            "quote": "We measured our dependent variable, review helpfulness, using the ratio of the number of helpful votes divided by the total number of votes (Mudambi and Schuff 2010, Yin et al. 2014).",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          },
+          {
+            "quote": "After reading each review, participants were asked to report their perceptions of review helpfulness using a nine-point scale. We utilized a measure with three items from Sen and Lerman (2007) (e.g., 'not at all helpful/very helpful').",
+            "page": 807,
+            "section": "Study 2: Procedure and Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "review helpfulness",
+            "used_by": "researchers",
+            "meaning": "The extent to which a review is perceived by consumers to facilitate their decision-making process; reflects perceived value or diagnosticity of review information"
+          },
+          {
+            "term": "perceived value or diagnosticity",
+            "used_by": "researchers",
+            "meaning": "The diagnostic value a review provides for consumers' judgment and purchase decisions"
+          },
+          {
+            "term": "helpful votes",
+            "used_by": "platform (Apple's App Store)",
+            "meaning": "Platform voting mechanism through which consumers indicate a review is helpful"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We define review helpfulness as the extent to which a review is perceived by consumers to facilitate their decision-making process (Yin et al. 2014). Review helpfulness reflects perceived value or diagnosticity of review information, as a helpful review provides diagnostic value for consumers' judgment and purchase decisions (Mudambi and Schuff 2010).",
+            "page": 801,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "different_names_same_phenomenon"
+        ],
+        "relationships": [
+          {
+            "practice_term": "review helpfulness (perceived helpfulness)",
+            "system_label": "helpful votes (platform voting mechanism)",
+            "relationship": "The platform's 'helpful' voting mechanism and the researchers' 'review helpfulness' concept refer to the same underlying phenomenon: consumer perception that a review is helpful. The platform labels the vote 'helpful,' and the researchers use the count/ratio of these votes as their operationalization of perceived review helpfulness. The names differ slightly ('helpful votes' vs. 'review helpfulness') but refer to the same consumer judgment.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We measured our dependent variable, review helpfulness, using the ratio of the number of helpful votes divided by the total number of votes (Mudambi and Schuff 2010, Yin et al. 2014).",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          },
+          {
+            "quote": "most online review platforms ask readers to vote on the helpfulness of reviews to identify and prominently display the most helpful ones.",
+            "page": 801,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "robustness_checks"
+        ],
+        "explanation": "The authors conduct a robustness check using an alternative measure of review helpfulness (count of helpful votes with negative binomial regression instead of the ratio with fractional logit) to address the concern that 'the ratio of helpful votes might conceal the actual numbers of helpful votes or total votes.' This tests whether the operationalization choice (ratio vs. count) affects the substantive finding, thereby assessing the reliability of the operationalization. The Heckman selection model and endogeneity checks test the statistical model rather than the operationalization itself.",
+        "evidence": [
+          {
+            "quote": "the ratio of helpful votes might conceal the actual numbers of helpful votes or total votes (e.g., treating '0 out of 1 review is helpful' as equivalent to '0 out of 10 reviews is helpful' using the ratio measure). To alleviate this concern, we conducted another robustness check with the number of helpful votes as an alternative measure of review helpfulness and the total number of votes as a covariate (Yin et al. 2017).",
+            "page": 805,
+            "section": "Study 1: Data Analysis and Results"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "relying_on_provider_labels"
+        ],
+        "explanation": "In the archival study, the researchers rely on the platform's 'helpful votes' mechanism as their operationalization of review helpfulness. They accept the platform's 'helpful' label as representing consumer perceptions of helpfulness without independently redefining what 'helpful' means. They calculate a ratio from the platform-provided counts but do not redefine the underlying concept. In experiments, they create their own survey items (adapted from prior literature) to measure perceived helpfulness directly.",
+        "evidence": [
+          {
+            "quote": "We measured our dependent variable, review helpfulness, using the ratio of the number of helpful votes divided by the total number of votes (Mudambi and Schuff 2010, Yin et al. 2014).",
+            "page": 804,
+            "section": "Study 1: Data and Variables"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The authors explicitly define review helpfulness and document how helpful votes operationalize it. They cite prior research (Mudambi and Schuff 2010, Yin et al. 2014) to justify using helpful votes as a measure of perceived helpfulness. They acknowledge a limitation of the ratio measure (it may conceal actual numbers) and address it with an alternative measure. They also note that in experiments, the dependent variable is measured directly via survey items rather than platform votes.",
+        "evidence": [
+          {
+            "quote": "We define review helpfulness as the extent to which a review is perceived by consumers to facilitate their decision-making process (Yin et al. 2014).",
+            "page": 801,
+            "section": "Introduction"
+          },
+          {
+            "quote": "the ratio of helpful votes might conceal the actual numbers of helpful votes or total votes",
+            "page": 805,
+            "section": "Study 1: Data Analysis and Results"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Review Two-Sidedness",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "text content (review text with positive and negative statements)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "'Pros' and 'Cons' labels in stimuli",
+            "source": "researcher_created"
+          },
+          {
+            "label": "number of positive statements vs. negative statements",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "In the archival study, the review text content is platform-provided, but the authors explicitly state they cannot precisely measure two-sidedness from it. In experiments, the researchers create stimuli with controlled numbers of positive and negative statements, and add 'Pros' and 'Cons' labels to strengthen the manipulation. The two-sidedness operationalization is researcher-created in the experimental context. In the archival context, no system-provided label directly captures two-sidedness.",
+        "evidence": [
+          {
+            "quote": "the archival data does not allow us to precisely measure the two-sidedness of review arguments, which is necessary for testing our second hypothesis.",
+            "page": 806,
+            "section": "Study 1: Discussion"
+          },
+          {
+            "quote": "We also added 'Pros' and 'Cons' in each review to strengthen the manipulation of review two-sidedness.",
+            "page": 807,
+            "section": "Study 2: Stimulus Materials"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "review two-sidedness",
+            "used_by": "researchers",
+            "meaning": "The extent to which a review consists of information about both positive and negative attributes of a product"
+          },
+          {
+            "term": "one-sided reviews",
+            "used_by": "researchers",
+            "meaning": "Reviews that discuss only positive or only negative attributes of a product"
+          },
+          {
+            "term": "two-sided reviews",
+            "used_by": "researchers",
+            "meaning": "Reviews that discuss both positive and negative attributes of a product"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Review two-sidedness refers to the extent to which a review consists of information about both positive and negative attributes of a product (Jensen et al. 2013).",
+            "page": 803,
+            "section": "Theoretical Development and Hypotheses: Perceived Persuasion Motives and Review Two-Sidedness"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "missing_record",
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "review two-sidedness",
+            "system_label": "none (in archival data)",
+            "relationship": "In the archival study, there is no system-provided label or field that directly captures review two-sidedness. The authors explicitly acknowledge this limitation. The raw text content is available but no platform-provided category or field represents two-sidedness.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "review two-sidedness",
+            "system_label": "number of positive vs. negative statements in review text (experimental stimuli)",
+            "relationship": "In experiments, two-sidedness is operationalized as a derived property of the review text: the balance between positive and negative statements. The researchers create stimuli with specific counts (e.g., 2 positive + 2 negative for high two-sidedness; 3 positive + 1 negative for low two-sidedness). This is a researcher-defined operationalization based on the content of the text, not a platform-provided label.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the archival data does not allow us to precisely measure the two-sidedness of review arguments, which is necessary for testing our second hypothesis.",
+            "page": 806,
+            "section": "Study 1: Discussion"
+          },
+          {
+            "quote": "For each review created in the one-sided condition, we constructed a corresponding two-sided review by changing two (out of four) sentences contained in the review to be negative in valence (e.g., using antonyms and adding negations), while holding the discussed features identical.",
+            "page": 807,
+            "section": "Study 2: Stimulus Materials"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "other"
+        ],
+        "explanation": "Manipulation checks in experiments confirm that the two-sidedness manipulation is successful: participants perceive significantly different levels of two-sidedness between one-sided and two-sided conditions. This validates that the number of positive/negative statements in the stimuli successfully communicates the intended level of two-sidedness to readers.",
+        "evidence": [
+          {
+            "quote": "perceived two-sidedness in the one-sided condition was significantly lower than that in the two-sided condition (M = 3.37 vs. 5.78, F(1, 156) = 111.14, p < 0.001).",
+            "page": 807,
+            "section": "Study 2: Results"
+          },
+          {
+            "quote": "perceived two-sidedness in the low two-sidedness condition was significantly lower than that in the high two-sidedness condition (M = 5.22 vs. 5.95, F(1, 188) = 18.07, p < 0.001).",
+            "page": 809,
+            "section": "Study 3: Results"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "In experiments, the researchers create a distinct operationalization of review two-sidedness by controlling the number of positive and negative statements in the stimuli (e.g., 2 positive + 2 negative = high two-sidedness; 3 positive + 1 negative = low two-sidedness; 4 positive + 0 negative = one-sided). They also add explicit 'Pros' and 'Cons' labels to strengthen the manipulation. This is a researcher-defined analytical category that connects the text content to the practice concept of two-sidedness. In the archival study, no bridging strategy is applied because the concept cannot be measured.",
+        "evidence": [
+          {
+            "quote": "we created corresponding, low two-sided reviews that are slightly positive... Specifically, we decreased the number of negative statements from two to one (out of four) and increased the number of positive statements from two to three.",
+            "page": 809,
+            "section": "Study 3: Stimulus Materials"
+          },
+          {
+            "quote": "We also added 'Pros' and 'Cons' in each review to strengthen the manipulation of review two-sidedness.",
+            "page": 807,
+            "section": "Study 2: Stimulus Materials"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The authors explicitly define review two-sidedness (citing Jensen et al. 2013) and document how it is operationalized in experiments (number of positive vs. negative statements). They provide a theoretical rationale for why two-sidedness matters (two-sided information is more objective and truthful). They explicitly acknowledge the limitation that archival data cannot precisely measure two-sidedness, which is why they designed experiments to test this moderator.",
+        "evidence": [
+          {
+            "quote": "Review two-sidedness refers to the extent to which a review consists of information about both positive and negative attributes of a product (Jensen et al. 2013).",
+            "page": 803,
+            "section": "Theoretical Development and Hypotheses"
+          },
+          {
+            "quote": "the archival data does not allow us to precisely measure the two-sidedness of review arguments, which is necessary for testing our second hypothesis. We designed an experiment in the next study to address these issues.",
+            "page": 806,
+            "section": "Study 1: Discussion"
+          },
+          {
+            "quote": "Two-sided information is typically considered as more objective and truthful about the product (Crowley and Hoyer 1994).",
+            "page": 803,
+            "section": "Theoretical Development and Hypotheses"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "In Study 5, the operationalization of other-focus is expanded beyond personal pronouns to include words like 'users' and 'someone.' The paper states these are 'non-pronoun words referring to prospective readers,' but it is unclear whether LIWC is used to identify these or whether the manipulation is purely by construction in the stimuli.",
+      "The relationship between perceived altruism and perceived empathic concern as mechanisms is noted: 'altruism is closely associated with empathic concern' and a serial mediation is tested. However, it remains ambiguous whether altruism is a distinct mechanism or a downstream consequence of empathic concern in the operationalization sense."
+    ],
+    "references_to_supplementary_materials": [
+      "Online Appendix A: Additional analyses for endogeneity (app-level heterogeneity)",
+      "Online Appendix B: Demographic information for experiment participants (Table B.1)",
+      "Online Appendix C: All measures used in experimental studies",
+      "Online Appendix D: Supplementary experiment ruling out alternative explanations (perceived politeness, psychological closeness, interpersonal closeness, self-reference, reviewer attribution, review comprehensiveness)"
+    ]
+  },
+  "cross_category_dependencies": []
+}

@@ -1,0 +1,247 @@
+
+
+{
+  "publication": {
+    "title": "Patient–Provider Engagement and Its Impact on Health Outcomes: A Longitudinal Study of Patient Portal Use",
+    "year": 2020,
+    "doi": "10.25300/MISQ/2020/14180"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The study analyzes digital trace data from the MyChart patient portal system (archival system logs of patient interactions) and connects system-provided interaction labels (messaging, lab results viewing, medication refills, appointment scheduling) to the practice concept of 'effective use' and 'patient-provider engagement.' This constitutes a relevant analysis of digital trace data where system labels are mapped to practice terminology.",
+    "evidence": [
+      {
+        "quote": "We measured patients' completion of different types of IT-enabled tasks (messaging, lab results viewing, medication refills, etc.) using the portal. We then matched patients' portal use to their admissions, across all hospitals in North Texas, using a regional enterprise master patient index identifier",
+        "page": 707,
+        "section": "Research Data"
+      },
+      {
+        "quote": "Our independent variable of interest represents effective use of the portal, which we operationalize as the number of portal interactions related to its clinical features (i.e., IT artifact) such as messaging, medication refills/advice, and viewing lab results, in each quarter.",
+        "page": 707,
+        "section": "Independent Variable"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Effective use of patient portals (clinical features)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Two-way Messaging Use",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Lab Results Viewing Use",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Medication Refill Use",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Appointment Scheduling Use",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Resolving Billing Inquiry",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Use of Clinical Features",
+            "source": "researcher_created"
+          },
+          {
+            "label": "Use of Administrative Features",
+            "source": "researcher_created"
+          },
+          {
+            "label": "Patient Portal Experience",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The MyChart portal (from EPIC Corporation) provides archival system logs recording individual interaction types: two-way messaging, lab results viewing, medication refills, appointment scheduling, and resolving billing inquiries. These are platform-provided interaction categories. The researchers then create aggregated measures: 'Use of Clinical Features' (sum of clinical interactions) and 'Use of Administrative Features' (sum of administrative interactions). 'Patient Portal Experience' (number of years of portal use) is also researcher-created and used as an instrumental variable.",
+        "evidence": [
+          {
+            "quote": "We tracked patient use of MyChart, one of the leading portal applications currently in use at a large number of major hospitals in the United States. MyChart offers all functionalities described in the 'Patient–Provider Engagement' subsection, allowing us to obtain a thorough evaluation of patient use of its various features, based on archival system logs.",
+            "page": 707,
+            "section": "Research Data"
+          },
+          {
+            "quote": "The major portal clinical feature that is exploited is the two-way messaging function that accounts for 49% of all clinical use, on average, in each quarter. Other than messaging, viewing lab results and medication refills are two intensively used functions. Overall, clinical features accounted for 76.87% of portal use, while administrative features accounted for the remaining 23.13%.",
+            "page": 708,
+            "section": "Control Variables"
+          },
+          {
+            "quote": "In our model, we use portal experience—measured by the number of years that a patient has used the portal—as an instrument.",
+            "page": 710,
+            "section": "Two-Way Fixed Effects Model with Instrumental Variables"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "Patient–provider engagement",
+            "used_by": "researchers",
+            "meaning": "The process by which patients actively interact with and communicate with their healthcare providers through digital channels to manage their care"
+          },
+          {
+            "term": "Effective use",
+            "used_by": "researchers (from Burton-Jones and Volkoff 2017)",
+            "meaning": "A type of use that helps users attain desired goals; in this context, frequent use of clinical portal features by patients to achieve health outcomes"
+          },
+          {
+            "term": "Clinical features",
+            "used_by": "researchers",
+            "meaning": "Portal functions directly related to clinical care: viewing lab results, messaging with providers, viewing health summary, appointment scheduling, requesting medication refills"
+          },
+          {
+            "term": "Administrative features",
+            "used_by": "researchers",
+            "meaning": "Portal functions related to administrative tasks: updating demographics, verifying insurance, resolving billing inquiries"
+          },
+          {
+            "term": "Affordances",
+            "used_by": "researchers (from Strong et al. 2014)",
+            "meaning": "The potential for behaviors associated with achieving an immediate concrete outcome and arising from the relation between an artifact and a goal-oriented actor"
+          },
+          {
+            "term": "Interpersonal continuity of care",
+            "used_by": "researchers",
+            "meaning": "A continuous longitudinal relationship between patients and caregivers to promote self-management and care coordination"
+          },
+          {
+            "term": "Service convenience",
+            "used_by": "researchers",
+            "meaning": "Convenient options for patients to engage with providers (refills, scheduling, telemedicine consent) eliminating hassles of phone or in-person visits"
+          },
+          {
+            "term": "Entering and accessing patient data",
+            "used_by": "researchers",
+            "meaning": "Mechanism enabling patients to verify, view, and track their health information"
+          },
+          {
+            "term": "CHF inpatient visit",
+            "used_by": "researchers",
+            "meaning": "Any hospital visit during which a patient is admitted for more than 24 hours and diagnosed with CHF as primary or secondary diagnosis (ICD code 428.XX)"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We define the former set of features as clinical-oriented and the latter as administrative-oriented features, and use these definitions subsequently in our theory development.",
+            "page": 701,
+            "section": "Patient–Provider Engagement"
+          },
+          {
+            "quote": "Taken together, we argue that frequent use of the specific subset of clinical features (system) by the patients (user) to do specific tasks constitutes effective use in our context, as it helps patients to achieve long-term health outcomes (e.g., inpatient and ER visits) through attainment of immediate outcomes (e.g., medication and visit adherence).",
+            "page": 704,
+            "section": "Effective Use"
+          },
+          {
+            "quote": "A CHF inpatient visit is defined as any hospital visit during which a patient is admitted to the hospital for more than 24 hours and is diagnosed with CHF as a primary or secondary diagnosis (ICD code of 428.XX).",
+            "page": 707,
+            "section": "Dependent Variable"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "multiple_records_one_concept"
+        ],
+        "relationships": [
+          {
+            "practice_term": "Effective use / Patient-provider engagement",
+            "system_label": "Two-way Messaging Use, Lab Results Viewing Use, Medication Refill Use, Appointment Scheduling Use",
+            "relationship": "Multiple distinct system-provided interaction types from the MyChart portal are combined (summed) into a single count to operationalize the practice concept of 'effective use' of patient portals. The researchers explicitly define which interaction types constitute 'clinical features' and aggregate them into one measure.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Our independent variable of interest represents effective use of the portal, which we operationalize as the number of portal interactions related to its clinical features (i.e., IT artifact) such as messaging, medication refills/advice, and viewing lab results, in each quarter.",
+            "page": 707,
+            "section": "Independent Variable"
+          },
+          {
+            "quote": "frequent use of the specific subset of clinical features (system) by the patients (user) to do specific tasks constitutes effective use in our context",
+            "page": 704,
+            "section": "Effective Use"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The paper conducts multiple robustness checks (alternate time windows, binary vs. continuous measures, alternate outcome variables, count data models, proportional hazard models, alternate measures of portal use), but these are explicitly framed as testing the robustness of substantive findings, not as validating the operationalization of 'effective use.' The authors state results 'confirm that they are robust to small variations in the measurement of portal use,' which is a robustness claim about results, not a validation of the label-to-concept mapping.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "explicit_classification_rules",
+          "combining_multiple_labels",
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers (1) establish explicit rules for classifying portal features as 'clinical' vs. 'administrative,' determining which system interactions map to the practice concept of effective use; (2) combine multiple system-provided interaction types (messaging, lab viewing, med refills, scheduling) into a single count; and (3) create the analytical category of 'effective use' in their specific context by defining it as frequent use of clinical features, extending the general theory of effective use to patient-provider engagement.",
+        "evidence": [
+          {
+            "quote": "We define the former set of features as clinical-oriented and the latter as administrative-oriented features, and use these definitions subsequently in our theory development.",
+            "page": 701,
+            "section": "Patient–Provider Engagement"
+          },
+          {
+            "quote": "we operationalize as the number of portal interactions related to its clinical features (i.e., IT artifact) such as messaging, medication refills/advice, and viewing lab results, in each quarter",
+            "page": 707,
+            "section": "Independent Variable"
+          },
+          {
+            "quote": "In our context-specific study of patient–provider engagement, there are two major constructs: effective use and patient-level health outcomes. However, the final outcome (such as inpatient and ER visits) can be complex and difficult to map effective use directly to the final outcome. Therefore, as suggested by Burton-Jones and Volkoff, we first break the final outcome into immediate (intermediate) outcomes (such as medication and visit adherence) that are required to achieve the final goal(s). We then identify the subset of features of the patient engagement application that map to these immediate outcomes.",
+            "page": 703,
+            "section": "Effective Use"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The authors provide an explicit and detailed theoretical framework (Table 1, Figure 1) documenting how system-provided portal interaction types map to practice concepts (affordances, immediate outcomes, health outcomes). They explicitly justify why clinical features (not administrative) constitute 'effective use' by arguing that administrative features 'do not have a direct impact on patient health outcomes' while clinical features 'can have a direct impact on patient health outcomes.' They acknowledge that 'some constructs proposed by Burton-Jones and Volkoff cannot be directly mapped to our research framework,' which is a limitation directly concerning the operationalization and mapping.",
+        "evidence": [
+          {
+            "quote": "Although administrative portal features, such as updating insurance and resolving claims, reduce the administrative burden on patients and providers (Kieft et al. 2014), they do not have a direct impact on patient health outcomes (DeLone and McLean 2003). Hence, we do not consider the use of administrative features as effective use of the portal.",
+            "page": 704,
+            "section": "Effective Use"
+          },
+          {
+            "quote": "In contrast, use of clinical features can have a direct impact on patient health outcomes (Fonda et al. 2009; Leveille et al. 2009).",
+            "page": 704,
+            "section": "Effective Use"
+          },
+          {
+            "quote": "We acknowledge that, although some constructs proposed by Burton-Jones and Volkoff cannot be directly mapped to our research framework, this is an opportunity for future research to further open the black box of the effective use of IT systems.",
+            "page": 716,
+            "section": "Discussion"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper does not explicitly state whether the individual interaction type labels (e.g., 'Two-way Messaging Use,' 'Lab Results Viewing Use') are exact field names from the MyChart/EPIC system or researcher-assigned names for categories of system log entries. The paper refers to 'archival system logs' but does not provide the exact database field names.",
+      "The 'Use of Clinical Features' variable in Table 2 appears to be the sum of the four clinical interaction types, but the paper does not provide an explicit formula confirming this aggregation."
+    ],
+    "references_to_supplementary_materials": [
+      "Table A1 (Appendix): Comparative analyses of related literature",
+      "Table A2 (Appendix): Difference-in-Differences analysis with propensity score matching details",
+      "Table A3 (Appendix): Alternate measures of portal use (messaging only, messaging + med refills, excluding patients with <2 quarters)",
+      "Table A4 (Appendix): Impact of overall portal use (clinical + administrative) on inpatient visits"
+    ]
+  },
+  "cross_category_dependencies": []
+}

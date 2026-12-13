@@ -1,0 +1,553 @@
+
+
+{
+  "publication": {
+    "title": "How to Tell a (News) Story? Quantifying the Impact of News Format and Storytelling on Engagement",
+    "year": 2025,
+    "doi": "10.1287/isre.2022.0650"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from Twitter (now X), specifically retweet counts for news stories posted by Firstpost and Faking News. The data includes text content of news stories (headlines and bodies), engagement metrics (retweets), and various computed features derived from the text. This constitutes relevant digital trace data with system-provided labels (retweet counts, source handles) that are connected to practice terminology (engagement, narrativity, emotional sequence, news format, reading level).",
+    "evidence": [
+      {
+        "quote": "We collect 5,064 satirical stories published on fakingnews.com, tracking their corresponding retweets from @fakingnews on Twitter to gather objective engagement metrics.",
+        "page": 1372,
+        "section": "4.1. Data Collection"
+      },
+      {
+        "quote": "Our final data set consists of 5,064 satirical stories and 35,019 traditional news stories, forming a sample of 40,813 stories.",
+        "page": 1373,
+        "section": "4.1. Data Collection"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Narrativity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Arc of Narrative (LIWC-22 narrativity score)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The narrativity measure is derived from the 'Arc of Narrative' feature in LIWC-22, a text analysis software. The score is an average of three components (staging, plot progression, cognitive tension) and ranges from -100 to +100, indicating similarity to fictional story norms. This is a software-generated score, not a platform-provided label.",
+        "evidence": [
+          {
+            "quote": "We overcome this challenge by exploiting the \"Arc of Narrative\" feature newly introduced in the text analysis software Linguistic Inquiry and Word-Count (LIWC-22).",
+            "page": 1373,
+            "section": "4.3.2. Narrativity"
+          },
+          {
+            "quote": "The narrativity score is an average of three components: staging, plot progression, and cognitive tension (Boyd et al. 2022).",
+            "page": 1373,
+            "section": "4.3.2. Narrativity"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "Narrativity",
+            "used_by": "researchers (drawing on Boyd et al. 2020 narrative theory)",
+            "meaning": "How the story is staged and revealed; a continuum involving varying levels of staging, plot progression, and cognitive tension, ranging from summary-first (low narrativity) to linear story structure with suspense (high narrativity)"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Narrativity refers to how the story is staged and revealed. It is a continuum involving varying levels of staging, plot progression, and cognitive tension (Boyd et al. 2020 ). It ranges from low narrativity, presenting facts upfront using the inverted pyramid style, to high narrativity, presenting events linearly, building suspense, and gradually revealing details, mirroring storytelling conventions in fiction.",
+            "page": 1364,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "Narrativity (staging, plot progression, cognitive tension as a storytelling design feature)",
+            "system_label": "LIWC-22 Arc of Narrative score (similarity to fictional story norms, range -100 to +100)",
+            "relationship": "The software-generated similarity score is used as an indicator/proxy for the broader practice concept of narrativity. The LIWC score measures textual similarity to fictional narrative norms, which the researchers interpret as capturing the degree of narrativity. This is an indicator-to-concept relationship, not an identity.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Narrativity indicates the similarity of a news story i with the norms shown in Figure A5 in EC.A. A score of 100 indicates the complete similarity of news story i with the norm of fictional stories (we call positive values high narrativity), whereas a score of   100 indicates the complete dissimilarity (we call negative values low narrativity).",
+            "page": 1373,
+            "section": "4.3.2. Narrativity"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the LIWC-22 narrativity score as a measure of narrativity is reported in the main text. The manipulation checks in Studies 2-4 validate the experimental manipulation of narrativity (high vs. low), not the LIWC operationalization used in Study 1.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["adopting_existing_data_labels"],
+        "explanation": "The researchers explicitly adopt the LIWC-22 'Arc of Narrative' score as their operationalization of narrativity. They use the software's existing narrativity score directly as their analytical category without creating a new classification. They describe the score's meaning (similarity to fictional story norms) and its range, adopting the software's label as their measure.",
+        "evidence": [
+          {
+            "quote": "We overcome this challenge by exploiting the \"Arc of Narrative\" feature newly introduced in the text analysis software Linguistic Inquiry and Word-Count (LIWC-22).",
+            "page": 1373,
+            "section": "4.3.2. Narrativity"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document how the LIWC-22 narrativity score connects to the practice concept of narrativity (similarity to fictional story norms). They provide theoretical justification grounded in Boyd et al. (2020) narrative theory, explaining the three components (staging, plot progression, cognitive tension). They note that prior IS work treats narrativity as binary, and they extend this by operationalizing it as a continuum. No specific limitations regarding the LIWC narrativity operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "Although narrativity has been explored in the literature on discourse and story writing, it has received scant attention in research on social media engagement, primarily because of the challenges of quantifying narrativity (Toubia et al. 2021 ).",
+            "page": 1368,
+            "section": "2.3.1. Narrativity"
+          },
+          {
+            "quote": "Unlike previous studies examining story versus nonstory formats, narrativity in news represents a design choice along a continuum from minimal to elaborate staging, progression, and tension.",
+            "page": 1369,
+            "section": "2.3.1. Narrativity"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Emotional Sequence",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Tone trajectory (100 data points via discrete cosine transform, syuzhet package)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "Sequence (binary: 0 = good-to-bad, 1 = bad-to-good, from k-means clustering)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The emotional sequence is operationalized in two steps: (1) the 'syuzhet' R package computes sentence-level tone and creates a 100-point emotional trajectory via discrete cosine transform (analysis software output); (2) k-means clustering on the trajectory data identifies two clusters, which the researchers label as good-to-bad (Sequence=0) or bad-to-good (Sequence=1) (researcher-created binary classification).",
+        "evidence": [
+          {
+            "quote": "To quantify emotional sequence, we compute the tone of each sentence in a news story and quantify it into an emotional trajectory of 100 data points representing the length of the narrative. This is done via a discrete cosine transform using the \"syuzhet\" package for R (Jockers 2015 ).",
+            "page": 1373,
+            "section": "4.3.3. Sequence"
+          },
+          {
+            "quote": "We then utilize k-means clustering on the computed trajectory data to identify the optimal number of clusters that describe our sample of news stories.",
+            "page": 1373,
+            "section": "4.3.3. Sequence"
+          },
+          {
+            "quote": "Sequence is a binary variable, indicating membership of news story i to cluster 1 (Sequence   0 for good-to-bad news) or cluster 2 (Sequence   1 for bad-to-good news).",
+            "page": 1373,
+            "section": "4.3.3. Sequence"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "Emotional sequence",
+            "used_by": "researchers",
+            "meaning": "The ordering of good news and bad news within the story; choices include presenting positive developments first then negative aspects, or reversing this order"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Emotional sequence refers to the ordering of good news and bad news within the story. Choices on emotional sequence include either presenting positive developments (the good news) first and then the negative aspects (the bad news), or reversing this order.",
+            "page": 1364,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "Emotional sequence (ordering of good/bad news within the story)",
+            "system_label": "Binary cluster assignment (Sequence=0 good-to-bad, Sequence=1 bad-to-good) derived from syuzhet tone trajectory via k-means clustering",
+            "relationship": "The practice concept of emotional sequence is operationalized through a multi-step process: software-generated tone trajectories are clustered into two groups, which the researchers label as directional emotional sequences. The software output (continuous tone trajectory) is transformed into a researcher-defined binary category that approximates the practice concept. This is a derived classification, not a direct label-to-concept mapping.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Figure B3 in EC.B shows the emotional variation in each cluster. Cluster 1 changes from positive to negative emotions (good news to bad news), and cluster 2 changes from negative to positive emotions (bad news to good news).",
+            "page": 1373,
+            "section": "4.3.3. Sequence"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No explicit validation of the k-means clustering or the syuzhet-based operationalization of emotional sequence is reported in the main text. The two-cluster solution is described as optimal based on clustering criteria, but no independent validation of whether the clusters accurately represent the practice concept of emotional sequence is provided.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["creating_researcher_defined_categories"],
+        "explanation": "The researchers create a new analytical category (binary Sequence: good-to-bad vs. bad-to-good) from the software-generated tone trajectories. They apply k-means clustering to the 100-point trajectories and assign meaningful labels to the resulting clusters, establishing a distinct analytical classification that connects the software output to the practice concept of emotional sequence.",
+        "evidence": [
+          {
+            "quote": "As shown in Figure B2 in EC.B, k-means clustering reveals the two-cluster solution as optimal.",
+            "page": 1373,
+            "section": "4.3.3. Sequence"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly document the multi-step operationalization (syuzhet → trajectory → k-means → binary label) and justify it theoretically. They ground emotional sequence in prior research on emotional dynamics in media (Knight et al. 2024, Fong and Gui 2024) and psychology (Kahneman et al. 1993, Legg and Sweeny 2014). In the limitations section, they acknowledge: 'we measure the emotional variation across the narrative as good to bad or bad to good; future studies could quantify this in other ways, such as good-bad-good.'",
+        "evidence": [
+          {
+            "quote": "we measure the emotional variation across the narrative as good to bad or bad to good; future studies could quantify this in other ways, such as good-bad-good.",
+            "page": 1386,
+            "section": "8.3. Limitations and Future Research"
+          },
+          {
+            "quote": "Whereas these studies highlight the importance of emotional shifts, they do not address whether the direction of the shift (e.g., from bad to good versus good to bad) matters. We argue that emotional sequence plays a critical role in shaping engagement with news content.",
+            "page": 1369,
+            "section": "2.3.2. Emotional Sequence"
+          }
+        ]
+      }
+    },
+    {
+      "category": "News Format",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Source website / Twitter handle (@firstpost, @fakingnews)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The news format is determined by the source website and Twitter handle. Stories from firstpost.com / @firstpost are classified as traditional, and stories from fakingnews.com / @fakingnews are classified as satirical. The source website and handle are platform-provided identifiers that the researchers use to assign the format category.",
+        "evidence": [
+          {
+            "quote": "Stories published by @fakingnews are classified as satirical news, and stories published by @firstpost are traditional.",
+            "page": 1373,
+            "section": "4.3.1. News Format"
+          },
+          {
+            "quote": "For each Twitter post, we follow the URL in the tweet to capture the body of the news story from the host website. The handle @fakingnews does not post news stories from firstpost.com, and @firstpost does not post stories from FakingNews.com.",
+            "page": 1373,
+            "section": "4.3.1. News Format"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "News format (traditional / satirical)",
+            "used_by": "researchers and journalism practice",
+            "meaning": "Traditional news aims to inform with journalistic norms of objectivity and conciseness; satirical news aims to entertain and inform, incorporating irony and sarcasm when conveying information about news events"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Traditional news aims to inform, is abundant, and is often encountered passively through incidental exposure. Satirical news aims to entertain and inform; it is not as prevalent as traditional news, and consumers may actively search for it. A satirical format incorporates irony and sarcasm when conveying information about the news event.",
+            "page": 1364,
+            "section": "1. Introduction"
+          },
+          {
+            "quote": "Traditional news is primarily designed to inform, with the journalistic norms of objectivity and conciseness. In contrast, satirical news serves to entertain, often by exaggerating news events to convey irony or criticism.",
+            "page": 1367,
+            "section": "2.2. Traditional and Satirical News: Differences in Intent"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["provider_defined_category"],
+        "relationships": [
+          {
+            "practice_term": "News format (traditional vs. satirical)",
+            "system_label": "Source website / Twitter handle (@firstpost = traditional, @fakingnews = satirical)",
+            "relationship": "The source website is a platform-provided attribute that categorizes content by publisher. The researchers adopt this provider-defined categorization to operationalize the practice concept of news format. The website/handle directly determines the format classification, and the researchers explicitly state this mapping rule.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The news format is determined by the source website. Stories published by @fakingnews are classified as satirical news, and stories published by @firstpost are traditional.",
+            "page": 1373,
+            "section": "4.3.1. News Format"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the source-website-to-format mapping is reported. The classification is based on the known editorial identity of the two websites (Firstpost as traditional, Faking News as satirical), which is established through prior knowledge and the organizational structure described in the paper.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["explicit_classification_rules"],
+        "explanation": "The researchers establish an explicit rule for assigning news format: stories from @fakingnews are satirical, stories from @firstpost are traditional. This is a clear, deterministic classification rule based on the source website.",
+        "evidence": [
+          {
+            "quote": "Stories published by @fakingnews are classified as satirical news, and stories published by @firstpost are traditional.",
+            "page": 1373,
+            "section": "4.3.1. News Format"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly document the classification rule and provide theoretical justification for the distinction between traditional and satirical news (citing Hardy et al. 2014, Coronel et al. 2021 for four distinguishing properties of satirical news). They acknowledge in limitations that 'not all news events can be covered in a satirical format, and editors may make strategic decisions about whether to adopt a satirical or traditional format based on the news event.'",
+        "evidence": [
+          {
+            "quote": "Four properties help to distinguish satirical news from traditional news (Hardy et al. 2014 , Coronel et al. 2021 ): (i) loosely based on real news events, (ii) temporally follows real news events, (iii) contains fictional elements for added drama, and (iv) makes no effort to hide that it is a satirical story; that is, it does not intentionally aim to deceive.",
+            "page": 1367,
+            "section": "2.2. Traditional and Satirical News: Differences in Intent"
+          },
+          {
+            "quote": "we note that not all news events can be covered in a satirical format, and editors may make strategic decisions about whether to adopt a satirical or traditional format based on the news event.",
+            "page": 1386,
+            "section": "8.3. Limitations and Future Research"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Reading Level",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "FOG score (Gunning's Fog Index, computed via R's 'readability' package)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "Reading level is operationalized using Gunning's Fog Index (FOG), calculated via R's 'readability' package. The FOG score indicates the years of formal education needed to understand the text, with higher values indicating more complex text. Separate FOG scores are computed for headlines (FOG_Head) and body text (FOG_Body).",
+        "evidence": [
+          {
+            "quote": "We control for reading level by utilizing Gunning's Fog Index (Gunning 1952 , Oh et al. 2022 ). The variables FOG_Head and FOG_Body are the weighted average of the number of words per sentence and the number of long (i.e., complex) words per sentence in the headline and body, respectively.",
+            "page": 1374,
+            "section": "4.4.2. Reading Level"
+          },
+          {
+            "quote": "We compute FOG scores for all news headlines and bodies in our sample via R's \"readability\" package (Rinker 2017 ).",
+            "page": 1374,
+            "section": "4.4.2. Reading Level"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "Reading level / cognitive effort",
+            "used_by": "researchers",
+            "meaning": "The difficulty of cognitively processing written content; a proxy for the cognitive effort required to interpret and understand the text"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Reading level measures the difficulty of cognitively processing written content (DuBay 2004 ).",
+            "page": 1370,
+            "section": "2.4.2. Roles of Cognitive Effort and Consumer Motivation"
+          },
+          {
+            "quote": "the reading level of news body content is a proxy for the cognitive effort required (Song and Schwarz 2008 , Ghose and Ipeirotis 2011 )",
+            "page": 1370,
+            "section": "2.4.2. Roles of Cognitive Effort and Consumer Motivation"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "Cognitive effort / reading level (difficulty of processing written content)",
+            "system_label": "FOG score (Gunning's Fog Index, a readability index)",
+            "relationship": "The FOG readability score is a software-generated numerical index used as a proxy for the broader practice concept of cognitive effort. The FOG score measures text complexity (words per sentence, complex words per sentence), which the researchers interpret as indicating the cognitive effort required. This is an indicator-to-concept relationship: the readability score approximates but does not directly measure cognitive effort.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The FOG score indicates the years of formal education a person needs to understand the text on the first reading, with higher values indicating more complex and lengthier texts.",
+            "page": 1374,
+            "section": "4.4.2. Reading Level"
+          },
+          {
+            "quote": "the reading level of news body content is a proxy for the cognitive effort required (Song and Schwarz 2008 , Ghose and Ipeirotis 2011 )",
+            "page": 1370,
+            "section": "2.4.2. Roles of Cognitive Effort and Consumer Motivation"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of the FOG index as a measure of cognitive effort is reported in the main text. The FOG index is a well-established readability measure, and the researchers cite prior work (Song and Schwarz 2008, Ghose and Ipeirotis 2011) for its use as a proxy for cognitive effort, but no independent validation is conducted.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "not_reported",
+        "strategies": [],
+        "explanation": "The use of Gunning's Fog Index is a standard, routine operationalization of reading level. The researchers do not describe a specific bridging strategy beyond applying a well-known readability formula. The proxy relationship to cognitive effort is theoretically justified with citations but does not constitute a distinct methodological bridging action.",
+        "evidence": []
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document the FOG calculation (weighted average of words per sentence and complex words per sentence) and its interpretation (years of education needed). They provide explicit theoretical justification for using reading level as a proxy for cognitive effort, citing information processing theory (Kunda 1990, Song and Schwarz 2008) and prior IS research (Ghose and Ipeirotis 2011). No specific limitations regarding the FOG operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "According to information processing theory, simpler texts reduce cognitive load and improve comprehension and memory retention (Kunda 1990 , Song and Schwarz 2008 , Ghose and Ipeirotis 2011 ).",
+            "page": 1370,
+            "section": "2.4.2. Roles of Cognitive Effort and Consumer Motivation"
+          },
+          {
+            "quote": "As such, the reading level range of 12–14 is generally considered a threshold; a reading level above this threshold is considered to be high.",
+            "page": 1374,
+            "section": "4.4.2. Reading Level"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Engagement",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Retweets (retweet count from Twitter/X)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "Engagement is measured using the retweet count, a platform-provided metric from Twitter (now X). The researchers track retweets from the news accounts (@firstpost, @fakingnews) as their primary engagement measure. In the experimental studies (2-4), engagement is measured through self-reported intentions to share and tell others.",
+        "evidence": [
+          {
+            "quote": "We define and analyze social media engagement as the change in the number of retweets.",
+            "page": 1373,
+            "section": "4.2. Dependent Variable (DV): Number of Retweets"
+          },
+          {
+            "quote": "tracking their corresponding retweets from @fakingnews on Twitter to gather objective engagement metrics",
+            "page": 1372,
+            "section": "4.1. Data Collection"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "Engagement",
+            "used_by": "researchers and social media practice",
+            "meaning": "The interaction and participation of users with social media content, including actions such as retweeting, reposting, and any other form of active sharing of the posted news story, such as telling others about it"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We define engagement as the interaction and participation of users with social media content, including actions such as retweeting, reposting, and any other form of active sharing of the posted news story, such as telling others about it.",
+            "page": 1370,
+            "section": "2.4. Mechanisms Underlying Engagement"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "Engagement (interaction and participation with content, including retweeting, reposting, sharing, telling others)",
+            "system_label": "Retweet count (platform-provided metric from Twitter/X)",
+            "relationship": "The retweet count is a platform-provided behavioral metric used as an indicator/proxy for the broader practice concept of engagement. The researchers explicitly justify this choice by arguing that retweets increase reach and are more important than likes or replies. However, engagement as defined includes multiple behaviors (retweeting, reposting, telling others), of which retweets are one specific observable action. This is an indicator-to-concept relationship.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Because retweets increase the reach of posted content, they can be considered a more important metric for social media engagement than likes or replies.",
+            "page": 1373,
+            "section": "4.2. Dependent Variable (DV): Number of Retweets"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation of retweets as a measure of engagement is reported beyond the theoretical justification. The researchers cite prior IS research (Mallipeddi et al. 2021a, b) for using retweets as an engagement metric, but no independent validation is conducted.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["adopting_existing_data_labels"],
+        "explanation": "The researchers adopt the platform's retweet count as their primary engagement measure. They explicitly justify this adoption by arguing that retweets are more important than likes or replies for measuring engagement because they increase content reach. The platform's label 'retweets' becomes the researchers' analytical category for engagement.",
+        "evidence": [
+          {
+            "quote": "Because retweets increase the reach of posted content, they can be considered a more important metric for social media engagement than likes or replies. Accordingly, we define and analyze social media engagement as the change in the number of retweets.",
+            "page": 1373,
+            "section": "4.2. Dependent Variable (DV): Number of Retweets"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly document that retweets are used as the engagement measure and provide a clear justification (reach, importance relative to likes/replies). They cite prior IS research for this choice. In the experimental studies, they use self-reported sharing and telling intentions as complementary engagement measures. No specific limitations regarding the use of retweets as an engagement proxy are acknowledged.",
+        "evidence": [
+          {
+            "quote": "Social media engagement measures interaction with the post and is one of the key metrics to quantify the performance of social media strategies (e.g., Mallipeddi et al. 2021a , b ).",
+            "page": 1373,
+            "section": "4.2. Dependent Variable (DV): Number of Retweets"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The LIWC-22 narrativity score range is described as -100 to +100, but the text shows 'a score of   100' for the lower bound, likely a formatting/OCR issue where the negative sign is missing. The intended range is -100 to +100.",
+      "In Study 1, the FOG_Body threshold for the narrativity interaction is reported as 10.85, while in Study 3 the satirical content has FOG_Body > 17. The specific threshold values for the sequence interaction (FOG_Body > 13.78) are reported but the practical significance of these cutoffs relative to the sample distribution is not fully discussed in the main text.",
+      "The experimental studies (2-4) use LLM-generated content, which introduces a different operationalization context than the observational Study 1. The relationship between LIWC-22 narrativity scores on real news text and the experimental manipulation of narrativity (high/low) is not explicitly validated as equivalent."
+    ],
+    "references_to_supplementary_materials": [
+      "Section EC.B1: Details on data collection process",
+      "Section EC.B2: Further details on Narrativity operationalization",
+      "Section EC.B3.1-B3.4: Details on control variables (brand mentions, affect, tone, length)",
+      "Section EC.B4: Base models and fixed effects OLS specifications",
+      "Section EC.B5.1-B5.3: Robustness tests (multicollinearity, coarsened exact matching, alternative model specifications)",
+      "Section EC.C1-C5: Study 2 manipulation checks, stimulus details, and measures",
+      "Section EC.D1-D3: Study 3 manipulation checks, stimulus details, and SBC robustness",
+      "Section EC.E1-E4: Study 4 summary statistics, manipulation checks, and detailed results for traditional and satirical news",
+      "Figure A1.1-A1.4 in EC.A: Conceptual framework and model illustrations",
+      "Figure A2 in EC.A: Research positioning in literature",
+      "Figure A3-A5 in EC.A: Cognitive tension patterns and narrativity norms",
+      "Figure B1-B4 in EC.B: Screenshots, clustering results, and interaction plots",
+      "Table B1, B4, B4.1, B4.2, B4.3 in EC.B: Summary statistics and additional regression results"
+    ]
+  },
+  "cross_category_dependencies": []
+}

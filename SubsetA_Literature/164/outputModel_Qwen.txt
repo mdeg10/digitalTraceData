@@ -1,0 +1,588 @@
+
+
+{
+  "publication": {
+    "title": "More than Words in Medical Question-and-Answer Sites: A Content-Context Congruence Perspective",
+    "year": 2020,
+    "doi": "10.1287/isre.2020.0923"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The study analyzes digital trace data collected from WebMD Answers, a medical Q&A platform. The researchers collected questions, answers, votes, author information, and disease topic classifications. These are system-provided digital trace data labels that are connected to practice terminology (helpfulness, language concreteness, emotional intensity, disease acuteness) through specific operationalizations.",
+    "evidence": [
+      {
+        "quote": "In January 2018, we collected the content of all 26,318 questions and their answers, categorized under 99 common disease topics that WebMD Answers organized for users to explore. We collected 35,098 answers in total, 16,802 of which (over 46%) had received at least one vote. We also collected data on 3022 distinct authors who provided the answers.",
+        "page": 919,
+        "section": "Method and Results"
+      },
+      {
+        "quote": "For each answer from WebMD Answers, we collected the following data in addition to the answer content: the number of 'helpful' votes and the number of total votes (that is, the total number of users who voted either 'yes' or 'no' to the question, 'Was this helpful?')",
+        "page": 919,
+        "section": "Method and Results – Measures"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Answer helpfulness",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "helpful votes",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "total votes",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Was this helpful?",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform WebMD Answers provides a helpfulness voting system where users vote 'yes' or 'no' to the question 'Was this helpful?'. The researchers collect the number of 'helpful' votes and the total number of votes as platform-provided data fields. The dependent variable 'helpfulness' is then calculated by the researchers as the ratio of helpful votes to total votes.",
+        "evidence": [
+          {
+            "quote": "the number of 'helpful' votes and the number of total votes (that is, the total number of users who voted either 'yes' or 'no' to the question, 'Was this helpful?')",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "we measured helpfulness at the answer level using the ratio of the number of helpful votes to the total number of votes for an answer",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "helpfulness",
+            "used_by": "researchers",
+            "meaning": "the extent to which the answer is perceived to facilitate readers' health-related judgment and decisions"
+          },
+          {
+            "term": "information diagnosticity",
+            "used_by": "researchers",
+            "meaning": "the answer can provide diagnostic value across multiple stages of readers' decision-making process"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "In the medical setting, we define the helpfulness of an answer to a medical question as the extent to which the answer is perceived to facilitate readers' health-related judgment and decisions (Mudambi and Schuff 2010, Yin et al. 2014). Answer helpfulness reflects information diagnosticity, as the answer can provide diagnostic value across multiple stages of readers' decision-making process (Mudambi and Schuff 2010).",
+            "page": 914,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "same_terminology"
+        ],
+        "relationships": [
+          {
+            "practice_term": "helpfulness / perceived helpfulness",
+            "system_label": "helpful votes / 'Was this helpful?'",
+            "relationship": "The platform's voting question 'Was this helpful?' and the 'helpful' vote label directly correspond to the practice concept of 'answer helpfulness' as defined by the researchers. The platform label and the practice term refer to essentially the same construct: the perceived helpfulness of an answer.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the total number of users who voted either 'yes' or 'no' to the question, 'Was this helpful?'",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "we define the helpfulness of an answer to a medical question as the extent to which the answer is perceived to facilitate readers' health-related judgment and decisions",
+            "page": 914,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No specific validation of the helpfulness operationalization (ratio of helpful votes to total votes) is reported. The measure is adopted from prior literature (Mudambi and Schuff 2010, Yin et al. 2014) without additional validation in this study.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "adopting_existing_data_labels"
+        ],
+        "explanation": "The researchers adopt the platform's existing 'helpful' vote label as the basis for their dependent variable. They use the platform's voting mechanism ('Was this helpful?') directly as their measure of perceived helpfulness, calculating the ratio of helpful votes to total votes. This follows prior literature's approach.",
+        "evidence": [
+          {
+            "quote": "Following prior literature (Mudambi and Schuff 2010, Yin et al. 2014), we measured helpfulness at the answer level using the ratio of the number of helpful votes to the total number of votes for an answer.",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly define helpfulness, explain the measurement procedure (ratio of helpful votes to total votes), and justify the choice by referencing prior literature. The use of a bounded dependent variable (ratio between 0 and 1) is acknowledged, and the choice of a Tobit model is justified. No specific limitations regarding the mapping between the platform's 'helpful' vote and the practice concept of 'helpfulness' are acknowledged.",
+        "evidence": [
+          {
+            "quote": "The dependent variable, the ratio of the number of helpful votes over the total number of votes for an answer, is bounded between 0 and 1. Given that a bounded dependent variable leads to inconsistent parameter estimates using ordinary least squares (OLS), we used the two-limited Tobit model (Greene 2003, Kennedy 2008).",
+            "page": 921,
+            "section": "Data Analysis and Results"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Language concreteness",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "question content (text)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "answer content (text)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "concreteness ratings (Brysbaert et al. 2014 dictionary)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The platform provides the raw text of questions and answers. The researchers apply the Brysbaert et al. (2014) concreteness dictionary (an external computational tool with ratings for nearly 40,000 English words) to assign concreteness ratings to each word, then calculate the average concreteness per question or answer. The dictionary is an analysis tool, not a platform feature.",
+        "evidence": [
+          {
+            "quote": "to measure content concreteness, we relied on the dictionary of concreteness ratings of nearly 40,000 generally known English words and expressions obtained through internet crowdsourcing (Brysbaert et al. 2014). The dictionary provides the ratings of these words and expressions on a five-point scale ranging from abstract to concrete.",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "To calculate the average concreteness of an answer, we divided the sum of concreteness ratings of words in the answer by the total number of words in the answer. We calculated the average concreteness of a question in a similar way.",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "language concreteness",
+            "used_by": "researchers",
+            "meaning": "the extent to which words provide descriptive, specific, and vivid information about an object or situation"
+          },
+          {
+            "term": "concrete language",
+            "used_by": "researchers",
+            "meaning": "language that is better recalled, judged as more truthful, and more persuasive in shaping attitudes and behaviors compared with abstract language"
+          },
+          {
+            "term": "abstract language",
+            "used_by": "researchers",
+            "meaning": "language at a higher construal level, less specific and less vivid"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We define language concreteness as the extent to which words provide descriptive, specific, and vivid information about an object or situation (Hansen and Wänke 2010).",
+            "page": 916,
+            "section": "Theory and Hypotheses Development – Language Concreteness and Emotional Intensity"
+          },
+          {
+            "quote": "Compared with abstract language, concrete language is better recalled (Tse and Altarriba 2009), judged as more truthful (Hansen and Wänke 2010), and is more persuasive in shaping attitudes and behaviors (Larrimore et al. 2011).",
+            "page": 916,
+            "section": "Theory and Hypotheses Development – Language Concreteness and Emotional Intensity"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "language concreteness",
+            "system_label": "question/answer text content",
+            "relationship": "The platform provides raw text content of questions and answers. The practice concept of 'language concreteness' is not directly available as a platform label. The researchers apply an external dictionary (Brysbaert et al. 2014) to assign concreteness ratings to individual words and then calculate the average per text. The text serves as input to an external computational tool to derive the concreteness measure; it is not itself a label for concreteness.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we relied on the dictionary of concreteness ratings of nearly 40,000 generally known English words and expressions obtained through internet crowdsourcing (Brysbaert et al. 2014)",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "To calculate the average concreteness of an answer, we divided the sum of concreteness ratings of words in the answer by the total number of words in the answer.",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "external_data_validation"
+        ],
+        "explanation": "The researchers justify the use of the Brysbaert et al. (2014) dictionary by referencing its demonstrated reliability and validity by its creators, and its prior use in the medical setting and online reviews. However, no additional validation of the specific operationalization (average word-level concreteness rating per text) is conducted in this study.",
+        "evidence": [
+          {
+            "quote": "We adopted this dictionary in our study because (1) it is specifically designed for measuring language concreteness, (2) its reliability and validity have been demonstrated by its creators, and (3) it has been used to quantify language concreteness in the medical setting (Cousins et al. 2018) as well as in online reviews (Ransbotham et al. 2019).",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "consulting_external_sources"
+        ],
+        "explanation": "The researchers use an external, pre-existing dictionary (Brysbaert et al. 2014) to map individual words in the platform-provided text to concreteness ratings. This external source provides the bridge between the raw text (system-provided) and the practice concept of 'language concreteness.' The dictionary was not created by the researchers or the platform.",
+        "evidence": [
+          {
+            "quote": "we relied on the dictionary of concreteness ratings of nearly 40,000 generally known English words and expressions obtained through internet crowdsourcing (Brysbaert et al. 2014)",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "Notably, this dictionary includes words from the medical domain. For example, 'disinfection' has a concreteness rating of 2.67, whereas 'aorta' has a concreteness rating of 4.61.",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly define language concreteness, explain the measurement procedure (average of word-level ratings from the Brysbaert dictionary), justify the choice of dictionary (designed for concreteness, validated, includes medical terms), and provide examples. The theoretical justification links concreteness to processing fluency and priming. No specific limitations regarding the concreteness operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "We define language concreteness as the extent to which words provide descriptive, specific, and vivid information about an object or situation (Hansen and Wänke 2010). For example, 'a stethoscope' and 'a medical device' can be used to describe the same equipment in our setting, but the former is more concrete and less abstract than the latter.",
+            "page": 916,
+            "section": "Theory and Hypotheses Development – Language Concreteness and Emotional Intensity"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Emotional intensity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "question content (text)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "answer content (text)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "emotional words (LIWC dictionary categories)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The platform provides raw text of questions and answers. The researchers use LIWC (Linguistic Inquiry and Word Count) software, which contains a psychometrically validated dictionary of over 4,000 words assigned to categories including positive and negative emotions. The emotional intensity is calculated as the number of emotional words divided by total words. LIWC is an analysis tool, not a platform feature.",
+        "evidence": [
+          {
+            "quote": "we used Linguistic Inquiry and Word Count (LIWC) software to compute the emotional intensity of each question and answer. Pennebaker et al. (2007) developed a psychometrically validated dictionary composed of over 4,000 words and word stems assigned to multiple categories.",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "we measured emotional intensity by calculating the number of emotional words (identified by the LIWC dictionary) divided by the total number of words.",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "emotional intensity",
+            "used_by": "researchers",
+            "meaning": "the percentage of expressed emotions in the content"
+          },
+          {
+            "term": "emotions",
+            "used_by": "researchers",
+            "meaning": "subjective feelings expressed by the content contributor"
+          },
+          {
+            "term": "emotional expressions",
+            "used_by": "researchers",
+            "meaning": "expressions of feelings in user-generated content that can have critical implications for reader value perception"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We define emotions in our setting as subjective feelings expressed by the content contributor, and we define emotional intensity as the percentage of expressed emotions in the content, following the existing literature (Fujita et al. 1991, Kahn et al. 2007).",
+            "page": 916,
+            "section": "Theory and Hypotheses Development – Language Concreteness and Emotional Intensity"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "emotional intensity",
+            "system_label": "question/answer text content",
+            "relationship": "The platform provides raw text. The practice concept of 'emotional intensity' is not a platform label. The researchers use LIWC software to identify emotional words in the text and calculate their proportion. The text serves as input to an external computational tool (LIWC) to derive the emotional intensity measure.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we measured emotional intensity by calculating the number of emotional words (identified by the LIWC dictionary) divided by the total number of words.",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "external_data_validation"
+        ],
+        "explanation": "The researchers justify the use of LIWC by referencing its psychometric validation, wide adoption in various fields, and extensive validation. They also note its use by information systems and marketing scholars. However, no additional validation of the specific operationalization (proportion of LIWC-identified emotional words) is conducted in this study.",
+        "evidence": [
+          {
+            "quote": "This tool has been widely adopted in various fields (Tausczik and Pennebaker 2010) and extensively validated (Pennebaker and Francis 1996, Pennebaker et al. 2007).",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "it is increasingly used by information systems and marketing scholars to quantify emotional expression in various types of user-generated content (Schweidel and Moe 2014, Yin et al. 2014, Ransbotham et al. 2019).",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "consulting_external_sources"
+        ],
+        "explanation": "The researchers use LIWC, an externally developed and validated software tool with its own dictionary of emotional words, to bridge the gap between the platform-provided raw text and the practice concept of 'emotional intensity.' The LIWC dictionary and its categorization of emotional words constitute the external source used for this mapping.",
+        "evidence": [
+          {
+            "quote": "Most relevant for our purposes, this dictionary includes a list of words that indicate positive or negative emotions. LIWC has been found to be a valid tool for measuring emotional discourse (Kahn et al. 2007, Bantum and Owen 2009)",
+            "page": 919,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The researchers explicitly define emotional intensity, explain the measurement procedure (LIWC-based proportion of emotional words), justify the choice of LIWC (psychometrically validated, widely used, valid for emotional discourse), and provide theoretical justification linking emotional intensity to processing fluency and priming. No specific limitations regarding the emotional intensity operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "Following common practice and suggestions from the LIWC inventors (Pennebaker et al. 2007), we measured emotional intensity by calculating the number of emotional words (identified by the LIWC dictionary) divided by the total number of words.",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Disease acuteness",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "99 common disease topics",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The platform WebMD Answers categorizes questions and answers under 99 common disease topics. These disease topic labels are platform-provided organizational categories. The acuteness rating itself is not a platform label; it is created by the researchers through physician ratings.",
+        "evidence": [
+          {
+            "quote": "WebMD Answers categorized the questions and their answers under 99 common disease topics.",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "categorized under 99 common disease topics that WebMD Answers organized for users to explore",
+            "page": 919,
+            "section": "Method and Results"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "disease acuteness",
+            "used_by": "researchers",
+            "meaning": "the extent to which a disease is urgent and short-term in nature"
+          },
+          {
+            "term": "acute diseases",
+            "used_by": "researchers",
+            "meaning": "diseases that last a limited period of time and can be cured in a short time"
+          },
+          {
+            "term": "chronic diseases",
+            "used_by": "researchers",
+            "meaning": "diseases that are lengthy in duration and are long-lasting conditions"
+          },
+          {
+            "term": "temporal distance",
+            "used_by": "researchers",
+            "meaning": "the perception of some event being close to or far away from the reference point of the present"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "In this paper, we define disease acuteness as the extent to which a disease is urgent and short-term in nature (Parkes and Jewell 2001, Zochling et al. 2006).",
+            "page": 917,
+            "section": "Theory and Hypotheses Development – Disease-Answer Congruences"
+          },
+          {
+            "quote": "Diseases are typically classified into acute diseases that last a limited period of time and chronic diseases that are lengthy in duration (Perrin et al. 1993, Murrow and Oglesby 1996).",
+            "page": 917,
+            "section": "Theory and Hypotheses Development – Disease-Answer Congruences"
+          },
+          {
+            "quote": "Notably, disease acuteness reflects temporal distance, defined as the perception of some event being close to or far away from the reference point of the present (Maglio et al. 2013).",
+            "page": 918,
+            "section": "Theory and Hypotheses Development – Disease-Answer Congruences"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "disease acuteness",
+            "system_label": "99 common disease topics (platform categories)",
+            "relationship": "The platform provides disease topic labels (e.g., 'bipolar disorder,' 'high blood pressure') as organizational categories. The practice concept of 'disease acuteness' is not a platform-provided attribute. The researchers create a new dimension (acuteness) by having physicians rate each of the 99 disease topics on a 5-point scale. The platform label identifies the disease, but the acuteness attribute is entirely researcher-created.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We recruited three American family physicians and instructed them to independently rate the acuteness of 99 health topics listed by WebMD Answers. Specifically, each physician read the definitions for acute and chronic diseases and then evaluated each disease along a five-point Likert scale (1 = always chronic, 2 = often chronic, 3 = sometimes chronic and sometimes acute, 4 = often acute, 5 = always acute).",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "interviews_or_expert_validation"
+        ],
+        "explanation": "The researchers validate the disease acuteness operationalization by having three American family physicians independently rate the 99 disease topics. Inter-rater reliability is assessed using Cohen's kappa, with an average index of 0.54, suggesting moderate agreement. A robustness check using a collapsed three-point scale yielded kappa of 0.63 (substantial agreement).",
+        "evidence": [
+          {
+            "quote": "In order to assess the reliability of this measure, we calculated Cohen's kappa among the three physicians for each disease (Cohen 1960). The average index was 0.54, suggesting moderate agreement among the physicians (McHugh 2012).",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "Our results were robust to using a three-point Likert scale (i.e., collapsing points 1 and 2 to represent 'chronic,' and collapsing 4 and 5 to represent 'acute'; the average index of Cohen's kappa was 0.63 in this case, suggesting substantial agreement among the physicians).",
+            "page": 927,
+            "section": "Endnote 5"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "manual_interpretation",
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The researchers use manual interpretation by having three physicians independently read definitions of acute and chronic diseases and rate each of the 99 platform-provided disease topics on a 5-point scale. This creates a researcher-defined analytical category (disease acuteness) that is not supplied by the platform. The platform provides disease topic labels, but the acuteness dimension is entirely new and created by the researchers through expert judgment.",
+        "evidence": [
+          {
+            "quote": "We recruited three American family physicians and instructed them to independently rate the acuteness of 99 health topics listed by WebMD Answers. Specifically, each physician read the definitions for acute and chronic diseases and then evaluated each disease along a five-point Likert scale (1 = always chronic, 2 = often chronic, 3 = sometimes chronic and sometimes acute, 4 = often acute, 5 = always acute).",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "As a result, we aggregated these ratings for each disease and used the mean values as a measure for disease acuteness.",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The researchers explicitly define disease acuteness, explain the measurement procedure (physician ratings on a 5-point scale), justify the use of physicians as raters, and report inter-rater reliability (Cohen's kappa = 0.54, moderate agreement). The theoretical justification links disease acuteness to temporal distance and construal-level theory. The moderate agreement level (0.54) is acknowledged as a limitation of the operationalization. A robustness check with a collapsed scale is also reported.",
+        "evidence": [
+          {
+            "quote": "The average index was 0.54, suggesting moderate agreement among the physicians (McHugh 2012).",
+            "page": 920,
+            "section": "Method and Results – Measures"
+          },
+          {
+            "quote": "Among the 99 disease topics, 83 topics were rated by all of the physicians, whereas the rest were rated by one or two physicians. As a robustness check, we conducted the same analyses excluding the observations from disease topics that were rated by only one or two physicians, and we found that the results did not qualitatively differ.",
+            "page": 927,
+            "section": "Endnote 4"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The four congruence variables (question-answer concreteness congruence, question-answer emotion congruence, disease-answer concreteness congruence, disease-answer emotion congruence) are the main independent variables with separate hypotheses (H1-H4) but are derived from combinations of the four coded categories. They are not coded as separate categories because they are composite indices constructed from the component categories rather than independently measured constructs.",
+      "The paper references Online Appendix A (literature review of Q&A studies) and Online Appendix B (robustness checks) which are not included in the provided text. The robustness checks in Appendix B address sample selection bias, interdependence, bounded dependent variable, extreme values, and endogeneity, but these are model-level checks rather than operationalization validation."
+    ],
+    "references_to_supplementary_materials": [
+      "Online Appendix A: reviews the studies conducted in the Q&A setting and summarizes the examined antecedents of the perceived value of answers.",
+      "Online Appendix B: robustness checks addressing sample selection bias, interdependence of answers within the same topic, bounded nature of the ratio-based dependent variable, extreme values, and endogeneity.",
+      "The online appendices are available at https://doi.org/10.1287/isre.2020.0923."
+    ]
+  },
+  "cross_category_dependencies": [
+    {
+      "categories_involved": [
+        "Language concreteness",
+        "Emotional intensity",
+        "Disease acuteness"
+      ],
+      "shared_variable_or_measure": "Four congruence variables (question-answer concreteness congruence, question-answer emotion congruence, disease-answer concreteness congruence, disease-answer emotion congruence)",
+      "dependency_explanation": "The four main independent variables (congruence variables) are explicitly constructed by combining standardized component variables from the other three categories. The paper states: 'For each congruence variable, we first standardized both components making up the congruence because some component variables (e.g., answer emotional intensity and disease acuteness) were measured along different scales. Then, we calculated the absolute difference between these two standardized component variables.' Specifically, disease-answer concreteness congruence combines disease acuteness and answer concreteness; disease-answer emotion congruence combines disease acuteness and answer emotional intensity; question-answer concreteness congruence combines question and answer concreteness; question-answer emotion congruence combines question and answer emotional intensity.",
+      "evidence": [
+        {
+          "quote": "For each congruence variable, we first standardized both components making up the congruence because some component variables (e.g., answer emotional intensity and disease acuteness) were measured along different scales. Then, we calculated the absolute difference between these two standardized component variables. To ease interpretation, we multiplied the absolute difference by −1 to create the measure for the congruence variables: a higher value of the congruence variable indicates greater congruence between its two components.",
+          "page": 920,
+          "section": "Method and Results – Measures"
+        },
+        {
+          "quote": "As an example, disease-answer concreteness congruence was measured as the extent to which the concreteness level of the answer's content matches the acuteness of the disease topic associated with the question.",
+          "page": 920,
+          "section": "Method and Results – Measures"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1350 @@
+
+
+{
+  "publication": {
+    "title": "Enhancing Social Media Analysis with Visual Data Analytics: A Deep Learning Approach",
+    "year": 2020,
+    "doi": "10.25300/MISQ/2020/14870"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from Tumblr, a social media platform. It uses posts (text, images, tags), engagement metrics (likes, reblogs), and follower data collected from 180 official company blogs over a six-month period. The data are unstructured digital traces (images, text) that are processed using deep learning and NLP methods to extract content features for social media research.",
+    "evidence": [
+      {
+        "quote": "Our Tumblr dataset consists of 34,558 posts created by a panel of 180 official company blogs from various industry sectors over a six-month period between May 2014 and October 2014.",
+        "page": 1471,
+        "section": "Variable Construction"
+      },
+      {
+        "quote": "Among the collected posts, 88.4% are photo posts with text, 7.4% are pure text posts, and the remaining 4.2% are video posts. A total of 53,417 images were collected from all photo posts.",
+        "page": 1471,
+        "section": "Variable Construction"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Pixel-level image complexity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "compressed file size (f, measured in bytes)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "resolution (r, number of pixels)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "compression quality (q)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The pixel-level image complexity is computed from image file properties (compressed file size, resolution, compression quality) that are inherent to the image files hosted on Tumblr. These are properties of the image files as stored on the platform.",
+        "evidence": [
+          {
+            "quote": "An image's compressed file size is widely used to measure such visual complexity (Donderi 2006b; Forsythe et al. 2011, Machado et al. 2015; Pieters et al. 2010; Tuch et al. 2009).",
+            "page": 1466,
+            "section": "Pixel-Level Image Complexity"
+          },
+          {
+            "quote": "We compute pixel-level complexity as ImagePixelComplexity = (100 × f)/(q × r).",
+            "page": 1466,
+            "section": "Pixel-Level Image Complexity"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "pixel-level image complexity",
+            "used_by": "researchers",
+            "meaning": "An image's variation at the pixel level, capturing visual cues that can impact ad effectiveness in the peripheral route within the ELM framework"
+          },
+          {
+            "term": "visual complexity",
+            "used_by": "researchers (citing Donderi 2006a)",
+            "meaning": "The variation in color, luminance, and texture of an image; an image with more variations in color or brightness will be more complex"
+          },
+          {
+            "term": "visual clutter",
+            "used_by": "researchers (citing Rosenholtz et al. 2007)",
+            "meaning": "Alternative term for pixel-level visual complexity"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "pixel-level image complexity (an image's variation at the pixel level) is another widely accepted visual cue that could play a role in the peripheral route",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          },
+          {
+            "quote": "This measure is also referred to as 'visual complexity' (Donderi 2006a) or 'visual clutter' (Rosenholtz et al. 2007).",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "pixel-level image complexity / visual complexity",
+            "system_label": "compressed file size (f), resolution (r), compression quality (q)",
+            "relationship": "The normalized compressed file size (100 × f)/(q × r) is used as a proxy/indicator for pixel-level visual complexity. The file size represents the minimal computer storage required to store the image, which increases as variations in pixel-based features increase. This is an indicator relationship, not an identity.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "It represents the minimal computer storage required to store the image, which increases as variations in one or more such pixel-based features increases.",
+            "page": 1466,
+            "section": "Pixel-Level Image Complexity"
+          },
+          {
+            "quote": "We use an image's normalized compressed file size as pixel-level image complexity, since image posts are generated in various resolutions and formats with different compression algorithms",
+            "page": 1466,
+            "section": "Pixel-Level Image Complexity"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The paper states that pixel-level image complexity was already validated in previous studies. No new validation is conducted in this paper for this specific measure.",
+        "evidence": [
+          {
+            "quote": "We note that other measures (pixel-level image complexity, adult-content scores, celebrity detection, content consistency) were already validated in previous studies cited in the previous section.",
+            "page": 1475,
+            "section": "Validation of Visual and Textual Features"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["other"],
+        "explanation": "The researchers apply an explicit normalization formula to convert raw image file properties into a standardized complexity measure. This is routine operationalization using a formula derived from prior literature rather than a distinct bridging strategy connecting system labels to practice terminology. The formula ImagePixelComplexity = (100 × f)/(q × r) is a standard calculation, not a novel bridging action.",
+        "evidence": [
+          {
+            "quote": "We use an image's normalized compressed file size as pixel-level image complexity, since image posts are generated in various resolutions and formats with different compression algorithms (e.g., lossy compression such as JPEG and lossless compression such as PNG and GIF). To obtain a consistent measure of pixel-level complexity across different settings, we normalize the compressed file size f (measured in bytes) of an image by its resolution r (i.e., number of pixels) and compression quality q.",
+            "page": 1466,
+            "section": "Pixel-Level Image Complexity"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The paper explicitly documents how the compressed file size serves as a proxy for pixel-level complexity, provides the formula, and justifies the normalization. The methodological justification is grounded in visual complexity theory (Attneave 1954; Donderi 2006a) and prior advertising literature. No specific limitations of this operationalization are acknowledged beyond noting it was validated in prior studies.",
+        "evidence": [
+          {
+            "quote": "According to visual complexity theory (Attneave 1954; Donderi 2006a), visual stimuli such as images are a composite of different elements, including color, luminance, and texture. An image with more variations in color or brightness will be more complex than one with fewer colors or uniform brightness.",
+            "page": 1465,
+            "section": "Pixel-Level Image Complexity"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Object-level image complexity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "confidence scores in 1,700 object categories (p_i, i=1,...,1700)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The object-level image complexity is derived from the CNN model's output: confidence scores for 1,700 object categories. The CNN model was developed at Yahoo! and trained on a proprietary Flickr dataset of more than 1.5 million images.",
+        "evidence": [
+          {
+            "quote": "Images from social media posts are given as input to the trained CNN model to obtain their confidence scores in 1,700 object categories.",
+            "page": 1466,
+            "section": "Object-Level Image Complexity via Deep Learning"
+          },
+          {
+            "quote": "The architecture of the model is designed based on Donahue et al. (2014), Jia et al. (2014), Simonyan and Zisserman (2015), and Krizhevsky et al. (2017), which is trained using a proprietary Flickr dataset of more than 1.5 million images with 1,700 object categories.",
+            "page": 1489,
+            "section": "Appendix B"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "object-level image complexity",
+            "used_by": "researchers",
+            "meaning": "Visual structural variation in terms of specific objects, shapes, and arrangements; the high-level semantics embedded within an image"
+          },
+          {
+            "term": "structural complexity",
+            "used_by": "researchers (citing Pieters et al. 2010)",
+            "meaning": "Assesses visual structure variations in terms of specific objects, shapes, and arrangements"
+          },
+          {
+            "term": "design complexity",
+            "used_by": "researchers (citing Pieters et al. 2010)",
+            "meaning": "Alternative term for structural complexity; the higher a picture's design complexity, the more information processing ability it requires"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "One such factor documented in the literature is the 'structural complexity' or 'design complexity' of images. This feature assesses visual structure variations in terms of specific objects, shapes, and arrangements (Pieters et al. 2010).",
+            "page": 1463,
+            "section": "Factors in the Central Route"
+          },
+          {
+            "quote": "While pixel-level complexity effectively captures how visually complex an image is in appearance, it does not capture the high-level semantics embedded within.",
+            "page": 1466,
+            "section": "Object-Level Image Complexity via Deep Learning"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "object-level image complexity / structural complexity / design complexity",
+            "system_label": "confidence scores in 1,700 object categories (CNN output)",
+            "relationship": "The Shannon diversity index is applied to the CNN-generated confidence scores to create a complexity measure. The CNN scores are an analysis software output used as input to derive the practice concept. This is a derived measure relationship where the software output (confidence scores) is transformed via the Shannon index into a complexity measure.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we employ the Shannon diversity index to measure the variety in the CNN-generated confidence scores for an image.",
+            "page": 1466,
+            "section": "Object-Level Image Complexity via Deep Learning"
+          },
+          {
+            "quote": "Obviously, the quality of the proposed object-level complexity measure depends on the accuracy of the CNN model.",
+            "page": 1467,
+            "section": "Object-Level Image Complexity via Deep Learning"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": ["manual_checks", "ground_truth_comparison"],
+        "explanation": "The object-level image complexity was validated using AMT human coders in a pairwise comparison task. About 700 distinct workers participated, each pair assigned to at least five workers. The match percentage was 69-74% overall and 92.9% for unanimous-vote pairs. Additionally, the underlying CNN model was validated with 91.9% prediction accuracy on a stratified random sample of 2,500 Tumblr images.",
+        "evidence": [
+          {
+            "quote": "we validate five measures—object-level image complexity, image aesthetic scores, topic-level text complexity, sentence-level text complexity, and image-text similarity—using human coders from AMT.",
+            "page": 1474,
+            "section": "Validation of Visual and Textual Features"
+          },
+          {
+            "quote": "Image Object Complexity 92.9% 31.3%",
+            "page": 1476,
+            "section": "Table 6. Results of Pairs with a Unanimous Vote"
+          },
+          {
+            "quote": "Using a stratified random sample of 2,500 Tumblr images, we found the prediction accuracy to be 91.9%",
+            "page": 1491,
+            "section": "Appendix E"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["creating_researcher_defined_categories"],
+        "explanation": "The researchers create a new analytical category (object-level image complexity) by applying the Shannon diversity index to the CNN model's confidence scores. This is a researcher-defined measure that does not exist in the platform data or the software output directly. The Shannon index transforms 1,700 confidence scores into a single complexity value.",
+        "evidence": [
+          {
+            "quote": "Then, to measure the object-level content complexity of the images, we employ the Shannon diversity index to measure the variety in the CNN-generated confidence scores for an image.",
+            "page": 1466,
+            "section": "Object-Level Image Complexity via Deep Learning"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the formula (Shannon index applied to CNN confidence scores), provides theoretical justification via the ELM central route, and acknowledges limitations: the measure's quality depends on CNN accuracy, and approximately 24% of images are from Flickr (the training dataset). The validation results show the measure aligns with human perception but not perfectly (92.9% for unanimous pairs).",
+        "evidence": [
+          {
+            "quote": "Obviously, the quality of the proposed object-level complexity measure depends on the accuracy of the CNN model. We report that our CNN model achieves 91.9% prediction accuracy on a stratified random sample of 2,500 Tumblr images based on the labels from human coders",
+            "page": 1467,
+            "section": "Object-Level Image Complexity via Deep Learning"
+          },
+          {
+            "quote": "In fact, approximately 24% of images from our Tumblr dataset are hosted on Flickr, which is the dataset used to train the CNN model.",
+            "page": 1467,
+            "section": "Object-Level Image Complexity via Deep Learning"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Aesthetic score",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "aesthetic score (range 0 to 1)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The aesthetic score is generated by a CNN model built at Yahoo! as part of their production vision processing pipeline. The model uses a baseline deep CNN for image classification and fine-tunes its parameters using a separate training dataset of more than 100,000 images.",
+        "evidence": [
+          {
+            "quote": "For aesthetic scores (Dhar et al. 2011), adult-content scores (Sengamedu et al. 2011), and celebrity detection (Parkhi et al. 2015), we leverage models built at Yahoo! as part of their production vision processing pipeline, which are also used for Flickr (similar to the CNN model).",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          },
+          {
+            "quote": "Both aesthetic and adult-content scores range from zero to one, where higher scores imply better image quality and more adult-content, respectively.",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "aesthetic score",
+            "used_by": "researchers",
+            "meaning": "Measures perceived image quality; a critical reflection on art, beauty, and taste, with the creation and appreciation of beauty"
+          },
+          {
+            "term": "aesthetics",
+            "used_by": "researchers (citing Bloch 1995; Jiang et al. 2016; Page and Herr 2002; Strebe 2016)",
+            "meaning": "A well-documented peripheral cue in advertising literature; product aesthetics have long been among companies' strategic tools to remain competitive and to improve consumers' product evaluation"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Aesthetic stimulus and sexual appeal are also well documented peripheral cues in the literature. Both aesthetics and nudity can induce attention, which can improve ad effectiveness (Severn et al. 1990).",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          },
+          {
+            "quote": "Product aesthetics have long been among companies' strategic tools to remain competitive in the market and to improve consumers' product evaluation (Bloch 1995; Page and Herr 2002).",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "aesthetics / perceived image quality",
+            "system_label": "aesthetic score (0-1) from Yahoo! CNN model",
+            "relationship": "The analysis software-generated aesthetic score is used as a direct indicator/proxy for the practice concept of aesthetics. The score is a continuous value generated by a fine-tuned CNN model, not a discrete category. The researchers accept this software output as their operationalization of the practice concept.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Both aesthetic and adult-content scores range from zero to one, where higher scores imply better image quality and more adult-content, respectively.",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": ["manual_checks"],
+        "explanation": "The aesthetic score was validated using AMT human coders in a pairwise comparison task. The match percentage was 69-74% overall and 89.7% for unanimous-vote pairs (34.6% of pairs received unanimous votes).",
+        "evidence": [
+          {
+            "quote": "we validate five measures—object-level image complexity, image aesthetic scores, topic-level text complexity, sentence-level text complexity, and image-text similarity—using human coders from AMT.",
+            "page": 1474,
+            "section": "Validation of Visual and Textual Features"
+          },
+          {
+            "quote": "Image Aesthetic Score 89.7% 34.6%",
+            "page": 1476,
+            "section": "Table 6. Results of Pairs with a Unanimous Vote"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["relying_on_provider_labels"],
+        "explanation": "The researchers rely on Yahoo!'s pre-trained CNN model aesthetic score as their operationalization of the practice concept 'aesthetics.' They accept the model's output (a 0-1 score) as authoritative for measuring perceived image quality without independently redefining the aesthetic concept. The model was fine-tuned on more than 100,000 images for this specific task.",
+        "evidence": [
+          {
+            "quote": "The models use a baseline deep CNN for image classification and fine-tune its parameters using a separate training dataset of more than 100,000 images for each task.",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The paper explicitly documents that the aesthetic score is generated by Yahoo!'s CNN model, provides the range (0-1), and justifies its use via the ELM peripheral route framework and prior advertising literature. The validation against human coders is reported. No specific limitations of the aesthetic score operationalization are acknowledged beyond the general validation results.",
+        "evidence": [
+          {
+            "quote": "In the 'Validation of Visual and Textual Features' section, we validate aesthetic scores against human coders. Image examples of automobiles with different aesthetic scores are shown in Figure 5, where we can observe that panel (b), with a high aesthetic score, has greater light and depth effects than panel (a).",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Adult content score",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "adult-content score (range 0 to 1)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The adult content score is generated by a CNN model built at Yahoo! as part of their production vision processing pipeline, fine-tuned on more than 100,000 images for this specific task.",
+        "evidence": [
+          {
+            "quote": "For aesthetic scores (Dhar et al. 2011), adult-content scores (Sengamedu et al. 2011), and celebrity detection (Parkhi et al. 2015), we leverage models built at Yahoo! as part of their production vision processing pipeline",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          },
+          {
+            "quote": "Both aesthetic and adult-content scores range from zero to one, where higher scores imply better image quality and more adult-content, respectively.",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "adult content",
+            "used_by": "researchers",
+            "meaning": "Visual sexual content, such as nudity, pin-up models, and muscular men; e.g., underwear, lingerie"
+          },
+          {
+            "term": "sexual appeal",
+            "used_by": "researchers (citing Severn et al. 1990; Steadman 1969)",
+            "meaning": "A well-documented peripheral cue in advertising literature that can induce attention and improve ad effectiveness, but can also detract from consumers' ability to process information in the central route"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "an adult content score (e.g., underwear, lingerie, etc.)",
+            "page": 1460,
+            "section": "Introduction"
+          },
+          {
+            "quote": "Aesthetic stimulus and sexual appeal are also well documented peripheral cues in the literature. Both aesthetics and nudity can induce attention, which can improve ad effectiveness (Severn et al. 1990).",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "sexual appeal / adult content",
+            "system_label": "adult-content score (0-1) from Yahoo! CNN model",
+            "relationship": "The analysis software-generated adult content score is used as a direct indicator/proxy for the practice concept of sexual appeal. The score is a continuous value generated by a fine-tuned CNN model, serving as an approximation of the broader practice concept.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Both aesthetic and adult-content scores range from zero to one, where higher scores imply better image quality and more adult-content, respectively.",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The paper explicitly states that the adult-content score was already validated in previous studies and does not conduct new validation in this paper.",
+        "evidence": [
+          {
+            "quote": "We note that other measures (pixel-level image complexity, adult-content scores, celebrity detection, content consistency) were already validated in previous studies cited in the previous section.",
+            "page": 1475,
+            "section": "Validation of Visual and Textual Features"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["relying_on_provider_labels"],
+        "explanation": "The researchers rely on Yahoo!'s pre-trained CNN model adult content score as their operationalization of the practice concept 'sexual appeal' or 'adult content.' They accept the model's output as authoritative without independently redefining the concept.",
+        "evidence": [
+          {
+            "quote": "For aesthetic scores (Dhar et al. 2011), adult-content scores (Sengamedu et al. 2011), and celebrity detection (Parkhi et al. 2015), we leverage models built at Yahoo! as part of their production vision processing pipeline",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The paper documents the source of the adult content score (Yahoo! CNN model), its range (0-1), and justifies its use via the ELM peripheral route framework and prior advertising literature on sexual appeal. No specific limitations of this operationalization are acknowledged in this paper.",
+        "evidence": [
+          {
+            "quote": "On the other hand, sexual appeal can detract from consumers' ability to process information in the central route (Steadman 1969).",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Celebrity endorsement",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "celebrity detection labels (450+ celebrities)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "Celebrity detection is performed by a CNN model built at Yahoo! that can detect more than 450 celebrities in a given image with very high precision. The researchers use a binary indicator (HasCelebrity) derived from this detection.",
+        "evidence": [
+          {
+            "quote": "The celebrity detection model can detect more than 450 celebrities in a given image with very high precision.",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          },
+          {
+            "quote": "celebrity endorsements (e.g., Barack Obama, Taylor Swift)",
+            "page": 1460,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "celebrity endorsement",
+            "used_by": "researchers (citing Petty and Cacioppo 1986; Agrawal and Kamakura 1995; Friedman and Friedman 1979; Kamins 1989)",
+            "meaning": "Celebrity or domain expert endorsement; a representative example of visual peripheral cues in the ELM framework. Consumers can be impacted by celebrities due to compliance, identification, or internalization."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Celebrity or domain expert endorsement is a representative example of such visual cues (Petty and Cacioppo 1986). Social influence theory explains that consumers can be impacted by celebrities due to compliance, identification, or internalization, rather than from the quality of the content (Kelman 1961).",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "celebrity endorsement",
+            "system_label": "celebrity detection labels (450+ specific celebrities) from Yahoo! model",
+            "relationship": "The celebrity detection model identifies specific named celebrities in images. The researchers derive a binary indicator (HasCelebrity) from this detection output. The practice concept 'celebrity endorsement' (a marketing/advertising practice) is operationalized by the presence of any detected celebrity in the image, which is a derived binary from the software's detection output.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "The celebrity detection model can detect more than 450 celebrities in a given image with very high precision.",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          },
+          {
+            "quote": "HasCelebrity 0.0341 0.181 0 1",
+            "page": 1473,
+            "section": "Table 5. Descriptive Statistics"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The paper explicitly states that celebrity detection was already validated in previous studies and does not conduct new validation in this paper.",
+        "evidence": [
+          {
+            "quote": "We note that other measures (pixel-level image complexity, adult-content scores, celebrity detection, content consistency) were already validated in previous studies cited in the previous section.",
+            "page": 1475,
+            "section": "Validation of Visual and Textual Features"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["relying_on_provider_labels"],
+        "explanation": "The researchers rely on Yahoo!'s celebrity detection model to identify celebrities in images. They accept the model's detection of 450+ specific celebrities as authoritative for operationalizing the practice concept of celebrity endorsement, deriving a binary indicator from the detection output.",
+        "evidence": [
+          {
+            "quote": "For aesthetic scores (Dhar et al. 2011), adult-content scores (Sengamedu et al. 2011), and celebrity detection (Parkhi et al. 2015), we leverage models built at Yahoo! as part of their production vision processing pipeline",
+            "page": 1468,
+            "section": "More Visual Content Features from Deep Learning"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The paper documents the celebrity detection model's capability (450+ celebrities, very high precision), justifies its use via the ELM peripheral route and social influence theory, and provides examples (Barack Obama, Taylor Swift). No specific limitations of the celebrity detection operationalization are acknowledged in this paper.",
+        "evidence": [
+          {
+            "quote": "Studies showed that celebrity endorsements contribute to consumers' belief in the product's worth and credibility (Agrawal and Kamakura 1995; Friedman and Friedman 1979; Kamins 1989).",
+            "page": 1462,
+            "section": "Peripheral Factors"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Topic-level text complexity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "LDA topic distribution (20 topics per document)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "text body (post text content)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The topic-level text complexity is derived from an LDA topic model trained on Tumblr text data. The LDA produces a 20-dimensional topic vector for each post. The text content itself comes from Tumblr posts.",
+        "evidence": [
+          {
+            "quote": "we employ the latent Dirichlet allocation (LDA) topic modeling approach (Blei et al. 2003), following its successful applications in the IS literature",
+            "page": 1468,
+            "section": "Topic-Level Text Complexity via Topic Modeling"
+          },
+          {
+            "quote": "Using a trained LDA model, where we find that Tumblr text is best represented using 20 topics, each text is transformed into a 20-dimensional topic vector.",
+            "page": 1469,
+            "section": "Topic-Level Text Complexity via Topic Modeling"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "topic-level text complexity",
+            "used_by": "researchers",
+            "meaning": "Captures the diversity of topics covered in the text; texts covering multiple topics can be considered semantically complex, whereas those concentrating on a single topic can be considered semantically simple"
+          },
+          {
+            "term": "macro-level (global) processes",
+            "used_by": "researchers (citing Kintsch and van Dijk 1978)",
+            "meaning": "The full meaning of the text is organized at the macro-level in text comprehension"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Texts covering multiple topics can be considered semantically complex, whereas those concentrating on a single topic can be considered semantically simple.",
+            "page": 1469,
+            "section": "Topic-Level Text Complexity via Topic Modeling"
+          },
+          {
+            "quote": "the full meaning of the text is organized at the macro-level (Goodman 1967; Gough 1972; Kintsch and van Dijk 1978)",
+            "page": 1464,
+            "section": "Factors in the Central Route"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "topic-level text complexity / semantic complexity",
+            "system_label": "LDA topic distribution (20-dimensional vector)",
+            "relationship": "The Shannon diversity index is applied to the LDA topic distribution to create a complexity measure. The LDA topic distribution is an analysis software output that is transformed via the Shannon index into a complexity value. This is a derived measure relationship.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We define the topic-level text complexity for each post (similar to object-level image complexity) as the Shannon index, as in Eq. (1). Specifically, p in Eq. (1) is set to be the topic distribution of the text for a given post, yielding larger complexity values for more diverse topics.",
+            "page": 1469,
+            "section": "Topic-Level Text Complexity via Topic Modeling"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": ["manual_checks"],
+        "explanation": "The topic-level text complexity was validated using AMT human coders in a pairwise comparison task. The match percentage was 69-74% overall and 90.5% for unanimous-vote pairs (53.0% of pairs received unanimous votes).",
+        "evidence": [
+          {
+            "quote": "we validate five measures—object-level image complexity, image aesthetic scores, topic-level text complexity, sentence-level text complexity, and image-text similarity—using human coders from AMT.",
+            "page": 1474,
+            "section": "Validation of Visual and Textual Features"
+          },
+          {
+            "quote": "Text Topic Complexity 90.5% 53.0%",
+            "page": 1476,
+            "section": "Table 6. Results of Pairs with a Unanimous Vote"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["creating_researcher_defined_categories"],
+        "explanation": "The researchers create a new analytical category (topic-level text complexity) by applying the Shannon diversity index to the LDA topic distribution. This is a researcher-defined measure that transforms the 20-dimensional topic vector into a single complexity value representing semantic diversity.",
+        "evidence": [
+          {
+            "quote": "We define the topic-level text complexity for each post (similar to object-level image complexity) as the Shannon index, as in Eq. (1).",
+            "page": 1469,
+            "section": "Topic-Level Text Complexity via Topic Modeling"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The paper explicitly documents the LDA approach, the choice of 20 topics (justified by multiple criteria), the Shannon index formula, and the theoretical rationale (macro-level text processing from Kintsch and van Dijk 1978). The validation against human coders is reported. No specific limitations of this operationalization are acknowledged.",
+        "evidence": [
+          {
+            "quote": "The underlying assumption of the LDA model is that a document consists of a small number of latent topics and that the words in the document are the realization of its underlying topics.",
+            "page": 1468,
+            "section": "Topic-Level Text Complexity via Topic Modeling"
+          },
+          {
+            "quote": "We note that a similar approach was introduced to measure keyword ambiguity in the context of online search advertising (Gong et al. 2018).",
+            "page": 1469,
+            "section": "Topic-Level Text Complexity via Topic Modeling"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Sentence-level text complexity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "word2vec sentence probability (p_s)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "text body (post text content)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The sentence-level text complexity is derived from a word2vec model trained on Tumblr text data. The model computes the probability of each sentence based on word embeddings. The text content comes from Tumblr posts.",
+        "evidence": [
+          {
+            "quote": "we leverage a deep learning approach called word2vec word embedding (Mikolov et al. 2013).",
+            "page": 1469,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          },
+          {
+            "quote": "We train our word2vec model using the text corpus from social media posts. We use d = 100 for the dimension of word vectors, which was chosen by cross-validation with respect to the model's accuracy (Mikolov et al. 2013).",
+            "page": 1469,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "sentence-level text complexity",
+            "used_by": "researchers",
+            "meaning": "Measures the required efforts to comprehend individual sentences; captures the text's predictability, i.e., how easily a reader can follow each sentence"
+          },
+          {
+            "term": "micro-level (local) processes",
+            "used_by": "researchers (citing Kintsch and van Dijk 1978)",
+            "meaning": "Individual words and sentences are processed at the micro-level in text comprehension"
+          },
+          {
+            "term": "predictability",
+            "used_by": "researchers",
+            "meaning": "How easily a reader can follow (in terms of predictability) each sentence in a blog post"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we propose a sentence-level text complexity measure that can capture the text's predictability. In other words, it is supposed to measure how easily a reader can follow (in terms of predictability) each sentence in a blog post.",
+            "page": 1469,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          },
+          {
+            "quote": "individual words and sentences are processed at the micro-level (Goodman 1967; Gough 1972; Kintsch and van Dijk 1978)",
+            "page": 1464,
+            "section": "Factors in the Central Route"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "sentence-level text complexity / predictability / readability",
+            "system_label": "word2vec sentence probability (p_s)",
+            "relationship": "The sentence-level complexity is computed as 1 minus the average sentence probability from the word2vec model. The word2vec probability is an analysis software output that serves as an inverse indicator of complexity (higher probability = lower complexity). This is a derived measure/proxy relationship where the software's probability estimate is transformed into a complexity score.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Thus, we use one minus the average ps as a post's sentence-level text complexity",
+            "page": 1470,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          },
+          {
+            "quote": "A high ps value implies that the sentence s is likely to appear based on the neighboring words, and a sentence with a low ps value would be less expected for the reader in the current context.",
+            "page": 1470,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": ["manual_checks", "robustness_checks"],
+        "explanation": "The sentence-level text complexity was validated using AMT human coders (69-74% overall match, 86.4% for unanimous pairs). Additionally, the Flesch readability score was used as a comparison benchmark: it achieved only 66% match with AMT results (increasing to 81% at the 75% quantile), while TextSentenceComplexity achieved 69-88%. The Flesch comparison serves as a robustness check demonstrating the superiority of the word2vec-based measure for social media text.",
+        "evidence": [
+          {
+            "quote": "we validate five measures—object-level image complexity, image aesthetic scores, topic-level text complexity, sentence-level text complexity, and image-text similarity—using human coders from AMT.",
+            "page": 1474,
+            "section": "Validation of Visual and Textual Features"
+          },
+          {
+            "quote": "Text Sentence Complexity 86.4% 29.6%",
+            "page": 1476,
+            "section": "Table 6. Results of Pairs with a Unanimous Vote"
+          },
+          {
+            "quote": "we report that the existing Flesch readability score achieves a 66% match with the AMT results, which increases up to 81% at the 75% quantile threshold for δi. This is lower than the 69%–88% match achieved by TextSentenceComplexity as shown in Figure 8, where the gap increases as the threshold quantile increases.",
+            "page": 1477,
+            "section": "Validation of Visual and Textual Features"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["creating_researcher_defined_categories"],
+        "explanation": "The researchers create a new analytical category (sentence-level text complexity) by computing 1 minus the average word2vec sentence probability. This is a researcher-defined measure specifically designed for social media text, addressing limitations of existing readability scores (Flesch, Gunning fog) that don't account for social media's unique nature (slang, acronyms, short texts).",
+        "evidence": [
+          {
+            "quote": "However, these existing scores might not be directly applicable to social media studies because they do not consider the specific text context and it is difficult for them to capture the unique nature of social media texts, which often include slang, acronyms, and other nonstandard words.",
+            "page": 1469,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          },
+          {
+            "quote": "One of the advantages of this word embedding approach is that it is data-driven. That is, the predictability of a given sentence will differ between different word2vec models trained on different text datasets. This aspect is particularly useful to incorporate the unique nature of social media text.",
+            "page": 1469,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the word2vec approach, the formula (1 - average p_s), the theoretical rationale (micro-level text processing), and justifies why existing readability scores are inadequate for social media. The validation against human coders and comparison with Flesch score are reported. The limitation that the measure is data-driven (depends on training corpus) is acknowledged.",
+        "evidence": [
+          {
+            "quote": "One of the advantages of this word embedding approach is that it is data-driven. That is, the predictability of a given sentence will differ between different word2vec models trained on different text datasets.",
+            "page": 1469,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          },
+          {
+            "quote": "Since this text complexity is a newly developed measure, we validate it in the 'Validation of Visual and Textual Features' section, where we also show that it aligns better with human coders than the Flesch readability score does.",
+            "page": 1470,
+            "section": "Sentence-Level Text Complexity via Word Embedding"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Image-text similarity",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "CNN predicted labels (object categories)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "celebrity detection labels",
+            "source": "analysis_software"
+          },
+          {
+            "label": "LDA topic distribution (50 topics) for combined image-text corpus",
+            "source": "analysis_software"
+          },
+          {
+            "label": "text & tags (post text content and tags)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "Image-text similarity is constructed by representing images as a collection of CNN predicted labels (plus celebrity labels), creating an 'image label corpus,' combining it with the text corpus (including tags), building a 50-topic LDA model, and computing cosine similarity between the image and text topic distributions.",
+        "evidence": [
+          {
+            "quote": "we represent each image as a collection of the predicted labels obtained from our deep CNN models and construct a separate 'image label corpus' using such representation. In addition to the CNN model, we utilize the celebrity detection model to incorporate celebrity information.",
+            "page": 1470,
+            "section": "Image-Text Similarity"
+          },
+          {
+            "quote": "From the combined data of the text and image label corpora, we build an LDA topic model with 50 topics and obtain the topic distributions of both the image and text.",
+            "page": 1471,
+            "section": "Image-Text Similarity"
+          },
+          {
+            "quote": "we measure the content similarity between the image and the text of a given post (Image-Text Similarity) as the cosine similarity of the two corresponding topic distributions pimage and ptext",
+            "page": 1471,
+            "section": "Image-Text Similarity"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "image-text similarity",
+            "used_by": "researchers",
+            "meaning": "The relationship between the contents of text and images; how closely the image is related to the text within a post"
+          },
+          {
+            "term": "coherent post",
+            "used_by": "researchers",
+            "meaning": "A post that consists of images and words that can be easily associated with each other; either an image should illustrate the story of the text or the text should relate to the image"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Intuitively, a coherent post should consist of images and words that can be easily associated with each other. Either an image should illustrate the story of the text or the text should relate to the image.",
+            "page": 1470,
+            "section": "Image-Text Similarity"
+          },
+          {
+            "quote": "image-text similarity (e.g., how closely the image is related to the text within a post)",
+            "page": 1460,
+            "section": "Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "image-text similarity / coherence between image and text",
+            "system_label": "cosine similarity of LDA topic distributions (pimage, ptext) from combined CNN labels + text corpus",
+            "relationship": "The image-text similarity is a derived measure constructed by transforming two different data types (pixel-based images and character-based text) into a common representation (LDA topic distributions) and computing cosine similarity. The CNN labels and text are the system-provided inputs, but the similarity measure itself is a researcher-constructed derived value.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "However, quantifying the relationship between pixel-based images and character-based text is not a straightforward task.",
+            "page": 1470,
+            "section": "Image-Text Similarity"
+          },
+          {
+            "quote": "To measure the similarity of two different content types, they need to be transformed into a common representation, which is possible through deep learning approaches.",
+            "page": 1470,
+            "section": "Image-Text Similarity"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": ["manual_checks"],
+        "explanation": "The image-text similarity was validated using AMT human coders in a pairwise comparison task. The match percentage was 69-74% overall and 81.6% for unanimous-vote pairs (32.2% of pairs received unanimous votes).",
+        "evidence": [
+          {
+            "quote": "we validate five measures—object-level image complexity, image aesthetic scores, topic-level text complexity, sentence-level text complexity, and image-text similarity—using human coders from AMT.",
+            "page": 1474,
+            "section": "Validation of Visual and Textual Features"
+          },
+          {
+            "quote": "Image-Text Similarity 81.6% 32.2%",
+            "page": 1476,
+            "section": "Table 6. Results of Pairs with a Unanimous Vote"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["combining_multiple_labels", "creating_researcher_defined_categories"],
+        "explanation": "The researchers combine multiple system labels (CNN predicted object labels, celebrity detection labels, and text/tags) into a common LDA representation to create a new analytical category (image-text similarity). This addresses the fundamental challenge of comparing two different data types (images and text) by transforming them into a shared topic space.",
+        "evidence": [
+          {
+            "quote": "From the combined data of the text and image label corpora, we build an LDA topic model with 50 topics and obtain the topic distributions of both the image and text.",
+            "page": 1471,
+            "section": "Image-Text Similarity"
+          },
+          {
+            "quote": "We note that tags are added to the text corpus to better capture the relation between the image and textual content, since tags as keywords can also be related to the image.",
+            "page": 1471,
+            "section": "Image-Text Similarity"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The paper explicitly documents the multi-step construction process (CNN labels → image corpus → combined LDA → cosine similarity), provides theoretical justification via the ELM framework (message repetition, two-stage processing), and shows examples with different similarity scores. The validation against human coders is reported. No specific limitations of this operationalization are acknowledged beyond the general validation results.",
+        "evidence": [
+          {
+            "quote": "In the ELM framework, message repetition can modify receivers' attitudes in a two-stage process (Petty and Cacioppo 1986). In the first stage, textual content that is related to images can enhance consumers' ability to understand the ads.",
+            "page": 1463,
+            "section": "Factors in the Central Route"
+          },
+          {
+            "quote": "Prior research showed that pictures that are connected to the textual content of ads tend to receive better customer evaluations (Miniard et al. 1991; Phillips 2000).",
+            "page": 1463,
+            "section": "Factors in the Central Route"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Content consistency",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "CNN predicted labels (object categories) for images",
+            "source": "analysis_software"
+          },
+          {
+            "label": "LDA topic distribution for text",
+            "source": "analysis_software"
+          },
+          {
+            "label": "blog post history (prior posts by the same blog)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "Content consistency is computed by comparing a focal post's content (CNN labels for images, LDA topics for text) to the average content of the same blog's prior posts. The cosine similarity between the focal post's content and the blog's average content yields the consistency measure.",
+        "evidence": [
+          {
+            "quote": "for post i of a given blog, we compute the average content as c_avg, where Y_i is the set of posts created by the blog prior to post i. For images, c_i is set to be the predicted labels obtained from the CNN model, as discussed earlier.",
+            "page": 1471,
+            "section": "Content Consistency"
+          },
+          {
+            "quote": "For text, we set c_i as the corresponding topic distribution computed via the LDA, as discussed earlier. Finally, we measure the content consistency of post i as the cosine similarity between c_i and c_avg",
+            "page": 1471,
+            "section": "Content Consistency"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "content consistency",
+            "used_by": "researchers",
+            "meaning": "The consistency of a specific content with respect to previous contents in the channel; evaluates whether an individual post is similar to or distinct from the usual or average content of a blog"
+          },
+          {
+            "term": "consistency seeking behavior",
+            "used_by": "researchers (citing Fong 2017; Johnson et al. 2006; Oliver 1999)",
+            "meaning": "Consumers can favor a conventional post if they exhibit stable preferences in social content"
+          },
+          {
+            "term": "variety seeking",
+            "used_by": "researchers (citing Adomavicius et al. 2015; McAlister 1982; Simonson 1990)",
+            "meaning": "If consumers are variety seeking, innovative content can receive more praise"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Content consistency is another factor that helps a consumer in processing newly introduced information. Social media users often subscribe to specific accounts (e.g., page likes on Facebook or following others on Twitter) to receive continuous information from them.",
+            "page": 1463,
+            "section": "Factors in the Central Route"
+          },
+          {
+            "quote": "Consumers can favor a conventional post if they exhibit stable preferences in social content, namely, consistency seeking behavior (Fong 2017; Johnson et al. 2006; Oliver 1999). If consumers are variety seeking, however, innovative content can receive more praise (Adomavicius et al. 2015; McAlister 1982; Simonson 1990).",
+            "page": 1463,
+            "section": "Factors in the Central Route"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "content consistency / consistency seeking",
+            "system_label": "cosine similarity between post content (CNN labels or LDA topics) and blog average content",
+            "relationship": "Content consistency is a derived measure computed as the cosine similarity between a focal post's content representation and the blog's average content. The CNN labels and LDA topics are analysis software outputs used as inputs. The consistency measure itself is a researcher-constructed derived value representing the practice concept of content consistency.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "we develop a content consistency measure, that evaluates whether an individual post is similar to or distinct from the usual or average content of a blog.",
+            "page": 1471,
+            "section": "Content Consistency"
+          },
+          {
+            "quote": "We emphasize that the average image content would be difficult to compute without the representation obtained by a CNN, since images have various resolutions and formats.",
+            "page": 1471,
+            "section": "Content Consistency"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "The paper explicitly states that no separate validation is conducted for content consistency because it is a straightforward calculation from the LDA and CNN models.",
+        "evidence": [
+          {
+            "quote": "Since the consistency measure is a straightforward calculation from the LDA and CNN models, we do not carry out a separate validation.",
+            "page": 1471,
+            "section": "Content Consistency"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["creating_researcher_defined_categories", "combining_multiple_labels"],
+        "explanation": "The researchers create a new analytical category (content consistency) by combining visual (CNN labels) and textual (LDA topics) content representations and computing their similarity to the blog's average. This requires combining multiple system labels (CNN output for images, LDA output for text) and the blog's post history to construct the measure.",
+        "evidence": [
+          {
+            "quote": "From this, we obtain consistency measures for both the text (TextConsistency) and images (ImageConsistency).",
+            "page": 1471,
+            "section": "Content Consistency"
+          },
+          {
+            "quote": "We note that the topic-based text similarity measure was well-adopted in the IS research (Lee et al. 2016; Shi et al. 2016).",
+            "page": 1471,
+            "section": "Content Consistency"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the formula (cosine similarity to blog average), provides theoretical justification via consistency seeking and variety seeking literature, and shows the distribution of consistency values. The limitation that no separate validation is performed is explicitly acknowledged, with the justification that it is a 'straightforward calculation.' The paper also notes that the average image content would be difficult to compute without CNN representations.",
+        "evidence": [
+          {
+            "quote": "Since the consistency measure is a straightforward calculation from the LDA and CNN models, we do not carry out a separate validation.",
+            "page": 1471,
+            "section": "Content Consistency"
+          },
+          {
+            "quote": "About 45% of texts have a consistency value of 0.6 or greater, whereas only 12% of images reach such a value. That is, company blogs tend to use text with similar topics but adopt images with more diverse objects in their posts.",
+            "page": 1471,
+            "section": "Content Consistency"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Social media engagement",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "likes (count)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "reblogs (count)",
+            "source": "platform_or_data_provider"
+          }
+        ],
+        "explanation": "The dependent variables (social media engagement) are the numbers of likes and reblogs that a Tumblr post receives, collected through April 2015. These are platform-provided action counts from Tumblr.",
+        "evidence": [
+          {
+            "quote": "For each post, our data also contain two kinds of consumer engagement measures, the numbers of likes and reblogs, which are collected through April 2015.",
+            "page": 1471,
+            "section": "Variable Construction"
+          },
+          {
+            "quote": "As a measure of post popularity, we use both the numbers of likes and reblogs a post received.",
+            "page": 1477,
+            "section": "Case Study 1: Social Media Popularity Prediction"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "consumer engagement",
+            "used_by": "researchers",
+            "meaning": "The level of interaction and response from social media users to a post, measured by likes and reblogs"
+          },
+          {
+            "term": "popularity",
+            "used_by": "researchers",
+            "meaning": "Whether a post will go viral or not; the overall reach and reception of a social media post"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the dependent variables are the numbers of likes and reblogs that a Tumblr post receives, which are count variables with over-dispersion.",
+            "page": 1480,
+            "section": "Case Study 2: Determinants of Social Media Ad Effectiveness"
+          },
+          {
+            "quote": "The goal is to accurately predict the popularity of a post, that is, whether it will go viral or not.",
+            "page": 1477,
+            "section": "Case Study 1: Social Media Popularity Prediction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": ["other"],
+        "relationships": [
+          {
+            "practice_term": "consumer engagement / popularity",
+            "system_label": "likes (count), reblogs (count)",
+            "relationship": "The platform-provided action counts (likes and reblogs) are used as indicators/proxies for the broader practice concepts of 'consumer engagement' and 'popularity.' These are specific platform actions that approximate the broader concept of how well a post is received by the audience. The relationship is explicitly stated as 'a measure of post popularity.'",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "As a measure of post popularity, we use both the numbers of likes and reblogs a post received.",
+            "page": 1477,
+            "section": "Case Study 1: Social Media Popularity Prediction"
+          },
+          {
+            "quote": "For each post, our data also contain two kinds of consumer engagement measures, the numbers of likes and reblogs",
+            "page": 1471,
+            "section": "Variable Construction"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "not_reported",
+        "approaches": [],
+        "explanation": "No validation is reported for the engagement measures (likes, reblogs) as they are platform-provided counts. The paper notes that the distributions follow power-law distributions and applies log transformation, but this is a data processing step, not a validation of the operationalization.",
+        "evidence": []
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": ["adopting_existing_data_labels"],
+        "explanation": "The researchers directly adopt the platform-provided action counts (likes and reblogs) as their analytical measures of consumer engagement and popularity. These are existing Tumblr data labels used without modification as the dependent variables in both case studies.",
+        "evidence": [
+          {
+            "quote": "As a measure of post popularity, we use both the numbers of likes and reblogs a post received.",
+            "page": 1477,
+            "section": "Case Study 1: Social Media Popularity Prediction"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "partial",
+        "limitations_acknowledged": "no",
+        "explanation": "The paper explicitly documents that likes and reblogs are used as measures of engagement/popularity. The methodological justification is partial: the paper notes the power-law distribution and applies log transformation, but does not extensively justify why these two specific actions are the most appropriate indicators of the broader concept of 'consumer engagement' or 'popularity' beyond stating they are 'consumer engagement measures.'",
+        "evidence": [
+          {
+            "quote": "Since the numbers of likes and reblogs follow power-law distributions, we apply a log transformation to make them resemble Gaussian distributions.",
+            "page": 1477,
+            "section": "Case Study 1: Social Media Popularity Prediction"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper uses 'popularity' and 'consumer engagement' somewhat interchangeably across the two case studies. Case Study 1 uses 'popularity' while Case Study 2 uses 'consumer engagement,' but both use the same dependent variables (likes, reblogs).",
+      "The CNN model's specific architecture and training details are partially proprietary (Yahoo!'s intellectual property), limiting full transparency of the object detection operationalization.",
+      "The paper states that pixel-level image complexity, adult-content scores, celebrity detection, and content consistency were 'already validated in previous studies' but does not specify which studies validated each measure in this exact context."
+    ],
+    "references_to_supplementary_materials": [
+      "Appendix A: List of Company Blogs by Industry Category",
+      "Appendix B: Description on Convolutional Neural Networks",
+      "Appendix C: Description on LDA Topic Modeling (including Figure C1 for topic selection criteria)",
+      "Appendix D: Description on Word2vec Word Embedding",
+      "Appendix E: CNN Model Validation Using Amazon Mechanical Turk",
+      "Appendix F: Visual and Textual Feature Validation Using Amazon Mechanical Turk (survey instrument details)",
+      "Topics and keywords constructed from text are available at https://goo.gl/Va7uTh"
+    ]
+  },
+  "cross_category_dependencies": [
+    {
+      "categories_involved": ["Image-text similarity", "Object-level image complexity", "Content consistency"],
+      "shared_variable_or_measure": "CNN predicted labels (1,700 object categories)",
+      "dependency_explanation": "The image-text similarity measure explicitly uses CNN predicted labels to represent images in a combined text-image LDA corpus. The content consistency measure for images also uses CNN predicted labels to compute the average image content of a blog. The object-level image complexity is derived from the same CNN confidence scores. All three categories depend on the same CNN model output for their visual component.",
+      "evidence": [
+        {
+          "quote": "we represent each image as a collection of the predicted labels obtained from our deep CNN models and construct a separate 'image label corpus' using such representation.",
+          "page": 1470,
+          "section": "Image-Text Similarity"
+        },
+        {
+          "quote": "For images, c_i is set to be the predicted labels obtained from the CNN model, as discussed earlier.",
+          "page": 1471,
+          "section": "Content Consistency"
+        },
+        {
+          "quote": "Images from social media posts are given as input to the trained CNN model to obtain their confidence scores in 1,700 object categories. Then, to measure the object-level content complexity of the images, we employ the Shannon diversity index to measure the variety in the CNN-generated confidence scores for an image.",
+          "page": 1466,
+          "section": "Object-Level Image Complexity via Deep Learning"
+        }
+      ]
+    },
+    {
+      "categories_involved": ["Image-text similarity", "Topic-level text complexity", "Content consistency"],
+      "shared_variable_or_measure": "LDA topic distributions",
+      "dependency_explanation": "The image-text similarity uses a 50-topic LDA model built on the combined image-text corpus to obtain topic distributions for both images and text. The content consistency for text uses the LDA topic distribution (20-topic model) to compute text consistency. The topic-level text complexity is derived from the same 20-topic LDA model's topic distribution. All three categories depend on LDA topic modeling for their textual component.",
+      "evidence": [
+        {
+          "quote": "From the combined data of the text and image label corpora, we build an LDA topic model with 50 topics and obtain the topic distributions of both the image and text.",
+          "page": 1471,
+          "section": "Image-Text Similarity"
+        },
+        {
+          "quote": "For text, we set c_i as the corresponding topic distribution computed via the LDA, as discussed earlier.",
+          "page": 1471,
+          "section": "Content Consistency"
+        },
+        {
+          "quote": "Using a trained LDA model, where we find that Tumblr text is best represented using 20 topics, each text is transformed into a 20-dimensional topic vector.",
+          "page": 1469,
+          "section": "Topic-Level Text Complexity via Topic Modeling"
+        }
+      ]
+    },
+    {
+      "categories_involved": ["Image-text similarity", "Celebrity endorsement"],
+      "shared_variable_or_measure": "Celebrity detection labels",
+      "dependency_explanation": "The image-text similarity measure explicitly incorporates celebrity detection labels into the image representation. The paper states: 'In addition to the CNN model, we utilize the celebrity detection model to incorporate celebrity information.' This means the celebrity detection output (originally used for the celebrity endorsement category) is also used as an input to construct the image-text similarity measure.",
+      "evidence": [
+        {
+          "quote": "In addition to the CNN model, we utilize the celebrity detection model to incorporate celebrity information.",
+          "page": 1470,
+          "section": "Image-Text Similarity"
+        }
+      ]
+    }
+  ]
+}

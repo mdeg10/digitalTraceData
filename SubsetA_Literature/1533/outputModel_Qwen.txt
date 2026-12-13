@@ -1,0 +1,940 @@
+
+
+{
+  "publication": {
+    "title": "Consumers' Opinion Orientations and Their Credit Risk: An Econometric Analysis Enhanced by Multimodal Analytics",
+    "year": 2024,
+    "doi": "10.17705/1jais.00856"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The study uses digital trace data (multimodal social media posts: text and images from Weibo) to construct lifestyle-based risk constructs (activity risk, interest risk, opinion risk) that represent consumers' deep-level diversity. The researchers connect system-provided data (Weibo text posts, images) with practice terminology (opinion orientations, credit risk, lifestyle patterns) through deep learning models (mBERT, attention-based DCNN). This involves mapping between platform-provided content and researcher-defined analytical categories.",
+    "evidence": [
+      {
+        "quote": "we examine whether deep-level diversity derived from consumers' multimodal social media posts (i.e., alternative data) can enhance credit risk assessment or not",
+        "page": 1117,
+        "section": "Abstract"
+      },
+      {
+        "quote": "we propose novel lifestyle-based risk constructs (e.g., opinion risk) to capture consumers' deep-level diversity",
+        "page": 1117,
+        "section": "Abstract"
+      },
+      {
+        "quote": "Using a credit scoring dataset provided by a fintech firm listed on Nasdaq, our econometric analysis reveals that consumers' opinion risk constructs extracted from their multimodal social media posts are positively associated with their credit risk",
+        "page": 1117,
+        "section": "Abstract"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Opinion risk (text)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Weibo text posts (multimodal social media posts)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "p(c|d, θ) – probability of a textual social media post d falling into a particular lifestyle risk class c ∈ C = {activity, interest, opinion}, or the 'other' class",
+            "source": "analysis_software"
+          },
+          {
+            "label": "Lifestyle subdimensions: Hobbies, Social events, Vacation, Club membership, Shopping, Sports, Family, Home, Job, Fashion, Food, Achievements, Themselves, Social issues, Politics, Business, Economics, Future",
+            "source": "researcher_created"
+          },
+          {
+            "label": "Semi-supervised HDP topic model outputs (enriched topical descriptions for each lifestyle subdimension)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The Weibo platform provides raw text posts. The mBERT model (analysis software) outputs classification probabilities for three lifestyle risk classes. The lifestyle subdimensions are researcher-created based on the LP instrument (Plummer, 1974). The semi-supervised HDP topic model enriches the subdimension descriptions.",
+        "evidence": [
+          {
+            "quote": "the multilingual cased BERT model (mBERT) (Devlin et al., 2019), which consists of 12 transformer layers, 12 attention heads, and 110 million model parameters, for model fine-tuning",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "The output probabilities p(c|d, θ) of the Softmax layer of mBERT for multiclass lifestyle risk classification are defined as follows",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "we used these initial descriptions as inputs to guide the semi-supervised HDP topic modeling process (Lau et al., 2018) to uncover more words that are semantically related to the initial subdimension descriptions based on a large unlabeled social media corpus",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "we invited domain experts from the collaborating fintech firm to select relevant lifestyle subdimensions and items based on the well-known LP instrument (Plummer, 1974), which captures activity risk, interest risk, and opinion risk, respectively",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "opinion risk",
+            "used_by": "researchers",
+            "meaning": "Consumers' attitudes and beliefs about themselves and the surrounding environment, which may also impact credit risk. A subset of individuals' opinions that may impact credit risk."
+          },
+          {
+            "term": "deep-level diversity",
+            "used_by": "researchers",
+            "meaning": "Individuals' attitudes, opinions, values, and beliefs, which are not readily apparent from surface-level characteristics like age, gender, or ethnicity."
+          },
+          {
+            "term": "opinion orientations",
+            "used_by": "researchers",
+            "meaning": "Consumers' attitudes, values, views, and opinions expressed through social media posts; a synthesis of attitudes and subjective norms per TPB."
+          },
+          {
+            "term": "credit risk",
+            "used_by": "researchers / fintech industry",
+            "meaning": "The likelihood that an individual or an organization will fail to repay a loan by a given time in the future (i.e., will default)."
+          },
+          {
+            "term": "lifestyle pattern (LP)",
+            "used_by": "researchers (theoretical framework, Plummer 1974)",
+            "meaning": "A theoretical approach capturing consumers' characteristics through four dimensions: demographics, activities, interests, and opinions."
+          },
+          {
+            "term": "Theory of Planned Behavior (TPB)",
+            "used_by": "researchers (theoretical framework, Ajzen 1991)",
+            "meaning": "A framework positing that an individual's future behavior is driven by behavioral intentions determined by attitudes, subjective norms, and perceived behavioral control."
+          },
+          {
+            "term": "alternative data",
+            "used_by": "researchers / fintech industry",
+            "meaning": "A new form of detailed, user-generated behavioral data including social media activities, mobile phone usage patterns, online shopping behaviors, and web page activities."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "opinion risk refers to consumers' attitudes and beliefs about themselves and the surrounding environment, which may also impact credit risk",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          },
+          {
+            "quote": "Deep-level diversity refers to individuals' attitudes, opinions, values, and beliefs, which are not readily apparent from surface-level characteristics like age, gender, or ethnicity",
+            "page": 1118,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "consumers' opinion orientations can be seen as a synthesis of both attitudes and subjective norms",
+            "page": 1120,
+            "section": "2.1.2 Theory of Planned Behavior"
+          },
+          {
+            "quote": "Credit risk refers to the likelihood that an individual or an organization will fail to repay a loan by a given time in the future (i.e., will default) (Noh et al., 2005)",
+            "page": 1118,
+            "section": "1 Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "opinion risk",
+            "system_label": "Weibo text posts (raw content) → mBERT classification probability p(opinion|d, θ)",
+            "relationship": "The Weibo platform provides raw text posts without any 'opinion risk' label. The researchers apply the mBERT deep learning model to classify each post into lifestyle risk classes, extract the probability of the 'opinion' class, and average these probabilities across all of a consumer's posts to derive the TOpinion score. This is a derived measure: raw platform content is transformed through a computational classifier into a probability-based score that approximates the practice concept of opinion risk. The system label (text content) does not directly represent the practice concept; it serves as input to a model that produces an indicator of the concept.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "For each consumer u, we can build a lifestyle risk vector r_u = <tr_u^a, tr_u^i, tr_u^o> to characterize their deep-level diversity based on the set of textual social media posts contributed by her",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "∀c ∈ C: tr_u^c = (1/|D|) Σ r_d^c",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "The value of each lifestyle-based risk construct, namely activity risk (tr_u^a), interest risk (tr_u^i), or opinion risk (tr_u^o) for a consumer u, falls into the unit interval [0,1]. A higher value represents a stronger association of the consumer with a specific lifestyle dimension relevant for credit risk assessment.",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "ground_truth_comparison",
+          "manual_checks",
+          "robustness_checks"
+        ],
+        "explanation": "Appendix C provides a validity test where 319 subjects completed a classical AIO instrument questionnaire (ground truth) and wrote short articles. The mBERT model was applied to extract AIO scores from the articles and compared with the questionnaire-based ground truth using RMSE and MAE. Domain experts manually verified labeled social media posts for relevance. The SIMEX correction (Section 5.5) addresses predictive errors from the mBERT model. Alternative image representation schemes (Table 15) test robustness of the image-based operationalization.",
+        "evidence": [
+          {
+            "quote": "we randomly invited 347 subjects who were frequent Weibo users to participate in a user study... the participants were asked to complete a questionnaire that was developed based on the classical instrument for measuring individuals' AIO dimensions (Wells & Tigert, 1971). As a result, we were able to obtain the participants' lifestyle patterns in terms of the corresponding AIO scores, which served as the ground truth.",
+            "page": 1151,
+            "section": "Appendix C: The Validity Test of the Proposed Lifestyle-based Risk Constructs"
+          },
+          {
+            "quote": "Panel A of Table C2 shows that the risk constructs powered by the mBERT model exhibit the highest performance in extracting AIO scores from subjects' short articles. Our proposed approach outperforms alternative methods based on the TextCNN and LSTM models by 10.36% and 14.20% in terms of RMSE, respectively.",
+            "page": 1151,
+            "section": "Appendix C: The Validity Test of the Proposed Lifestyle-based Risk Constructs"
+          },
+          {
+            "quote": "These retrieved textual posts were then manually verified by domain experts to ensure their relevance for credit risk assessment.",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "we applied the simulation extrapolation method (SIMEX) (Cook & Stefanski, 1994) to correct the errors introduced by predictive analytics methods",
+            "page": 1138,
+            "section": "5.5 Controlling for Predictive Errors"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories",
+          "explicit_classification_rules",
+          "manual_interpretation",
+          "consulting_external_sources"
+        ],
+        "explanation": "The researchers create the 'opinion risk' construct as a novel analytical category not supplied by Weibo or any platform. They establish explicit classification rules: selecting credit-risk-relevant lifestyle subdimensions from the LP instrument, using semi-supervised HDP topic modeling to enrich descriptions, training mBERT with labeled examples, and averaging probabilities across posts. Domain experts manually verify labeled posts and select relevant subdimensions. The LP instrument (Plummer, 1974; Wells & Tigert, 1971) serves as an external theoretical source for defining the lifestyle dimensions.",
+        "evidence": [
+          {
+            "quote": "this study proposes three novel types of lifestyle-based risk constructs (i.e., activity risk, interest risk, and opinion risk) to capture consumers' deep-level diversity",
+            "page": 1118,
+            "section": "1 Introduction"
+          },
+          {
+            "quote": "we used these initial descriptions as inputs to guide the semi-supervised HDP topic modeling process (Lau et al., 2018) to uncover more words that are semantically related to the initial subdimension descriptions based on a large unlabeled social media corpus. Using the enriched topical descriptions for each lifestyle subdimension, we built a probabilistic language model (Lau et al., 2011) to retrieve the most relevant textual posts with respect to each lifestyle subdimension.",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "These retrieved textual posts were then manually verified by domain experts to ensure their relevance for credit risk assessment. The labeled social media posts with respect to lifestyle subdimension were then fed to the multilingual cased BERT model (mBERT) (Devlin et al., 2019)... for model fine-tuning.",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "we invited domain experts from the collaborating fintech firm to select relevant lifestyle subdimensions and items based on the well-known LP instrument (Plummer, 1974)",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the full pipeline from Weibo text posts through mBERT classification to the TOpinion score, including the mathematical formulation (Equations 1-3). The methodological justification is grounded in LP theory (why AIO dimensions capture deep-level diversity) and TPB (why opinions/attitudes influence future default behavior). Limitations are acknowledged regarding single platform (Weibo), single modality focus (text and image, not audio/video), single fintech firm, and cross-sectional data.",
+        "evidence": [
+          {
+            "quote": "The Softmax layer of the mBERT model was fine-tuned based on our labeled training examples pertaining to three lifestyle dimensions relevant for credit risk assessment.",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          },
+          {
+            "quote": "According to TPB, individuals' attitudes and subjective norms are the primary factors that influence their future behaviors. In the evolving realm of d-finance, consumers' opinion orientations can be seen as a synthesis of both attitudes and subjective norms.",
+            "page": 1120,
+            "section": "2.1.2 Theory of Planned Behavior"
+          },
+          {
+            "quote": "the proposed analytics methodology focuses solely on text and image data extracted from social media platforms. Other types of social media data such as audio clips or video clips may also capture consumers' deep-level diversity.",
+            "page": 1140,
+            "section": "6.3 Limitations and Future Research"
+          },
+          {
+            "quote": "our multimodal social media data was collected from one social media platform only. Future work should tap into multiple social media platforms such as Twitter and Facebook to enrich our data collection and analysis process.",
+            "page": 1140,
+            "section": "6.3 Limitations and Future Research"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Opinion risk (image)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Weibo images (from multimodal social media posts)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Adjective-Noun Pairs (ANPs) – 4,421 original ANPs from MVSO system + lifestyle-related ANPs (total 4,571)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "ANP distribution p_i = (p_i,1, p_i,2, …, p_i,|S_i|) for each image i",
+            "source": "analysis_software"
+          },
+          {
+            "label": "ANPs categorized into lifestyle dimensions: S_i^a (activities), S_i^int (interests), S_i^o (opinions)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "The Weibo platform provides raw images. The attention-based DCNN (MVSO system) outputs ANP probability distributions. Domain experts from the fintech firm annotate ANPs into lifestyle dimensions (researcher-created categorization). The top L ANPs with probability ≥ τ are selected to represent each image.",
+        "evidence": [
+          {
+            "quote": "we developed an image miner based on a pretrained DCNN (Jou et al., 2015) extended with our lifestyle-related attention mechanism. In particular, the DCNN was initially pretrained to map images to 4,421 adjective-noun pairs (ANPs).",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "After successful training, we analyzed each image in our social media dataset and mapped it to 4,571 ANPs, which included the original ANPs from the MVSO system and our lifestyle-related ANPs.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "The collaborating fintech firm's domain experts annotated each ANP according to three lifestyle dimensions, resulting in three sets of ANPs sets: S_i^a for activities, S_i^int for interests, and S_i^o for opinions.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "opinion risk",
+            "used_by": "researchers",
+            "meaning": "Consumers' attitudes and beliefs about themselves and the surrounding environment, which may also impact credit risk. Derived from image content in this variant."
+          },
+          {
+            "term": "adjective-noun pairs (ANPs)",
+            "used_by": "analysis software (MVSO system) / researchers",
+            "meaning": "A mid-level semantic representation of an image composed of two elements: an adjective and a noun (e.g., luxury car). Used as the unit of image representation."
+          },
+          {
+            "term": "deep-level diversity",
+            "used_by": "researchers",
+            "meaning": "Individuals' attitudes, opinions, values, and beliefs captured through visual content in social media posts."
+          },
+          {
+            "term": "credit risk",
+            "used_by": "researchers / fintech industry",
+            "meaning": "The likelihood that an individual will fail to repay a loan by a given time in the future."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "An ANP is a mid-level semantic representation of an image composed of two elements: an adjective and a noun (e.g., luxury car) (Borth et al., 2013a; Jou et al., 2015).",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "opinion risk refers to consumers' attitudes and beliefs about themselves and the surrounding environment, which may also impact credit risk",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "opinion risk",
+            "system_label": "Weibo images (raw visual content) → DCNN ANP classification → ANPs categorized into lifestyle dimensions → probability pr_i^o → averaged across images → IOpinion",
+            "relationship": "The Weibo platform provides raw images without any 'opinion risk' label. The researchers apply an attention-based DCNN to classify each image into ANPs, then domain experts categorize ANPs into lifestyle dimensions. The probability of opinion-related ANPs is averaged across all of a consumer's images to derive the IOpinion score. This is a derived measure: raw visual content is transformed through a computational classifier and expert categorization into a probability-based score approximating the practice concept of opinion risk.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "For each consumer u, we then constructed an image-based lifestyle risk vector pr_u = <pr_u^a, pr_u^int, pr_u^o> to characterize their deep-level diversity derived from images in multimodal social media posts.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "∀c ∈ C: pr_u^c = (1/|D|) Σ pr_i^c",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "Similar to the lifestyle-based risk constructs derived from text, the value of each lifestyle-based risk construct (e.g., pr_u^a) derived from a consumer's images falls into the unit interval [0,1], where a larger value indicates a stronger association of the consumer with respect to a specific lifestyle dimension relevant for credit risk assessment.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "ground_truth_comparison",
+          "manual_checks",
+          "robustness_checks"
+        ],
+        "explanation": "Appendix C validates the image-based AIO extraction: subjects submitted 21 photos (7 per dimension), and the attention-based DCNN extracted AIO scores compared with questionnaire-based ground truth. Domain experts annotated and verified ANP categorizations. Table 15 tests alternative numbers of ANPs (6-14) to assess robustness of the image representation scheme. The SIMEX correction addresses predictive errors from the DCNN.",
+        "evidence": [
+          {
+            "quote": "They were required to submit 21 photos (with seven photos for each dimension), which best represented their AIO lifestyle dimensions. Then, we applied the mBERT model to identify subjects' lifestyle patterns from the respective short articles... Moreover, we utilized the attention-based DCNN to extract subjects' lifestyle patterns from the respective AIO subsets of photos (i.e., the AIO visual features).",
+            "page": 1151,
+            "section": "Appendix C: The Validity Test of the Proposed Lifestyle-based Risk Constructs"
+          },
+          {
+            "quote": "Panel B of Table C2 illustrates that the risk powered by the attention-based DCNN model achieves the best performance in extracting the AIO scores from subjects' photos. Our proposed approach outperforms alternative methods based on the LeNet-5 DCNN and MLP with two hidden layers by 6.38% and 5.08% in terms of RMSE, respectively.",
+            "page": 1151,
+            "section": "Appendix C: The Validity Test of the Proposed Lifestyle-based Risk Constructs"
+          },
+          {
+            "quote": "The collaborating fintech firm's domain experts annotated each ANP according to three lifestyle dimensions... These annotated ANP sets were then verified by other domain experts from the same firm who were not involved in the initial ANP set construction.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "To reduce the noise generated during semantic image analysis, we confined our focus to the top 10 ANPs identified by our DCNN for each image's representation. A concern that may arise is the potential variation in outcomes stemming from different image representation schemes (e.g., 11 ANPs)...",
+            "page": 1137,
+            "section": "5.4 Alternative Image Representation Schemes"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories",
+          "explicit_classification_rules",
+          "manual_interpretation",
+          "consulting_external_sources"
+        ],
+        "explanation": "The 'opinion risk (image)' construct is a researcher-created category. Explicit rules govern the process: selecting top L ANPs with probability ≥ τ, categorizing ANPs into lifestyle dimensions via expert annotation, and averaging across images. Domain experts manually annotate and verify ANP-to-dimension mappings. The MVSO system's ANP framework and the LP instrument serve as external sources for the image representation and lifestyle dimension structure.",
+        "evidence": [
+          {
+            "quote": "we selected only the top L ANPs with the highest probabilities to represent image i, that is, S_i^L = {A_1, A_2, …, A_L}. In addition, we discard any ANP with a probability less than a given threshold value τ.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "The collaborating fintech firm's domain experts annotated each ANP according to three lifestyle dimensions, resulting in three sets of ANPs sets: S_i^a for activities, S_i^int for interests, and S_i^o for opinions. These annotated ANP sets were then verified by other domain experts from the same firm who were not involved in the initial ANP set construction.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          },
+          {
+            "quote": "we utilized 1,082,760 annotated images publicly available from the MVSO system and 30,000 bootstrapped lifestyle-related images generated via the GAN-based (Mao et al. 2019) data augmentation method to fine-tune the DCNN via end-to-end training.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The paper explicitly documents the image analysis pipeline: DCNN → ANP distribution → threshold filtering → expert categorization → averaging. Mathematical formulations (Equations 4-6) are provided. The methodological justification draws on dual coding theory (images complement text) and the LP framework. Limitations include single platform, focus on text and image (not video/audio), and the concern that more than 12 ANPs introduce irrelevant features.",
+        "evidence": [
+          {
+            "quote": "According to dual coding theory, both verbal (i.e., textual messages) and nonverbal (i.e., images) representations of information are vital for human cognition (Clark & Paivio, 1991). Text and images both capture the conversations people have, which shape their deep behavioral characteristics (Davis, 2010).",
+            "page": 1124,
+            "section": "2.2 Hypothesis Development"
+          },
+          {
+            "quote": "Images, in particular, offer more clues about an individual's characteristics, and social media images can reflect their personalities and behavioral patterns (Hum et al., 2011).",
+            "page": 1124,
+            "section": "2.2 Hypothesis Development"
+          },
+          {
+            "quote": "However, if more than 12 ANPs were utilized, our regression results differed from the main results because some irrelevant ANPs (i.e., ANPs with relatively low probabilities) were included in the image representation.",
+            "page": 1137,
+            "section": "5.4 Alternative Image Representation Schemes"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Activity risk (text)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Weibo text posts (multimodal social media posts)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "p(activity|d, θ) – mBERT probability of 'activity' class",
+            "source": "analysis_software"
+          },
+          {
+            "label": "Activity subdimensions: Hobbies, Social events, Vacation, Club membership, Shopping, Sports",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "Same data source and model as opinion risk (text), but the 'activity' class probability is extracted. Activity subdimensions are selected from the LP instrument by domain experts.",
+        "evidence": [
+          {
+            "quote": "Activity risk pertains to the regular activities that consumers engage in and how these activities may impact their ability to repay debts, thereby inducing credit risk.",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          },
+          {
+            "quote": "we invited domain experts from the collaborating fintech firm to select relevant lifestyle subdimensions and items based on the well-known LP instrument (Plummer, 1974), which captures activity risk, interest risk, and opinion risk, respectively",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "activity risk",
+            "used_by": "researchers",
+            "meaning": "The regular activities that consumers engage in and how these activities may impact their ability to repay debts, thereby inducing credit risk. A subset of individuals' activities that may impact credit risk."
+          },
+          {
+            "term": "activities (A)",
+            "used_by": "researchers (LP framework)",
+            "meaning": "The regular actions of individuals, including their hobbies, and spending habits."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Activity risk pertains to the regular activities that consumers engage in and how these activities may impact their ability to repay debts, thereby inducing credit risk. For example, if a consumer spends excessively on hobbies or luxury items, they may be more likely to face financial difficulties and default on their loans (Hackbarth et al., 2006).",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          },
+          {
+            "quote": "Activities (A) refer to the regular actions of individuals, including their hobbies, and spending habits. (Lin & Shih, 2012; Yu, 2011).",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "activity risk",
+            "system_label": "Weibo text posts → mBERT probability p(activity|d, θ) → averaged → TActivity",
+            "relationship": "The Weibo platform provides raw text posts. The mBERT model classifies each post and outputs the probability of the 'activity' class. These probabilities are averaged across a consumer's posts to produce TActivity. The raw text does not contain an 'activity risk' label; the construct is derived through computational classification. This is a derived measure/proxy relationship.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "TActivity and TInterest are not significantly associated with CRisk, indicating that consumers' activities and interests captured in their textual social media posts are not indicative of their credit risk.",
+            "page": 1129,
+            "section": "4.1 Lifestyle-Based Risk Constructs Extracted from Text"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "ground_truth_comparison",
+          "manual_checks"
+        ],
+        "explanation": "The same validity test in Appendix C applies: mBERT-derived AIO scores (including activity) are compared with questionnaire-based ground truth. Domain experts verify labeled posts. The SIMEX correction addresses predictive errors.",
+        "evidence": [
+          {
+            "quote": "we applied the mBERT model to identify subjects' lifestyle patterns from the respective short articles (i.e., the AIO textual features). Moreover, we utilized the attention-based DCNN to extract subjects' lifestyle patterns from the respective AIO subsets of photos (i.e., the AIO visual features). These extracted textual and visual features were then fed into the corresponding lifestyle-based risk constructs to calculate the respective AIO scores.",
+            "page": 1151,
+            "section": "Appendix C: The Validity Test of the Proposed Lifestyle-based Risk Constructs"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories",
+          "explicit_classification_rules",
+          "manual_interpretation",
+          "consulting_external_sources"
+        ],
+        "explanation": "Same bridging strategies as opinion risk (text): the activity risk construct is researcher-created, explicit rules govern mBERT classification and averaging, domain experts verify posts, and the LP instrument provides the external theoretical framework for activity subdimensions.",
+        "evidence": [
+          {
+            "quote": "we identify three types of lifestyle-based risk constructs, namely activity risk, interest risk, and opinion risk",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The operationalization is explicitly documented with the same mBERT pipeline as opinion risk. The LP theory justifies why activities capture deep-level characteristics. The paper acknowledges that TActivity is not significantly associated with credit risk, and discusses possible explanations (activities may change over time, different interpretation of 'activities' in prior studies).",
+        "evidence": [
+          {
+            "quote": "Since the proposed constructs mainly capture consumers' past and present activities (interests), they may not be effective in predicting consumers' future default behaviors. Although consumers' attitudes and beliefs are likely to persist during the loan's lifetime, their activities or interests may change over time.",
+            "page": 1129,
+            "section": "4.1 Lifestyle-Based Risk Constructs Extracted from Text"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Activity risk (image)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Weibo images (from multimodal social media posts)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "ANP distribution p_i from DCNN (4,571 ANPs)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "ANPs categorized into activity dimension: S_i^a",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "Same image data source and DCNN model as opinion risk (image), but the activity-dimension ANP probability is extracted and averaged.",
+        "evidence": [
+          {
+            "quote": "The collaborating fintech firm's domain experts annotated each ANP according to three lifestyle dimensions, resulting in three sets of ANPs sets: S_i^a for activities, S_i^int for interests, and S_i^o for opinions.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "activity risk",
+            "used_by": "researchers",
+            "meaning": "The regular activities that consumers engage in and how these activities may impact their ability to repay debts, derived from image content."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Activity risk pertains to the regular activities that consumers engage in and how these activities may impact their ability to repay debts, thereby inducing credit risk.",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "activity risk",
+            "system_label": "Weibo images → DCNN ANP classification → activity-dimension ANPs → pr_i^a → averaged → IActivity",
+            "relationship": "Raw images are classified into ANPs by the DCNN, ANPs are categorized into the activity dimension by experts, and the resulting probabilities are averaged to produce IActivity. The construct is derived from raw visual content through computational and expert processes.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the constructs of activity risk and interest risk do not show any significant correlation",
+            "page": 1131,
+            "section": "4.2 Lifestyle-Based Risk Constructs Extracted from Images"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "ground_truth_comparison",
+          "manual_checks",
+          "robustness_checks"
+        ],
+        "explanation": "Same validation as opinion risk (image): Appendix C ground truth comparison, expert annotation/verification, and alternative ANP count robustness tests (Table 15).",
+        "evidence": [
+          {
+            "quote": "Panel B of Table C2 illustrates that the risk powered by the attention-based DCNN model achieves the best performance in extracting the AIO scores from subjects' photos.",
+            "page": 1151,
+            "section": "Appendix C: The Validity Test of the Proposed Lifestyle-based Risk Constructs"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories",
+          "explicit_classification_rules",
+          "manual_interpretation",
+          "consulting_external_sources"
+        ],
+        "explanation": "Same strategies as opinion risk (image): researcher-created construct, explicit ANP selection and categorization rules, expert annotation, MVSO/LP external sources.",
+        "evidence": [
+          {
+            "quote": "we categorized these ANPs with respect to three lifestyle dimensions relevant to credit risk assessment",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "Same documentation and justification as opinion risk (image). The paper notes that IActivity is not significantly associated with credit risk, consistent with the text-based finding.",
+        "evidence": [
+          {
+            "quote": "the constructs of activity risk and interest risk do not show any significant correlation. These results are in line with those obtained from textual social media posts (Models 1 and 2 in Table 7).",
+            "page": 1131,
+            "section": "4.2 Lifestyle-Based Risk Constructs Extracted from Images"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Interest risk (text)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Weibo text posts (multimodal social media posts)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "p(interest|d, θ) – mBERT probability of 'interest' class",
+            "source": "analysis_software"
+          },
+          {
+            "label": "Interest subdimensions: Family, Home, Job, Fashion, Food, Achievements",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "Same data source and mBERT model, extracting the 'interest' class probability. Interest subdimensions selected from LP instrument.",
+        "evidence": [
+          {
+            "quote": "Interest risk refers to things that people prioritize in their immediate surroundings, which may lead to credit risk. For example, an individual who has a large family with many children may have a higher debt-to-income ratio, which could ultimately lead to higher credit risk (Dinh & Kleimeier, 2007).",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "interest risk",
+            "used_by": "researchers",
+            "meaning": "Things that people prioritize in their immediate surroundings, which may lead to credit risk. A subset of individuals' interests that may impact credit risk."
+          },
+          {
+            "term": "interests (I)",
+            "used_by": "researchers (LP framework)",
+            "meaning": "The things that individuals consider important in their immediate surroundings. This dimension delves into passions and driving forces that steer an individual's core long-term decisions."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Interests (I) represent the things that individuals consider important in their immediate surroundings (Lin & Shih, 2012; Yu, 2011). This dimension delves into passions and driving forces that steer an individual's core long-term decisions.",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "interest risk",
+            "system_label": "Weibo text posts → mBERT probability p(interest|d, θ) → averaged → TInterest",
+            "relationship": "Raw text posts are classified by mBERT, and the 'interest' class probability is averaged across posts to produce TInterest. The construct is a derived measure from raw platform content.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "TActivity and TInterest are not significantly associated with CRisk, indicating that consumers' activities and interests captured in their textual social media posts are not indicative of their credit risk.",
+            "page": 1129,
+            "section": "4.1 Lifestyle-Based Risk Constructs Extracted from Text"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "ground_truth_comparison",
+          "manual_checks"
+        ],
+        "explanation": "Same validity test in Appendix C applies for the interest dimension. Domain experts verify labeled posts.",
+        "evidence": [
+          {
+            "quote": "These retrieved textual posts were then manually verified by domain experts to ensure their relevance for credit risk assessment.",
+            "page": 1125,
+            "section": "3.1 Lifestyle-Based Risk Constructs Derived from Text in Social Media Posts"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories",
+          "explicit_classification_rules",
+          "manual_interpretation",
+          "consulting_external_sources"
+        ],
+        "explanation": "Same strategies as other text-based constructs: researcher-created category, mBERT classification rules, expert verification, LP instrument as external source.",
+        "evidence": [
+          {
+            "quote": "we identify three types of lifestyle-based risk constructs, namely activity risk, interest risk, and opinion risk",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "Same documentation as other text-based constructs. The paper discusses why TInterest is not significant, noting that interests may change over time and that prior studies used different interpretations of 'interests'.",
+        "evidence": [
+          {
+            "quote": "Another explanation is that previous studies adopted a different interpretation of activities (e.g., sending a message to a friend) or interests (e.g., 'liking' a message) that arise in the virtual world (Cnudde et al., 2019; Djeundje et al., 2021). In contrast, the notions of activities and interests adopted in this study have a broader sense, and they are not restricted to online social media (Lin & Shih, 2012; Sandy et al., 2013).",
+            "page": 1129,
+            "section": "4.1 Lifestyle-Based Risk Constructs Extracted from Text"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Interest risk (image)",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "Weibo images (from multimodal social media posts)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "ANP distribution p_i from DCNN (4,571 ANPs)",
+            "source": "analysis_software"
+          },
+          {
+            "label": "ANPs categorized into interest dimension: S_i^int",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "Same image data source and DCNN model, extracting the interest-dimension ANP probability.",
+        "evidence": [
+          {
+            "quote": "The collaborating fintech firm's domain experts annotated each ANP according to three lifestyle dimensions, resulting in three sets of ANPs sets: S_i^a for activities, S_i^int for interests, and S_i^o for opinions.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "interest risk",
+            "used_by": "researchers",
+            "meaning": "Things that people prioritize in their immediate surroundings, which may lead to credit risk, derived from image content."
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Interest risk refers to things that people prioritize in their immediate surroundings, which may lead to credit risk.",
+            "page": 1119,
+            "section": "2.1.1 Theory of Lifestyle Pattern"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "interest risk",
+            "system_label": "Weibo images → DCNN ANP classification → interest-dimension ANPs → pr_i^int → averaged → IInterest",
+            "relationship": "Raw images are classified into ANPs, categorized into the interest dimension, and averaged to produce IInterest. Derived measure from raw visual content.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "the constructs of activity risk and interest risk do not show any significant correlation",
+            "page": 1131,
+            "section": "4.2 Lifestyle-Based Risk Constructs Extracted from Images"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "ground_truth_comparison",
+          "manual_checks",
+          "robustness_checks"
+        ],
+        "explanation": "Same validation as other image-based constructs: Appendix C, expert annotation, alternative ANP count tests.",
+        "evidence": [
+          {
+            "quote": "These annotated ANP sets were then verified by other domain experts from the same firm who were not involved in the initial ANP set construction.",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "creating_researcher_defined_categories",
+          "explicit_classification_rules",
+          "manual_interpretation",
+          "consulting_external_sources"
+        ],
+        "explanation": "Same strategies as other image-based constructs.",
+        "evidence": [
+          {
+            "quote": "we categorized these ANPs with respect to three lifestyle dimensions relevant to credit risk assessment",
+            "page": 1126,
+            "section": "3.2 Lifestyle-Based Risk Constructs Derived from Images in Social Media Posts"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "Same documentation and justification as other image-based constructs. IInterest is not significantly associated with credit risk in most models.",
+        "evidence": [
+          {
+            "quote": "the constructs of activity risk and interest risk do not show any significant correlation. These results are in line with those obtained from textual social media posts (Models 1 and 2 in Table 7).",
+            "page": 1131,
+            "section": "4.2 Lifestyle-Based Risk Constructs Extracted from Images"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The mBERT model performs multiclass classification over {activity, interest, opinion, other}, meaning the probability of one class is mathematically dependent on the others via the softmax function. However, the paper does not explicitly frame this as a cross-category operationalization dependency; it is an inherent property of the classification algorithm.",
+      "The TISimilarity variable (cosine similarity between text and image-based lifestyle risk constructs) is used as a control variable in Model 5. It is computed from the constructs of all three lifestyle dimensions across both modalities, but its role as a control variable rather than an operationalization component makes its status as a cross-category dependency ambiguous."
+    ],
+    "references_to_supplementary_materials": [
+      "Appendix A: Examples of Lifestyle Subdimensions and the Expanded Topics (semi-supervised HDP topic model outputs)",
+      "Appendix B: Computational Details of the Attention-based DCNN Image Analyzer",
+      "Appendix C: The Validity Test of the Proposed Lifestyle-based Risk Constructs",
+      "Appendix D: The Correlation Matrix of Our Variables",
+      "Appendix E: Additional Robustness Checks (GLM, excluding socially active/inactive consumers, interaction effects)"
+    ]
+  },
+  "cross_category_dependencies": []
+}

@@ -1,0 +1,725 @@
+
+
+{
+  "publication": {
+    "title": "Examining the Impact of Television-Program-Induced Emotions on Online Word-of-Mouth Toward Television Advertising",
+    "year": 2021,
+    "doi": "10.1287/isre.2020.0985"
+  },
+  "D1_eligibility": {
+    "decision": "relevant",
+    "explanation": "The publication analyzes digital trace data from Twitter (tweets, user metadata, follower relationships) collected via Twitter's public API during the Super Bowl 2016. It connects system-provided data labels (tweet volume, tweet text, follower relationships) with practice terminology (arousal, emotional valence, online word-of-mouth, television-program-induced emotions). The study uses exogenous game events as emotional shocks and examines their causal effect on viewers' online WOM behavior toward ads.",
+    "evidence": [
+      {
+        "quote": "We used Twitter's public Application Programming Interface (API) to capture tweets posted during the Super Bowl that mentioned the official hashtag used for promoting the advertisement (e.g., #MeetTheKetchups).",
+        "page": 609,
+        "section": "4.1. Data Collection"
+      },
+      {
+        "quote": "For each tweet, we also collected its metadata, including the Twitter user's name, the number of followers, the number of followings, the number of likes, the total number of tweets posted, and which team the user follows, to determine television-program-induced emotions of the user",
+        "page": 609,
+        "section": "4.1. Data Collection"
+      }
+    ]
+  },
+  "category_codings": [
+    {
+      "category": "Arousal of oWOM toward ads",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "number of tweets per minute, per ad, and per group",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "tweet text content",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "official hashtag (e.g., #MeetTheKetchups)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "arousal scores from Warriner et al. (2013) dictionary (13,915 words, scores ranging from 1.6 to 7.79)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The arousal of oWOM is measured in two ways: (1) a volume-based approach using the count of tweets per minute per ad per group, which is derived from Twitter API data; and (2) a text-based approach using the Warriner et al. (2013) arousal dictionary to compute normalized arousal scores from tweet text. The tweet count and text content are platform-provided data from Twitter's API. The arousal dictionary is an external psycholinguistic reference tool (analysis software).",
+        "evidence": [
+          {
+            "quote": "we count the number of tweets per minute, per ad, and per group (e.g., posted by Broncos' fans, Panthers' fans, and other nonfans)",
+            "page": 610,
+            "section": "4.2.1.1. Volume-Based Approach"
+          },
+          {
+            "quote": "We also develop a text-based approach using the popular arousal dictionary developed by Warriner et al. (2013) to measure arousal from the text content. This dictionary contains 13,915 words with arousal scores ranging from 1.6 to 7.79.",
+            "page": 610,
+            "section": "4.2.1.2. Text-Based Approach"
+          },
+          {
+            "quote": "we sum up arousal scores of all the words in a tweet and normalize it with the total number of words in the tweet.",
+            "page": 610,
+            "section": "4.2.1.2. Text-Based Approach"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "arousal",
+            "used_by": "researchers (citing Ladhari 2007)",
+            "meaning": "the degree to which a person feels excited, stimulated, alert, or active in a situation"
+          },
+          {
+            "term": "online word-of-mouth (oWOM)",
+            "used_by": "researchers",
+            "meaning": "consumers' opinions and communications about brands shared on social media platforms such as Twitter"
+          },
+          {
+            "term": "social TV",
+            "used_by": "researchers",
+            "meaning": "joint consumption of television programs and the production of real-time social media responses"
+          },
+          {
+            "term": "emotion shock",
+            "used_by": "researchers",
+            "meaning": "an exogenous emotional trigger induced by a game event (e.g., touchdown, fumble) that affects viewers' emotional state"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Arousal is the degree to which a person feels excited, stimulated, alert, or active in a situation (Ladhari 2007).",
+            "page": 607,
+            "section": "3.1. Television Program and oWOM Toward Ads"
+          },
+          {
+            "quote": "Such joint consumption of television programs and the production of real-time social media responses is also known as social television (TV)",
+            "page": 605,
+            "section": "1. Introduction"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "arousal of oWOM toward ads",
+            "system_label": "number of tweets per minute, per ad, and per group (tweet volume)",
+            "relationship": "Tweet volume is used as a proxy/indicator for arousal. The authors explicitly state that high arousal increases sharing activity, and therefore tweet volume serves as an indicator of the arousal level of oWOM. This is a proxy relationship, not an identity between the two concepts.",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "arousal of oWOM toward ads",
+            "system_label": "normalized arousal dictionary score from tweet text (Warriner et al. 2013)",
+            "relationship": "The text-based arousal score is a derived measure computed from tweet text using an external psycholinguistic dictionary. It approximates the arousal level expressed in the tweet content. This is a derived measure relationship, not an identity.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Following these studies, we first use a volume-based method to quantify the impact of arousal on consumers' WOM.",
+            "page": 610,
+            "section": "4.2.1.1. Volume-Based Approach"
+          },
+          {
+            "quote": "arousal can cause more people to post tweet; from the text perspective, arousal can cause people to use more high-arousal words to express their excitement",
+            "page": 609,
+            "section": "3.2. Cross-Media Effects on oWOM"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "robustness_checks"
+        ],
+        "explanation": "The authors use two complementary measures (volume-based and text-based) to measure arousal, stating they 'provide different perspectives about the arousal, thus complementing each other.' They also note in the measurement error section that using both measures helps address potential measurement error concerns. However, this is framed as a robustness/complementarity strategy rather than a direct validation of the operationalization. No explicit accuracy test or ground truth comparison is reported for the arousal measures specifically.",
+        "evidence": [
+          {
+            "quote": "Although two measures for one variable may be seen as redundant at first glance, they provide different perspectives about the arousal, thus complementing each other to help better understand arousal' effect and the mechanism by which the effect of arousal could manifest",
+            "page": 609,
+            "section": "3.2. Cross-Media Effects on oWOM"
+          },
+          {
+            "quote": "we use the volume-based approach in addition to the text-based approach to measure the arousal of tweets. We show that results using both measures are in general quite consistent as demonstrated in our empirical results.",
+            "page": 625,
+            "section": "6.7. Measurement Errors"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "other"
+        ],
+        "explanation": "The authors use a theoretical proxy strategy: they connect the platform-provided tweet volume to the psychological construct of arousal based on prior literature (Ladhari 2007, Berger 2011) showing that high arousal increases sharing. For the text-based measure, they adopt an existing psycholinguistic reference (Warriner et al. 2013 arousal dictionary) to compute arousal scores from tweet text. Neither strategy fits neatly into the predefined categories: the volume-based approach is a theoretical proxy (not adopting a label, not combining labels, not creating a new category per se), and the text-based approach uses an external reference tool. This is coded as 'other' because it involves using a theoretical indicator relationship (volume → arousal) and an external psycholinguistic dictionary to connect platform data to the practice concept of arousal.",
+        "evidence": [
+          {
+            "quote": "Ladhari (2007) provided evidence that arousal has significant influences on consumers' likelihood to generate WOM. Berger (2011), on the other hand, showed arousal drives social transmission of information. In particular, high arousal will boost more sharing than emotions characterized by low arousal.",
+            "page": 609,
+            "section": "3.2. Cross-Media Effects on oWOM"
+          },
+          {
+            "quote": "This dictionary is widely used in various psycholinguistics analysis and text mining tasks such as Kuperman et al. (2014), Rajadesingan et al. (2015), Mohammad (2016), and Tan et al. (2016).",
+            "page": 610,
+            "section": "4.2.1.2. Text-Based Approach"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The authors explicitly document how both the volume-based and text-based measures connect to the concept of arousal, citing prior literature for the proxy relationship. They provide clear formulas for computing each measure. They acknowledge measurement error concerns in Section 6.7, noting that 'these algorithms tend to have high accuracy and can perform the corresponding tasks on large-scale data automatically, they are understandably imperfect.' They also discuss the complementary nature of the two measures as a way to address potential measurement issues.",
+        "evidence": [
+          {
+            "quote": "Although these algorithms tend to have high accuracy and can perform the corresponding tasks on large-scale data automatically, they are understandably imperfect. As a result, there could be potential measurement errors in these variables, which may be critical to model estimations.",
+            "page": 625,
+            "section": "6.7. Measurement Errors"
+          },
+          {
+            "quote": "The only way measurement error can occur is when fans of the treated teams and control teams tend to use a different vocabulary to write their tweets that might result in systematically different arousal scores, or the lexicon is not comprehensive enough to include some arousal-related words in tweets that are disproportionally more frequently used by the treated or control team.",
+            "page": 625,
+            "section": "6.7. Measurement Errors"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Emotional valence of oWOM toward ads",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "tweet text content",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "CNN-LSTM classifier output (positive/negative classification)",
+            "source": "analysis_software"
+          }
+        ],
+        "explanation": "The emotional valence of tweets is measured using a researcher-developed deep learning classifier (CNN-LSTM) that classifies tweet text into positive or negative. The input is tweet text content from Twitter's API. The classifier output (binary positive/negative) is generated by the analysis software. The authors also note an alternative continuous valence score between [-1, 1] used in robustness checks.",
+        "evidence": [
+          {
+            "quote": "we develop a Twitter sentiment classifier based on a novel deep learning architecture based on convolutional neural network and long short term memory network, which is able to achieve an overall accuracy of 91.5% in classifying tweets into either positive or negative.",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          },
+          {
+            "quote": "we consider the emotional valence of these tweets to be binary, for example, either positive or negative.",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "emotional valence",
+            "used_by": "researchers (citing Myers 2004)",
+            "meaning": "the degree to which a person feels happy, pleased, or contented"
+          },
+          {
+            "term": "sentiment",
+            "used_by": "researchers",
+            "meaning": "the positive or negative emotional tone of a tweet, used interchangeably with valence in the context of text classification"
+          },
+          {
+            "term": "online word-of-mouth (oWOM)",
+            "used_by": "researchers",
+            "meaning": "consumers' opinions and communications about brands shared on social media platforms"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "emotional valence indicates the degree to which a person feels happy, pleased, or contented.",
+            "page": 607,
+            "section": "3.1. Television Program and oWOM Toward Ads"
+          },
+          {
+            "quote": "extracting a tweet's emotional valence or the sentiment is known to be a challenging task.",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "emotional valence of oWOM toward ads",
+            "system_label": "CNN-LSTM classifier binary output (positive/negative)",
+            "relationship": "The binary classifier output (positive/negative) is a derived measure that approximates the continuous psychological construct of emotional valence. The authors explicitly reduce the valence dimension to a binary classification based on their observation that neutral tweets were rare. This is a derived/simplified measure of a broader concept, not an identity.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "We observed that these tweets come in a variety of forms, such as complaints (e.g., '@Doritos, your ad is senseless #facepalm') and compliments (e.g., 'this ad is so hilarious #BaldwinBowl'). Neutral tweets were rare, probably because viewers tend to express their views about these ads on social media. Therefore, in this study, we consider the emotional valence of these tweets to be binary, for example, either positive or negative.",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "manual_checks",
+          "robustness_checks"
+        ],
+        "explanation": "The authors conducted a manual analysis of 200 randomly sampled tweets to understand the nature of oWOM toward ads, which informed the binary classification decision. They report 91.5% overall accuracy for the CNN-LSTM classifier. They compared their approach with other classifiers (logistic regression, SVM, lexicon-based) and found the deep learning approach achieved the most satisfying performance. In Section 6.7, they check correlations between classification errors and team fanships to ensure measurement errors are not systematically correlated with treatment group membership. They also use an alternative continuous valence score (between -1 and 1) as a robustness check. The manual check of 200 tweets directly informed the operationalization decision (binary vs. continuous). The correlation checks in 6.7 assess whether measurement errors are correlated with the treatment assignment.",
+        "evidence": [
+          {
+            "quote": "We first manually analyzed a random sample of 200 viewers' tweets to understand the nature of oWOM toward ads in the Super Bowl.",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          },
+          {
+            "quote": "We have also tried other classifiers and approaches such as logistic regression, support vector machine (SVM), and a lexicon-based approach and found this deep learning-based approach achieved the most satisfying classification prediction performance",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          },
+          {
+            "quote": "we randomly sample 200 tweets per team from our data set. After that, we apply our CNN-LSTM classifier and measure the classification error...we measure the Pearson correlation between the classification errors of tweets from fans of any two teams...It is clear that the correlation is statistically insignificant for any pair of two teams regardless they are in treatment or control groups, indicating the noise introduced by measurement errors and team fanships are uncorrelated.",
+            "page": 625,
+            "section": "6.7. Measurement Errors"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "manual_interpretation",
+          "creating_researcher_defined_categories"
+        ],
+        "explanation": "The authors manually interpreted 200 tweets to understand the nature of oWOM content and determine that a binary classification (positive/negative) was appropriate. This manual interpretation directly informed the categorization decision. They then created a researcher-defined binary category (positive/negative valence) that simplifies the continuous psychological construct of emotional valence into a discrete classification. This goes beyond routine measurement because it establishes a specific analytical category (binary valence) based on empirical observation of the data, connecting the raw tweet text to the practice concept of emotional valence.",
+        "evidence": [
+          {
+            "quote": "We first manually analyzed a random sample of 200 viewers' tweets to understand the nature of oWOM toward ads in the Super Bowl. We observed that these tweets come in a variety of forms, such as complaints...and compliments...Neutral tweets were rare...Therefore, in this study, we consider the emotional valence of these tweets to be binary, for example, either positive or negative.",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The authors explicitly document the operationalization of valence (binary classification via CNN-LSTM), justify the binary decision with empirical observation of the data, report classifier accuracy (91.5%), and compare with alternative approaches. They acknowledge limitations regarding tweet noise and measurement accuracy in Section 7.3, stating 'tweets are often short and noisy' and noting they 'tried several methods and achieved an accuracy of 91.5%.' They also discuss potential measurement error correlations in Section 6.7.",
+        "evidence": [
+          {
+            "quote": "tweets are often short and noisy. In order to measure a viewer's sentiment more precisely, we tried several methods and achieved an accuracy of 91.5% (see Online Appendix B). Future studies can further focus on improving the accuracy in sentiment measurement.",
+            "page": 629,
+            "section": "7.3. Final Remarks"
+          },
+          {
+            "quote": "we develop a Twitter sentiment classifier based on a novel deep learning architecture based on convolutional neural network and long short term memory network, which is able to achieve an overall accuracy of 91.5% in classifying tweets into either positive or negative.",
+            "page": 611,
+            "section": "4.2.2. Emotional Valence of Tweets Toward Ads"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Television-program-induced emotions",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "game events (touchdown, field goal, fumble, interception)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "play-by-play game report",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "ESPN in-game win probability",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "Twitter follower lists of @Broncos and @Panthers",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "cumulative game-induced emotion scores (GameSentCum)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "Television-program-induced emotions are operationalized using game events from ESPN's play-by-play data and the Super Bowl replay. Six raters evaluate the emotional impact of each major game event on a scale from -1 to +1. The cumulative game sentiment is a researcher-created aggregate measure. Twitter follower relationships (following @Broncos or @Panthers) are used to identify fans whose emotions are affected by game events. ESPN win probability is used as external validation data.",
+        "evidence": [
+          {
+            "quote": "we obtain the play-by-play game report from ESPN and the replay of the Super Bowl 2016. We then ask six raters who follow American football games very closely to watch the replay and read the play-by-play game report.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          },
+          {
+            "quote": "we ask them to rate their emotions toward every major event in the game (e.g., touchdown, field goal, fumble, interception) from −1 (negative), 0 (neutral), to +1 (positive) as if they were Broncos' or Panthers' fans.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          },
+          {
+            "quote": "we first collect the full follower lists of the two teams (1.87M for @Broncos and 1.54M for @Panthers at the time of crawling) and check if a Twitter user in our data set follows either team.",
+            "page": 610,
+            "section": "4.2.1.1. Volume-Based Approach"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "television-program-induced emotions",
+            "used_by": "researchers",
+            "meaning": "emotional states evoked in viewers by the content of a television program (in this case, the Super Bowl game), which vary depending on the viewer's stance (fan of which team)"
+          },
+          {
+            "term": "emotion shock",
+            "used_by": "researchers",
+            "meaning": "an exogenous emotional trigger caused by a game event (e.g., touchdown, fumble) that creates a positive or negative emotional context for viewers"
+          },
+          {
+            "term": "positive/negative game shock",
+            "used_by": "researchers",
+            "meaning": "a game event that is emotionally positive (e.g., own team scores) or negative (e.g., own team fumbles) from the perspective of a specific fan group"
+          },
+          {
+            "term": "excitation transfer",
+            "used_by": "researchers (citing Cantor et al. 1975, Isen et al. 1978, Goldberg and Gorn 1987)",
+            "meaning": "the process by which residual excitation from a previous stimulus (game event) is carried over to a subsequent stimulus (ad), amplifying the excitatory response"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "television-program-induced emotions can vary, depending on who is watching the program and the content of the program. For example, when watching the Super Bowl, fans of one team may have a positive emotion after the team has a touchdown, whereas fans of the opposing team may experience a negative emotion.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          },
+          {
+            "quote": "the excitation transfer theory (Cantor et al. 1975, Isen et al. 1978, Goldberg and Gorn 1987, Tavassoli et al. 1995) suggests residual excitation from a previous stimulus may be carried over to a subsequent stimulus, amplifying the excitatory response.",
+            "page": 607,
+            "section": "3.1. Television Program and oWOM Toward Ads"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "television-program-induced emotions (emotion shock)",
+            "system_label": "game events (touchdown, field goal, fumble, interception) from ESPN play-by-play",
+            "relationship": "Discrete game events are used as observable indicators/proxies for the underlying emotional experience of viewers. A touchdown is not itself an emotion but serves as an exogenous trigger that induces a positive or negative emotional state depending on the viewer's team allegiance. The mapping from game event to emotional state requires the additional information of the viewer's stance (which team they support).",
+            "basis": "explicit"
+          },
+          {
+            "practice_term": "fan identity (treatment group membership)",
+            "system_label": "Twitter follower relationship (following @Broncos or @Panthers)",
+            "relationship": "Following a team's official Twitter account is used as a proxy for being a committed fan of that team. The authors explicitly state this is a proxy: 'following a team's official Twitter account is a strong indicator that a user is a committed fan of that team.' This is an indicator-to-concept relationship, not an identity.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "following a team's official Twitter account is a strong indicator that a user is a committed fan of that team (Frederick et al. 2012, Gray et al. 2017).",
+            "page": 610,
+            "section": "4.2.1.1. Volume-Based Approach"
+          },
+          {
+            "quote": "the Denver Broncos had a touchdown at around the 32nd minute, which our raters rated as a positive shock for Broncos' fans and a negative shock for Panthers' fans.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "manual_checks",
+          "external_data_validation"
+        ],
+        "explanation": "The emotion ratings are validated in two ways: (1) Interrater reliability is assessed using Fleiss's kappa (κ = 0.96), indicating strong agreement among the six raters who manually evaluated game events. (2) The emotion measure is validated against ESPN's in-game win probability (a proxy for a team's chances of winning), with a correlation of 0.926. This external validation confirms that the raters' emotional assessments align with an independent quantitative measure of game state.",
+        "evidence": [
+          {
+            "quote": "The interrater reliability measured by Fleiss' kappa is κ = 0.96, indicating a strong agreement among the raters.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          },
+          {
+            "quote": "To validate our measure of game-induced emotions, we compare it with the ESPN's in-game win probability: a proxy of a team's chances of winning at any given point in a game, simulated based on the performance of historical teams in the same situation. We found the correlation as high as 0.926.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "manual_interpretation",
+          "explicit_classification_rules"
+        ],
+        "explanation": "The authors use manual interpretation: six raters who follow American football closely watch the game replay and read the play-by-play report to evaluate the emotional impact of each game event. They establish explicit classification rules: a rating scale from -1 (negative) to 0 (neutral) to +1 (positive), with the emotional valence determined relative to the viewer's team allegiance (a touchdown is +1 for the scoring team's fans and -1 for the opposing team's fans). The ratings are aggregated by taking the average across raters. The identification of fans uses an explicit rule: following a team's official Twitter account classifies a user as a fan of that team.",
+        "evidence": [
+          {
+            "quote": "We then ask six raters who follow American football games very closely to watch the replay and read the play-by-play game report. Next, we ask them to rate their emotions toward every major event in the game (e.g., touchdown, field goal, fumble, interception) from −1 (negative), 0 (neutral), to +1 (positive) as if they were Broncos' or Panthers' fans.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          },
+          {
+            "quote": "we aggregate the rated emotions by taking the average.",
+            "page": 611,
+            "section": "4.2.3. Television-Program-Induced Emotions"
+          },
+          {
+            "quote": "we first collect the full follower lists of the two teams (1.87M for @Broncos and 1.54M for @Panthers at the time of crawling) and check if a Twitter user in our data set follows either team. We find that 85,500 users (9.8%) in our data set follow the Denver Broncos, whereas 107,800 (12.3%) users follow the Carolina Panthers. Aside from the 1.5% of users who follow both teams, which we removed from the study, we classify the rest as nonfans.",
+            "page": 610,
+            "section": "4.2.1.1. Volume-Based Approach"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "yes",
+        "explanation": "The authors explicitly document how game events are mapped to emotional states, the rating procedure, the aggregation method, and the fan identification rule. They provide theoretical justification via the S-O-R framework and excitation transfer theory. They validate the measure with interrater reliability (κ=0.96) and external correlation with win probability (0.926). They acknowledge a limitation: 'it might still be possible that the viewers take sides with one team during the game watching' even if they don't follow the team on Twitter, and note that using fans of other 30 NFL teams as an alternative control group 'could mitigate this concern to some extent.'",
+        "evidence": [
+          {
+            "quote": "Although we have a control group that consists of viewers who do not root for either team (or any NFL team), judged based on whether they are following these two teams (or any NFL team) on Twitter, it might still be possible that the viewers take sides with one team during the game watching. If that is the case, although they are not avid football fans, they may be subject to the influence of program-induced emotions.",
+            "page": 629,
+            "section": "7.3. Final Remarks"
+          },
+          {
+            "quote": "we think our robustness checks including using followers of the other 30 NFL teams could mitigate this concern to some extent, because it is generally uncommon for a user to follow two NFL teams at the same time.",
+            "page": 629,
+            "section": "7.3. Final Remarks"
+          }
+        ]
+      }
+    },
+    {
+      "category": "Ad-induced emotions",
+      "D2_system_labels": {
+        "status": "reported",
+        "labels": [
+          {
+            "label": "ad video content (52 ads aired during Super Bowl 2016)",
+            "source": "platform_or_data_provider"
+          },
+          {
+            "label": "PANA descriptors (20 descriptors, e.g., enthusiastic, interested, determined, excited, inspired)",
+            "source": "other: PANA model (Watson et al. 1988)"
+          },
+          {
+            "label": "CongruentAdSentiment (binary indicator: 1 if ad-induced emotion matches game-event-induced emotion)",
+            "source": "researcher_created"
+          }
+        ],
+        "explanation": "Ad-induced emotions are measured by having six raters watch each ad and label them using 20 PANA descriptors. The PANA model (Watson et al. 1988) provides the theoretical framework and descriptor set. The binary classification (positive ad vs. negative ad) is a researcher-created simplification based on whether the ad conveys more positive or negative emotions. The CongruentAdSentiment variable is a researcher-created indicator that matches ad-induced emotion with game-event-induced emotion.",
+        "evidence": [
+          {
+            "quote": "We categorize each ad into a positive or negative emotional state using the classic positive-activation-negative-activation (PANA) model (Watson et al. 1988).",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          },
+          {
+            "quote": "All raters individually watched the replay of all 52 ads and labeled them using 20 PANA descriptors (e.g., enthusiastic, interested, determined, excited, inspired).",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          },
+          {
+            "quote": "if an ad conveys more positive emotions than negative emotions, we treat the ad as a positive ad, and vice versa.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          }
+        ]
+      },
+      "D3_practice_terminology": {
+        "status": "reported",
+        "terms": [
+          {
+            "term": "ad-induced emotions",
+            "used_by": "researchers",
+            "meaning": "emotional responses evoked in viewers by the content of a television advertisement, which are designed to appeal to viewers' emotions"
+          },
+          {
+            "term": "congruence effect",
+            "used_by": "researchers (citing mood-congruency theory, Forgas and Bower 1987)",
+            "meaning": "a match between an individual's emotional state (induced by the TV program) and the emotional content of a stimulus (the ad) leads to a more positive evaluation and heightened arousal for the stimulus"
+          },
+          {
+            "term": "positive affect (PA)",
+            "used_by": "researchers (citing Watson et al. 1988)",
+            "meaning": "the extent to which a person feels enthusiastic, active, and alert"
+          },
+          {
+            "term": "negative affect (NA)",
+            "used_by": "researchers (citing Watson et al. 1988)",
+            "meaning": "a general dimension of subjective distress and unpleasant engagement that subsumes a variety of aversive emotional states, including anger, contempt, disgust, guilt, fear, and nervousness"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "ads may also impose emotion shocks on viewers because they are designed to appeal to the viewer's emotions (Holbrook and Batra 1987).",
+            "page": 608,
+            "section": "3.2. Cross-Media Effects on oWOM"
+          },
+          {
+            "quote": "The classic mood-congruency theory states that a match between an individual's emotional state and stimuli will lead to a more positive evaluation of the stimuli in the sense that arousal and emotions for the stimuli would be more accessible and heightened than when a mismatch is occurred (Forgas and Bower 1987, Perry et al. 1997, Fiedler et al. 2001, Hinojosa et al. 2009).",
+            "page": 608,
+            "section": "3.2. Cross-Media Effects on oWOM"
+          },
+          {
+            "quote": "the positive affect (PA) reflects the extent to which a person feels enthusiastic, active, and alert. By contrast, the negative affect (NA) is a general dimension of subjective distress and unpleasant engagement that subsumes a variety of aversive emotional states, including anger, contempt, disgust, guilt, fear, and nervousness.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          }
+        ]
+      },
+      "D4_mismatch": {
+        "status": "reported",
+        "types": [
+          "other"
+        ],
+        "relationships": [
+          {
+            "practice_term": "ad-induced emotions (positive/negative emotional state of an ad)",
+            "system_label": "raters' PANA-based labels (20 descriptors) aggregated into binary positive/negative classification",
+            "relationship": "The multi-dimensional PANA ratings (20 descriptors) are reduced to a binary classification (positive ad vs. negative ad) based on whether the ad conveys more positive or negative emotions. This is a researcher-derived simplification of a multi-dimensional emotional assessment into a single binary category. The relationship is a derived classification, not an identity.",
+            "basis": "explicit"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "As a result, if an ad conveys more positive emotions than negative emotions, we treat the ad as a positive ad, and vice versa.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          }
+        ]
+      },
+      "D5_validation": {
+        "status": "reported",
+        "approaches": [
+          "manual_checks"
+        ],
+        "explanation": "The ad emotion ratings are validated through interrater reliability: six raters independently watched and labeled all 52 ads, and the interrater reliability measured by Fleiss's kappa is κ = 0.89, indicating high agreeableness and reliability of the rating results. This is a manual check of the consistency of the classification.",
+        "evidence": [
+          {
+            "quote": "The interrater reliability via Fleiss' kappa is κ = 0.89, indicating the high agreeableness and reliability of the rating results.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          }
+        ]
+      },
+      "D6_bridging_strategies": {
+        "status": "reported",
+        "strategies": [
+          "manual_interpretation",
+          "explicit_classification_rules"
+        ],
+        "explanation": "The authors use manual interpretation: six raters individually watch each ad and label their emotional responses using PANA descriptors. They establish explicit classification rules: the PANA model provides the descriptor set (20 descriptors), and the binary classification rule is explicitly stated: 'if an ad conveys more positive emotions than negative emotions, we treat the ad as a positive ad, and vice versa.' The raters' labels are aggregated to determine the ad's emotional category.",
+        "evidence": [
+          {
+            "quote": "We use a two-dimensional model of emotion as a guide to categorize each ad...To measure positive and negative emotions induced by ads, we use six raters to watch and evaluate each ad. After watching an ad, each rater decides which labels would describe his or her feelings and emotions.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          },
+          {
+            "quote": "if an ad conveys more positive emotions than negative emotions, we treat the ad as a positive ad, and vice versa.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          }
+        ]
+      },
+      "D7_reporting": {
+        "status": "reported",
+        "relationship_documentation": "explicit",
+        "methodological_justification": "explicit",
+        "limitations_acknowledged": "no",
+        "explanation": "The authors explicitly document the PANA-based rating procedure, the descriptor set, the binary classification rule, and the interrater reliability. They provide theoretical justification via the PANA model and mood-congruency theory. They explain why a two-dimensional model is used: 'we use a two-dimensional model of emotions because we aim to investigate basic emotions from an ad that can match emotions from the television program, and how these emotions can jointly affect consumers' oWOM communication about ads.' No specific limitation is acknowledged regarding the ad emotion measurement itself (the limitations section discusses tweets, control group, self-selection, and generalizability, but not the ad rating procedure specifically).",
+        "evidence": [
+          {
+            "quote": "we use a two-dimensional model of emotions because we aim to investigate basic emotions from an ad that can match emotions from the television program, and how these emotions can jointly affect consumers' oWOM communication about ads.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          },
+          {
+            "quote": "The interrater reliability via Fleiss' kappa is κ = 0.89, indicating the high agreeableness and reliability of the rating results.",
+            "page": 612,
+            "section": "4.2.4. Ad-Induced Emotions"
+          }
+        ]
+      }
+    }
+  ],
+  "coding_notes": {
+    "unresolved_ambiguities": [
+      "The paper references an Online Appendix (B) for details on the CNN-LSTM classifier training and testing, and Online Appendix D for split-sample results. These supplementary materials are not available for systematic coding.",
+      "The exact composition of the '20 PANA descriptors' used by raters is not fully listed in the main text (only examples are given: 'enthusiastic, interested, determined, excited, inspired').",
+      "The paper mentions using a 'continuous valence score between [-1, 1]' in robustness checks (Table 14) but does not fully specify how this continuous score is computed in the main text (it may be in the Online Appendix)."
+    ],
+    "references_to_supplementary_materials": [
+      "Online Appendix A: Table A.1 lists advertised brands, official hashtags, and tweet volumes; Table A.3 and Figure A.3 show Super Bowl 2017 summary statistics and timeline; Table A.7 shows results after removing rivalry team followers; Table A.8 shows CEM matching L1 distance comparisons.",
+      "Online Appendix B: Details on the CNN-LSTM classifier training and testing.",
+      "Online Appendix C: Super Bowl 2017 data collection details.",
+      "Online Appendix D: Tables A.4, A.5, A.6 show split-sample results for Broncos' fans only and Panthers' fans only."
+    ]
+  },
+  "cross_category_dependencies": [
+    {
+      "categories_involved": [
+        "Television-program-induced emotions",
+        "Ad-induced emotions"
+      ],
+      "shared_variable_or_measure": "CongruentAdSentiment",
+      "dependency_explanation": "The CongruentAdSentiment variable is constructed by comparing the emotion induced by the game event (from the Television-program-induced emotions category) with the emotion induced by the ad (from the Ad-induced emotions category). Specifically, 'CongruentAdSentiment equals 1 if the ad-induced emotion is congruent with the emotional shock induced by the game event.' This variable's operationalization explicitly requires information from both categories: the sign of the game-event-induced emotion (positive or negative, as rated by raters relative to the fan's team) and the sign of the ad-induced emotion (positive ad or negative ad, as classified by raters using PANA descriptors). The congruence determination is a methodological dependency that combines classifications from both analytical categories.",
+      "evidence": [
+        {
+          "quote": "CongruentAdSentiment equals 1 if the ad-induced emotion is congruent with the emotional shock induced by the game event.",
+          "page": 614,
+          "section": "5.2. DID Analysis"
+        },
+        {
+          "quote": "when an ad induces an emotional response that is congruent with the emotional response induced by a following game event in the Super Bowl (e.g., an individual may feel joyful and positive about the ad, and then the viewer's supported team has a touchdown), the viewer's arousal and emotion toward this ad is intensified.",
+          "page": 608,
+          "section": "3.2. Cross-Media Effects on oWOM"
+        }
+      ]
+    },
+    {
+      "categories_involved": [
+        "Television-program-induced emotions",
+        "Arousal of oWOM toward ads",
+        "Emotional valence of oWOM toward ads"
+      ],
+      "shared_variable_or_measure": "Treat (fan/nonfan group identification via Twitter followers)",
+      "dependency_explanation": "The identification of the treatment group (fans vs. nonfans) using Twitter follower relationships (following @Broncos or @Panthers) is established in the operationalization of Television-program-induced emotions (Section 4.2.3) but is used as a fundamental grouping variable in the measurement of both Arousal of oWOM (tweets counted per group) and Emotional valence of oWOM (tweets classified per user's group membership). The fan/nonfan classification is a prerequisite for the DID analysis of both outcome variables. The operationalization of the outcome variables explicitly depends on the group classification derived from the television-program-induced emotions category.",
+      "evidence": [
+        {
+          "quote": "we count the number of tweets per minute, per ad, and per group (e.g., posted by Broncos' fans, Panthers' fans, and other nonfans).",
+          "page": 610,
+          "section": "4.2.1.1. Volume-Based Approach"
+        },
+        {
+          "quote": "we first identify viewers in our data set who follow either team on Twitter (we call them fans) as the treatment group, because their emotions are likely to be affected by the events and outcomes of the Super Bowl. On the other hand, the control group consists of nonfans (viewers in our data set who do not follow either team on Twitter).",
+          "page": 606,
+          "section": "1. Introduction"
+        }
+      ]
+    }
+  ]
+}
